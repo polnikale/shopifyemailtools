@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'List capture', tool: 'Privy', reason: 'Popups, exit intent, and spin wheels on storefront.' },
-            { label: 'Workflow control', tool: 'Drip', reason: 'Visual canvas for custom branching and experiments.' },
-            { label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Capture live in days with minimal setup.' },
-            { label: 'Retention operators', tool: 'Drip', reason: 'Post-purchase, winback, and suppression logic.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks if Drip canvas feels like wrong-fit maintenance.' },
-          ]}
+  {
+    "label": "List capture",
+    "tool": "Privy",
+    "reason": "Popups, exit intent, and spin wheels on storefront."
+  },
+  {
+    "label": "Workflow control",
+    "tool": "Drip",
+    "reason": "Visual canvas for custom branching and experiments."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "An order-aware refill or follow-up pilot with explicit gift exclusions and current retained-item state."
+  },
+  {
+    "label": "Fast top-of-funnel",
+    "tool": "Privy",
+    "reason": "Capture live in days with minimal setup."
+  },
+  {
+    "label": "Retention operators",
+    "tool": "Drip",
+    "reason": "Post-purchase, winback, and suppression logic."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="privy-vs-drip" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

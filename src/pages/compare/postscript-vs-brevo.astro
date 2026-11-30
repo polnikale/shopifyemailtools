@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'US SMS specialization', tool: 'Postscript', reason: 'Drop campaigns, TCPA guardrails, and conversational recovery.' },
-            { label: 'Budget email + SMS', tool: 'Brevo', reason: 'Combined channel pricing for moderate volume merchants.' },
-            { label: 'EU GDPR email home', tool: 'Brevo', reason: 'Familiar compliance patterns and transactional infrastructure.' },
-            { label: 'Flash sale SMS', tool: 'Postscript', reason: 'Segmentation depth and two-way replies under sale pressure.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided email lifecycle if Brevo DIY automation stalls growth.' },
-          ]}
+  {
+    "label": "US SMS specialization",
+    "tool": "Postscript",
+    "reason": "Drop campaigns, TCPA guardrails, and conversational recovery."
+  },
+  {
+    "label": "Budget email + SMS",
+    "tool": "Brevo",
+    "reason": "Combined channel pricing for moderate volume merchants."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "A Shopify event-led email pilot that separates campaign permission from service notices and independent text eligibility."
+  },
+  {
+    "label": "EU GDPR email home",
+    "tool": "Brevo",
+    "reason": "Familiar compliance patterns and transactional infrastructure."
+  },
+  {
+    "label": "Flash sale SMS",
+    "tool": "Postscript",
+    "reason": "Segmentation depth and two-way replies under sale pressure."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="postscript-vs-brevo" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

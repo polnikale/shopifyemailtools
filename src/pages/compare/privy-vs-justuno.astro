@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Capture + basic email', tool: 'Privy', reason: 'One app for popups, welcome, and cart at early stage.' },
-            { label: 'Gamification + A/B tests', tool: 'Justuno', reason: 'Spin wheels, scratch cards, and popup multivariate testing.' },
-            { label: 'Shopify familiarity', tool: 'Privy', reason: 'Wider agency adoption and simpler onboarding.' },
-            { label: 'Signup rate optimization', tool: 'Justuno', reason: 'Built for operators who test popup creative weekly.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks when capture tools outgrow their email layer.' },
-          ]}
+  {
+    "label": "Capture + basic email",
+    "tool": "Privy",
+    "reason": "One app for popups, welcome, and cart at early stage."
+  },
+  {
+    "label": "Gamification + A/B tests",
+    "tool": "Justuno",
+    "reason": "Spin wheels, scratch cards, and popup multivariate testing."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "A downstream email candidate after onsite preferences are captured, not a native replacement for every quiz or popup."
+  },
+  {
+    "label": "Shopify familiarity",
+    "tool": "Privy",
+    "reason": "Wider agency adoption and simpler onboarding."
+  },
+  {
+    "label": "Signup rate optimization",
+    "tool": "Justuno",
+    "reason": "Built for operators who test popup creative weekly."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="privy-vs-justuno" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

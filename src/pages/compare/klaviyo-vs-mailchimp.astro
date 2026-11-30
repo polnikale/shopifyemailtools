@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify lifecycle', tool: 'Klaviyo', reason: 'Cart, browse, replenishment, and flow revenue attribution built for ecommerce.' },
-            { label: 'Familiar editor', tool: 'Mailchimp', reason: 'Low onboarding friction for teams with years of muscle memory.' },
-            { label: 'Newsletters + sales', tool: 'Mailchimp', reason: 'Fast broadcast setup before lifecycle complexity arrives.' },
-            { label: 'Retention at scale', tool: 'Klaviyo', reason: 'Segmentation and suppression that survive peak season.' },
-            { label: 'Middle path', tool: 'Sequenzy', reason: 'Lifecycle playbooks if Klaviyo feels heavy and Mailchimp feels thin.' },
-          ]}
+  {
+    "label": "Shopify lifecycle",
+    "tool": "Klaviyo",
+    "reason": "Cart, browse, replenishment, and flow revenue attribution built for ecommerce."
+  },
+  {
+    "label": "Familiar editor",
+    "tool": "Mailchimp",
+    "reason": "Low onboarding friction for teams with years of muscle memory."
+  },
+  {
+    "label": "Middle path",
+    "tool": "Sequenzy",
+    "reason": "A branded campaign and product-event pilot that preserves the original signup promise and cancels the completed acquisition job."
+  },
+  {
+    "label": "Newsletters + sales",
+    "tool": "Mailchimp",
+    "reason": "Fast broadcast setup before lifecycle complexity arrives."
+  },
+  {
+    "label": "Retention at scale",
+    "tool": "Klaviyo",
+    "reason": "Segmentation and suppression that survive peak season."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="klaviyo-vs-mailchimp" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

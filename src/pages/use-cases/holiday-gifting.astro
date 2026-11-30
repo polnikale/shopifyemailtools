@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site } from '../../content';
@@ -31,6 +32,8 @@ const faqs = [
     <a class="link" href="/use-cases">All use cases</a>
     <h1 class="hero-title mt-5">{title}</h1>
     <p class="mt-7 text-xl">{desc}</p>
+<SequenzyStoreCandidate job={"a gift message after the destination changes"} test={"Move the shipment to another market before a deadline reminder and purchase a gift already in the campaign. Recheck the cutoff and suppress the obsolete prompt."} boundary={"Shipping owns delivery estimates; a campaign cannot guarantee arrival or infer the recipient\u2019s personal preferences."} />
+
     <section class="py-6"><h2>Keep gift intent specific</h2><p>Store an explicit gift choice with its order or line item when available. A different shipping name or a gift-guide click is a clue, not proof that every future purchase is a gift. Keep unknown intent as a valid state. A mixed basket may need both gift and self-use handling; do not suppress all product care simply because one item was wrapped.</p></section>
     <section class="py-6"><h2>Build a deadline register with fulfillment</h2><p>For each destination and service, record the source of the cutoff, order-processing assumptions, timezone, excluded products and owner. Separate a merchant’s order deadline from a carrier estimate and a delivery guarantee. Link to the current store shipping policy. Hold deadline-specific copy when the destination, stock or fulfillment commitment is unresolved; this guide supplies no actual shipping dates.</p></section>
     <section class="py-6"><h2>Make the guide answer gift questions</h2><p>Group items by recipient interest, budget or required compatibility. Explain what is included and what must be chosen separately. A proposed board-game gift guide could distinguish a standalone game from an expansion that needs a base game. A tea sampler could describe contents and preparation needs without assuming the purchaser will consume it. Use real product information rather than invented customer quotations.</p></section>

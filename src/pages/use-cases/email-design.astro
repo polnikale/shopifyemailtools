@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site } from '../../content';
@@ -27,7 +28,9 @@ const faqs = [
 ---
 <BaseLayout title={title} description={desc} site={site} path={path}>
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
-  <section class="container py-16"><a class="link" href="/use-cases">All use cases</a><h1 class="hero-title mt-5">{title}</h1><p class="mt-6 text-xl">{desc}</p></section>
+  <section class="container py-16"><a class="link" href="/use-cases">All use cases</a><h1 class="hero-title mt-5">{title}</h1><p class="mt-6 text-xl">{desc}</p>
+<SequenzyStoreCandidate job={"branded product drafts with a reviewed destination"} test={"Prepare a long product title, change its image and inspect a narrow inbox plus the text alternative before approving the campaign."} boundary={"Drafting is not native inbox testing or proof of accessibility. Confirm the actual delivered rendering separately."} />
+</section>
   <section class="container pb-16"><article class="card prose-shopify">
 <h2>Give each template an information hierarchy</h2>
 <p>Start with the reader's task: explore a collection, recognize an item left behind, find order information or learn how to use a purchase. Put the essential context and action ahead of supporting imagery. Keep marketing and order-service templates under separate ownership so a campaign redesign cannot accidentally hide tracking or order details.</p>

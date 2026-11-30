@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,10 +64,28 @@ const faqs = [
 
       <div class="mt-12 max-w-4xl">
         <TldrBox picks={[
-          { label: 'Consolidation candidate', tool: 'Privy', reason: 'Evaluate capture, email and SMS together against the actual brief.' },
-          { label: 'Text program candidate', tool: 'Postscript', reason: 'Evaluate acquisition, campaigns and reply handling with a named owner.' },
-          { label: 'Channel boundary', tool: 'Audience need', reason: 'A requested alert and a long-form newsletter need different briefs.' },
-        ]} />
+  {
+    "label": "Consolidation candidate",
+    "tool": "Privy",
+    "reason": "Evaluate capture, email and SMS together against the actual brief."
+  },
+  {
+    "label": "Text program candidate",
+    "tool": "Postscript",
+    "reason": "Evaluate acquisition, campaigns and reply handling with a named owner."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Use Sequenzy for the opted-in email guide while evaluating restock alerts and SMS as their own jobs."
+  },
+  {
+    "label": "Channel boundary",
+    "tool": "Audience need",
+    "reason": "A requested alert and a long-form newsletter need different briefs."
+  }
+]} />
+        <SequenzyComparisonJob slug="privy-vs-postscript" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

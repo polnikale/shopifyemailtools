@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -64,12 +65,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify DTC depth', tool: 'Klaviyo', reason: 'Browse, cart, predictive CLV, and flow revenue attribution.' },
-            { label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Pipelines, lead scoring, and multichannel nurture.' },
-            { label: 'Pure ecommerce', tool: 'Klaviyo', reason: 'Native triggers and reporting for DTC retention operators.' },
-            { label: 'B2B + DTC hybrid', tool: 'ActiveCampaign', reason: 'Deal stages alongside Shopify marketing automation.' },
-          ]}
+  {
+    "label": "Shopify DTC depth",
+    "tool": "Klaviyo",
+    "reason": "Browse, cart, predictive CLV, and flow revenue attribution."
+  },
+  {
+    "label": "CRM automation",
+    "tool": "ActiveCampaign",
+    "reason": "Pipelines, lead scoring, and multichannel nurture."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Draft climbing-equipment education for shoppers interested in the relevant harness or rack category, then make the next message follow current purchase state."
+  },
+  {
+    "label": "Pure ecommerce",
+    "tool": "Klaviyo",
+    "reason": "Native triggers and reporting for DTC retention operators."
+  },
+  {
+    "label": "B2B + DTC hybrid",
+    "tool": "ActiveCampaign",
+    "reason": "Deal stages alongside Shopify marketing automation."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="activecampaign-vs-klaviyo" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

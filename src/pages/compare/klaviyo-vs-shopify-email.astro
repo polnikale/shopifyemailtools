@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Admin simplicity', tool: 'Shopify Email', reason: 'Campaigns inside Shopify without ESP evaluation.' },
-            { label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Browse, predictive CLV, granular suppression.' },
-            { label: 'Lifecycle automation', tool: 'Klaviyo', reason: 'Cart, replenishment, winback, VIP flows.' },
-            { label: 'Early broadcast cost', tool: 'Shopify Email', reason: 'Generous free send allowance.' },
-            { label: 'Scale ceiling', tool: 'Shopify Email', reason: 'Not built for retention at volume.' },
-          ]}
+  {
+    "label": "Admin simplicity",
+    "tool": "Shopify Email",
+    "reason": "Campaigns inside Shopify without ESP evaluation."
+  },
+  {
+    "label": "Shopify data depth",
+    "tool": "Klaviyo",
+    "reason": "Browse, predictive CLV, granular suppression."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Use Sequenzy when the merchant wants native campaign drafts and a maintained order-connected education flow beyond a simple recurring newsletter."
+  },
+  {
+    "label": "Lifecycle automation",
+    "tool": "Klaviyo",
+    "reason": "Cart, replenishment, winback, VIP flows."
+  },
+  {
+    "label": "Early broadcast cost",
+    "tool": "Shopify Email",
+    "reason": "Generous free send allowance."
+  },
+  {
+    "label": "Scale ceiling",
+    "tool": "Shopify Email",
+    "reason": "Not built for retention at volume."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="klaviyo-vs-shopify-email" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

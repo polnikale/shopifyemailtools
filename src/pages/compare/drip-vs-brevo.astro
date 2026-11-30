@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Ecommerce canvas', tool: 'Drip', reason: 'Trace a delayed purchase through the workflow and its queued jobs.' },
-            { label: 'Send-volume economics', tool: 'Brevo', reason: 'Compare matched annual contact, send, feature and staffing costs.' },
-            { label: 'Transactional SMTP', tool: 'Brevo', reason: 'Verify service-message access, retries and a single sender owner.' },
-            { label: 'CRM pipelines', tool: 'Brevo', reason: 'Trace dealer inquiries, replies and stage changes in the quoted plan.' },
-            { label: 'DTC lifecycle depth', tool: 'Drip', reason: 'Reproduce replenishment and preorder exits before choosing.' },
-          ]}
+  {
+    "label": "Ecommerce canvas",
+    "tool": "Drip",
+    "reason": "Trace a delayed purchase through the workflow and its queued jobs."
+  },
+  {
+    "label": "Send-volume economics",
+    "tool": "Brevo",
+    "reason": "Compare matched annual contact, send, feature and staffing costs."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Prepare a limited-vinyl release draft using current product availability and an eligible audience."
+  },
+  {
+    "label": "Transactional SMTP",
+    "tool": "Brevo",
+    "reason": "Verify service-message access, retries and a single sender owner."
+  },
+  {
+    "label": "CRM pipelines",
+    "tool": "Brevo",
+    "reason": "Trace dealer inquiries, replies and stage changes in the quoted plan."
+  },
+  {
+    "label": "DTC lifecycle depth",
+    "tool": "Drip",
+    "reason": "Reproduce replenishment and preorder exits before choosing."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="drip-vs-brevo" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

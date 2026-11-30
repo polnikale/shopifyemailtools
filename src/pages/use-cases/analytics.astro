@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site } from '../../content';
@@ -27,7 +28,9 @@ const faqs = [
 ---
 <BaseLayout title={title} description={desc} site={site} path={path}>
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
-  <section class="container py-16"><a class="link" href="/use-cases">All use cases</a><h1 class="hero-title mt-5">{title}</h1><p class="mt-6 text-xl">{desc}</p></section>
+  <section class="container py-16"><a class="link" href="/use-cases">All use cases</a><h1 class="hero-title mt-5">{title}</h1><p class="mt-6 text-xl">{desc}</p>
+<SequenzyStoreCandidate job={"campaign records reconciled with retained orders"} test={"Send a controlled product campaign, refund one order line and compare message identifiers and the same reporting window against the store ledger."} boundary={"Attribution is association, not proof of causal profit or a native replacement for a specialist analytics system."} />
+</section>
   <section class="container pb-16"><article class="card prose-shopify">
 
 <h2>Start with a decision, then define the metric</h2>

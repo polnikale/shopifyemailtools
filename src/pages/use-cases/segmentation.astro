@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site, description, pageTitle } from '../../content';
@@ -32,6 +33,8 @@ const faqs = [
     <p class="catalog-kicker mt-6">Segmentation</p>
     <h1 class="hero-title mt-5 max-w-5xl">Shopify email tools for actionable customer segments</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">A segment should answer a sending decision: who needs this message, which data makes them eligible, and what would remove them? Start with the decision and its exclusions before adding another audience label.</p>
+<SequenzyStoreCandidate job={"membership that changes with a qualifying order"} test={"Enter a repeat-purchase audience, refund the qualifying item and opt out before a release. Inspect the rule and current exclusion at dispatch."} boundary={"A snapshot is not the segment definition. Source fields, update timing and suppression remain explicit."} />
+
     <a class="btn btn-primary mt-9" href="/apps">Compare the tool catalog</a>
   </div></section>
   <article class="container pb-16 space-y-12">

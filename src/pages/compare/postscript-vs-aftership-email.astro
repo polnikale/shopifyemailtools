@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -64,13 +65,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Marketing SMS', tool: 'Postscript', reason: 'Drops, cart recovery, keyword growth, and TCPA tooling.' },
-            { label: 'Shipping notifications', tool: 'AfterShip Email', reason: 'Carrier-triggered tracking and delivery exception email.' },
-            { label: 'Cart abandonment SMS', tool: 'Postscript', reason: 'Pre-purchase recovery with conversational depth.' },
-            { label: 'Post-delivery review asks', tool: 'AfterShip Email', reason: 'Timed to delivery confirmation with tracking context.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Marketing email lifecycle separate from shipping operational email.' },
-          ]}
+  {
+    "label": "Marketing SMS",
+    "tool": "Postscript",
+    "reason": "Drops, cart recovery, keyword growth, and TCPA tooling."
+  },
+  {
+    "label": "Shipping notifications",
+    "tool": "AfterShip Email",
+    "reason": "Carrier-triggered tracking and delivery exception email."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "Branded marketing drafts with current store events; delivery notices and shipping status retain their documented owner."
+  },
+  {
+    "label": "Cart abandonment SMS",
+    "tool": "Postscript",
+    "reason": "Pre-purchase recovery with conversational depth."
+  },
+  {
+    "label": "Post-delivery review asks",
+    "tool": "AfterShip Email",
+    "reason": "Timed to delivery confirmation with tracking context."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="postscript-vs-aftership-email" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

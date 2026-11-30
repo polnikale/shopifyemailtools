@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,11 +69,29 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Postscript', tool: 'SMS, RCS and Email', reason: 'Verify channel access, identity handling and required Shopify events in your offered account.' },
-            { label: 'Attentive', tool: 'Email, SMS and service scope', reason: 'Verify journey coverage and whether Concierge or other reply support is included in the proposal.' },
-            { label: 'Decision', tool: 'Accepted workflow and quote', reason: 'Select against the same fixtures, reply staffing, dispatch controls and seasonal workload.' },
-          ]}
+  {
+    "label": "Postscript",
+    "tool": "SMS, RCS and Email",
+    "reason": "Verify channel access, identity handling and required Shopify events in your offered account."
+  },
+  {
+    "label": "Attentive",
+    "tool": "Email, SMS and service scope",
+    "reason": "Verify journey coverage and whether Concierge or other reply support is included in the proposal."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Give the merchant an email candidate for reviewed product stories and order-connected customer education."
+  },
+  {
+    "label": "Decision",
+    "tool": "Accepted workflow and quote",
+    "reason": "Select against the same fixtures, reply staffing, dispatch controls and seasonal workload."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="postscript-vs-attentive" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

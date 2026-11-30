@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'SMS depth', tool: 'Postscript', reason: 'Compliance, two-way text, and Shopify cart recovery maturity.' },
-            { label: 'Single-vendor simplicity', tool: 'Mailchimp', reason: 'One login for basic email plus light SMS if volume stays low.' },
-            { label: 'Flash sale SMS', tool: 'Postscript', reason: 'Segmentation, quiet hours, and conversational recovery.' },
-            { label: 'Newsletter-first stores', tool: 'Mailchimp', reason: 'Familiar editor for brands not ready for ESP migration.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Graduate email from Mailchimp while Postscript owns SMS.' },
-          ]}
+  {
+    "label": "SMS depth",
+    "tool": "Postscript",
+    "reason": "Compliance, two-way text, and Shopify cart recovery maturity."
+  },
+  {
+    "label": "Single-vendor simplicity",
+    "tool": "Mailchimp",
+    "reason": "One login for basic email plus light SMS if volume stays low."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "Email evaluated against the existing audience and templates; no prescribed second sender or automatic phone migration."
+  },
+  {
+    "label": "Flash sale SMS",
+    "tool": "Postscript",
+    "reason": "Segmentation, quiet hours, and conversational recovery."
+  },
+  {
+    "label": "Newsletter-first stores",
+    "tool": "Mailchimp",
+    "reason": "Familiar editor for brands not ready for ESP migration."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="postscript-vs-mailchimp" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

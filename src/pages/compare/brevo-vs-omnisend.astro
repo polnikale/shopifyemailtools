@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Send economics', tool: 'Compare quotes', reason: 'Match contacts, sends, channels and peak months.' },
-            { label: 'Multichannel paths', tool: 'Test both', reason: 'Verify actual plan access and current permission.' },
-            { label: 'Service messages', tool: 'Assign ownership', reason: 'Demonstrate API or SMTP and purpose separation.' },
-            { label: 'Mobile recovery', tool: 'Test eligibility', reason: 'Mobile traffic alone does not authorize push.' },
-            { label: 'Shopify templates', tool: 'Inspect fields', reason: 'A preset name does not prove complete coverage.' },
-          ]}
+  {
+    "label": "Send economics",
+    "tool": "Compare quotes",
+    "reason": "Match contacts, sends, channels and peak months."
+  },
+  {
+    "label": "Multichannel paths",
+    "tool": "Test both",
+    "reason": "Verify actual plan access and current permission."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Prepare roast-specific coffee guidance and a separately eligible reorder campaign using Shopify order context."
+  },
+  {
+    "label": "Service messages",
+    "tool": "Assign ownership",
+    "reason": "Demonstrate API or SMTP and purpose separation."
+  },
+  {
+    "label": "Mobile recovery",
+    "tool": "Test eligibility",
+    "reason": "Mobile traffic alone does not authorize push."
+  },
+  {
+    "label": "Shopify templates",
+    "tool": "Inspect fields",
+    "reason": "A preset name does not prove complete coverage."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="brevo-vs-omnisend" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

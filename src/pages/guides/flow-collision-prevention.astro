@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from "../../components/ArticleSchema.astro";
 import FaqSection from "../../components/FaqSection.astro";
 import { site, description } from "../../content";
@@ -31,6 +32,8 @@ const faqs = [
     <a class="link" href="/guides">← All operator guides</a>
     <h1 class="hero-title mt-5">Make Shopify journeys share one dispatch decision</h1>
     <p class="mt-7 text-xl leading-9">Prevent conflicting promotions while keeping service events under explicit ownership.</p>
+<SequenzyStoreCandidate job={"one active writer for the message that remains useful"} test={"Make a welcome offer, recovery step and release campaign eligible together, then complete the order. Inspect which purpose survives and which jobs are cancelled."} boundary={"Frequency spacing is not ownership or cancellation. Keep every connected sender in the decision record."} />
+
   </section>
   <section class="container pb-12"><div class="prose-shopify"><h2>Inventory every message owner</h2><p>Include the ESP, popup sender, SMS app, subscription app, review app and Shopify notices. For each message record trigger, purpose, channel, eligibility, stop events, offer and owner. Frequency throttling limits volume; collision logic resolves contradictory intent. Two messages can conflict even when sent days apart if both promises remain active. This guide proposes an architecture, not a claim that a named ESP implements it automatically.</p></div></section>
   <section class="container pb-12"><div class="prose-shopify"><h2>Define the policy before the tags</h2><p>Treat permission, withdrawal and applicable service classification as eligibility decisions before promotional priority. Then choose among eligible journeys using current customer intent and your commercial promise. A cart may outrank browse; a recent purchase should end stale acquisition reminders. A promised signup benefit may need preservation even while discretionary welcome content waits. Order confirmations belong to a separate service owner rather than a universal promotional priority stack.</p></div></section>

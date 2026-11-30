@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'SMS specialization', tool: 'Postscript', reason: 'Drop execution, TCPA depth, and two-way conversational recovery.' },
-            { label: 'Unified email + SMS', tool: 'Sendlane', reason: 'One segment model without Klaviyo pricing.' },
-            { label: 'Flash sale SMS', tool: 'Postscript', reason: 'Quiet hours, segmentation, and reply routing under pressure.' },
-            { label: 'Email lifecycle', tool: 'Sendlane', reason: 'Browse, post-purchase, and winback in one builder.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided email playbooks paired with Postscript for SMS depth.' },
-          ]}
+  {
+    "label": "SMS specialization",
+    "tool": "Postscript",
+    "reason": "Drop execution, TCPA depth, and two-way conversational recovery."
+  },
+  {
+    "label": "Unified email + SMS",
+    "tool": "Sendlane",
+    "reason": "One segment model without Klaviyo pricing."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "A scoped email lifecycle candidate with current product and purchase events, alongside an independently qualified phone program."
+  },
+  {
+    "label": "Flash sale SMS",
+    "tool": "Postscript",
+    "reason": "Quiet hours, segmentation, and reply routing under pressure."
+  },
+  {
+    "label": "Email lifecycle",
+    "tool": "Sendlane",
+    "reason": "Browse, post-purchase, and winback in one builder."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="postscript-vs-sendlane" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

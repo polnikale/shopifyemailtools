@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site, description, pageTitle } from '../../content';
@@ -31,6 +32,8 @@ const faqs = [
     <a class="link" href="/use-cases">All use cases</a>
     <h1 class="hero-title mt-5">Shopify product launch email: access, allocation and availability</h1>
     <p>Coordinate the launch promise with the purchase path. A waitlist, an access window and reserved stock are different commitments; the email must say which one the buyer actually has.</p>
+<SequenzyStoreCandidate job={"a release invitation after early access converts"} test={"Change the announcement date and let an eligible early-access customer buy before the general release. Reapprove the promise and remove the completed offer."} boundary={"A waitlist does not grant access or reserve stock. The storefront must enforce the actual entitlement."} />
+
     <section class="py-8">
       <h2>Publish an access contract</h2>
       <p>Define the product and variants, eligible audience, release time and timezone, purchase limits and fulfillment promise. Decide whether access is public, gated or allocated. An early email alone does not prevent its link being shared, and send order cannot guarantee inbox arrival order.</p>

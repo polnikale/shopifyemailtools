@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site } from '../../content';
@@ -31,6 +32,8 @@ const faqs = [
     <a class="link" href="/use-cases">All use cases</a>
     <h1 class="hero-title mt-5">{title}</h1>
     <p class="mt-7 text-xl">{desc}</p>
+<SequenzyStoreCandidate job={"a maintained sending operation rather than an inbox promise"} test={"Authenticate a controlled domain, process an allowed test failure and keep a marketing withdrawal active through an import. Inspect the intended campaign and its current suppression."} boundary={"Sending acceptance is not inbox placement. Audience quality, source permission and the actual account\u2019s failure visibility need independent evidence."} />
+
     <section class="py-6"><h2>Separate the symptoms</h2><p>Record the sending platform, From domain, recipient domain, campaign or flow, timestamps and response codes. Distinguish a rejected message from an accepted message reported in spam. Acceptance is not proof of inbox placement. Compare the affected stream with an unchanged stream before changing templates or moving providers.</p></section>
     <section class="py-6"><h2>Check authentication on delivered messages</h2><p>Inspect headers from a controlled send through the actual production sending path. Google requires SPF or DKIM for all senders to personal Gmail accounts; its bulk-sender requirements add SPF, DKIM and DMARC, alignment, and one-click unsubscribe for marketing and subscribed messages. The linked Google guidance contains the full requirements and scope. Do not infer authentication success from a green DNS setup screen alone.</p></section>
     <section class="py-6"><h2>Map every sender before changing DNS</h2><p>List the systems sending campaigns, order updates, support replies and other mail. Assign a DNS owner and preserve a rollback record. Ask the sending provider to explain its required records and test each stream after a change. A separate subdomain is an organizational boundary, not a promise that order messages are insulated from reputation problems. Do not advance a DMARC enforcement policy on an arbitrary calendar without checking legitimate senders.</p></section>

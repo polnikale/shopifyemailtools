@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shipment-related jobs', tool: 'Evaluate both', reason: 'Verify the exact tracking integration, events and sender owner.' },
-            { label: 'Lifecycle coverage', tool: 'Evaluate both', reason: 'Demonstrate required welcome, browse, cart and replenishment paths.' },
-            { label: 'Support workload', tool: 'Measure in a pilot', reason: 'Compare inquiry volume without presuming a reduction.' },
-            { label: 'Segmentation', tool: 'Verify eligibility', reason: 'Check available fields, history and plan access in each account.' },
-            { label: 'Stack consolidation', tool: 'Model matched costs', reason: 'Include retained modules, migration, operations and reply labor.' },
-          ]}
+  {
+    "label": "Shipment-related jobs",
+    "tool": "Evaluate both",
+    "reason": "Verify the exact tracking integration, events and sender owner."
+  },
+  {
+    "label": "Lifecycle coverage",
+    "tool": "Evaluate both",
+    "reason": "Demonstrate required welcome, browse, cart and replenishment paths."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Prepare tea-care and replenishment drafts using the customer's actual purchased tin and current order context."
+  },
+  {
+    "label": "Support workload",
+    "tool": "Measure in a pilot",
+    "reason": "Compare inquiry volume without presuming a reduction."
+  },
+  {
+    "label": "Segmentation",
+    "tool": "Verify eligibility",
+    "reason": "Check available fields, history and plan access in each account."
+  },
+  {
+    "label": "Stack consolidation",
+    "tool": "Model matched costs",
+    "reason": "Include retained modules, migration, operations and reply labor."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="aftership-email-vs-klaviyo" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify SMS', tool: 'Postscript', reason: 'Drop campaigns, cart recovery, and TCPA tooling for DTC.' },
-            { label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Deal stages, lead scoring, and complex email branches.' },
-            { label: 'Two-way text', tool: 'Postscript', reason: 'Conversational recovery for product questions on mobile.' },
-            { label: 'Hybrid B2B + DTC', tool: 'ActiveCampaign', reason: 'Wholesale pipelines alongside consumer email automations.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Ecommerce email lifecycle if CRM complexity is overkill for DTC.' },
-          ]}
+  {
+    "label": "Shopify SMS",
+    "tool": "Postscript",
+    "reason": "Drop campaigns, cart recovery, and TCPA tooling for DTC."
+  },
+  {
+    "label": "CRM automation",
+    "tool": "ActiveCampaign",
+    "reason": "Deal stages, lead scoring, and complex email branches."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "Email around an actual commerce milestone while the CRM retains the account relationship and sales handoff."
+  },
+  {
+    "label": "Two-way text",
+    "tool": "Postscript",
+    "reason": "Conversational recovery for product questions on mobile."
+  },
+  {
+    "label": "Hybrid B2B + DTC",
+    "tool": "ActiveCampaign",
+    "reason": "Wholesale pipelines alongside consumer email automations."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="postscript-vs-activecampaign" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

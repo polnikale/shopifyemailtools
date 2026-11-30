@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -58,10 +59,28 @@ const faqs = [
       </header>
       <div class="mt-12 max-w-4xl">
         <TldrBox picks={[
-          { label: 'Existing Yotpo messaging', tool: 'Migration required', reason: 'The service is decommissioned; establish what records you still hold.' },
-          { label: 'Wholesale sales handoff', tool: 'Evaluate ActiveCampaign', reason: 'Demonstrate purchase-to-sales routing in the quoted configuration.' },
-          { label: 'Reviews and Loyalty', tool: 'Separate ownership', reason: 'Retain or replace these products independently of messaging.' },
-        ]} />
+  {
+    "label": "Existing Yotpo messaging",
+    "tool": "Migration required",
+    "reason": "The service is decommissioned; establish what records you still hold."
+  },
+  {
+    "label": "Wholesale sales handoff",
+    "tool": "Evaluate ActiveCampaign",
+    "reason": "Demonstrate purchase-to-sales routing in the quoted configuration."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Rebuild wholesale-sample education in Sequenzy from retained permission and current Shopify order context."
+  },
+  {
+    "label": "Reviews and Loyalty",
+    "tool": "Separate ownership",
+    "reason": "Retain or replace these products independently of messaging."
+  }
+]} />
+        <SequenzyComparisonJob slug="yotpo-email-sms-vs-activecampaign" />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>The retirement changes the decision</h2>

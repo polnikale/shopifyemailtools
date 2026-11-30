@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site, description, pageTitle } from '../../content';
@@ -31,6 +32,8 @@ const faqs = [
     <a class="link" href="/use-cases">All use cases</a>
     <h1 class="hero-title mt-5">Post-purchase email for Shopify: education after fulfillment</h1>
     <p>Build a sequence that helps buyers receive and use what they ordered. Timing should follow the relevant line item and fulfillment state, with a separate owner for order notifications.</p>
+<SequenzyStoreCandidate job={"education matching the actual delivered line"} test={"Split a shipment and replace one item while a care lesson waits. Deliver useful instructions for the retained product and hold an inappropriate add-on offer."} boundary={"Payment, dispatch and delivery differ. The store and support owner determine which facts are current."} />
+
     <section class="py-8">
       <h2>Map messages to actual fulfillment</h2>
       <p>Inventory every order confirmation, shipment, delivery and pickup message before adding marketing. Shopify documents event-triggered customer notifications and controls for particular shipping updates. Identify which system sends each message; adding a lifecycle tool should not accidentally duplicate existing notifications.</p>

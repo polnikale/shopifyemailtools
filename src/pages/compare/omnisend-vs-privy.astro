@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Post-capture lifecycle', tool: 'Omnisend', reason: 'Prebuilt cart, welcome, SMS, and push journeys.' },
-            { label: 'List capture', tool: 'Privy', reason: 'Popups, spin wheels, and onsite conversion.' },
-            { label: 'Multichannel', tool: 'Omnisend', reason: 'Email + SMS + push in one builder.' },
-            { label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Capture live in days with minimal setup.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks after Privy solves capture.' },
-          ]}
+  {
+    "label": "Post-capture lifecycle",
+    "tool": "Omnisend",
+    "reason": "Prebuilt cart, welcome, SMS, and push journeys."
+  },
+  {
+    "label": "List capture",
+    "tool": "Privy",
+    "reason": "Popups, spin wheels, and onsite conversion."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "A maintained email journey after the captured signup promise; test the current offer and cancellation after purchase."
+  },
+  {
+    "label": "Multichannel",
+    "tool": "Omnisend",
+    "reason": "Email + SMS + push in one builder."
+  },
+  {
+    "label": "Fast top-of-funnel",
+    "tool": "Privy",
+    "reason": "Capture live in days with minimal setup."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="omnisend-vs-privy" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

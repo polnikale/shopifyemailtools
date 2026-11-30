@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Popup list capture', tool: 'Privy', reason: 'Popups, wheels, banners with Shopify targeting.' },
-            { label: 'Enterprise SMS revenue', tool: 'Attentive', reason: 'Compliance, keywords, drops at volume.' },
-            { label: 'Early-stage budget', tool: 'Privy', reason: 'No Attentive minimums for young catalogs.' },
-            { label: 'Drop-day text GMV', tool: 'Attentive', reason: 'Infrastructure for high-volume promotional SMS.' },
-            { label: 'Sensible stack', tool: 'Both', reason: 'Privy capture feeding Attentive opted-in SMS.' },
-          ]}
+  {
+    "label": "Popup list capture",
+    "tool": "Privy",
+    "reason": "Popups, wheels, banners with Shopify targeting."
+  },
+  {
+    "label": "Enterprise SMS revenue",
+    "tool": "Attentive",
+    "reason": "Compliance, keywords, drops at volume."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Use Sequenzy for a customer-email welcome and purchased-item lesson while the merchant evaluates acquisition and SMS independently."
+  },
+  {
+    "label": "Early-stage budget",
+    "tool": "Privy",
+    "reason": "No Attentive minimums for young catalogs."
+  },
+  {
+    "label": "Drop-day text GMV",
+    "tool": "Attentive",
+    "reason": "Infrastructure for high-volume promotional SMS."
+  },
+  {
+    "label": "Sensible stack",
+    "tool": "Both",
+    "reason": "Privy capture feeding Attentive opted-in SMS."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="privy-vs-attentive" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

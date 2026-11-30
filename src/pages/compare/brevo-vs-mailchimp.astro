@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Send-volume economics', tool: 'Brevo', reason: 'Compare matched audience, feature and send-volume quotes.' },
-            { label: 'Hub familiarity', tool: 'Mailchimp', reason: 'Verify the editor, landing-page and survey requirements actually used.' },
-            { label: 'Transactional SMTP', tool: 'Brevo', reason: 'Verify product access and separate purpose, sender and queue ownership.' },
-            { label: 'Journey familiarity', tool: 'Mailchimp', reason: 'Measure effort on the same required journey fixtures.' },
-            { label: 'Lifecycle ceiling', tool: 'Both', reason: 'Test required events and branches before assuming any migration.' },
-          ]}
+  {
+    "label": "Send-volume economics",
+    "tool": "Brevo",
+    "reason": "Compare matched audience, feature and send-volume quotes."
+  },
+  {
+    "label": "Hub familiarity",
+    "tool": "Mailchimp",
+    "reason": "Verify the editor, landing-page and survey requirements actually used."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Keep a board-game allocation update separate from an optional newsletter and cart-recovery draft."
+  },
+  {
+    "label": "Transactional SMTP",
+    "tool": "Brevo",
+    "reason": "Verify product access and separate purpose, sender and queue ownership."
+  },
+  {
+    "label": "Journey familiarity",
+    "tool": "Mailchimp",
+    "reason": "Measure effort on the same required journey fixtures."
+  },
+  {
+    "label": "Lifecycle ceiling",
+    "tool": "Both",
+    "reason": "Test required events and branches before assuming any migration."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="brevo-vs-mailchimp" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

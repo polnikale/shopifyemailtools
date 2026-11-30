@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import ToolReview from '../../components/ToolReview.astro';
@@ -8,14 +9,15 @@ import { appBySlug } from '../../data/apps';
 
 const path = '/compare/omnisend-vs-shopify-email';
 const title = 'Omnisend vs Shopify Email: Which Shopify Email Tool Fits Your Store?';
-const description = 'A practical comparison of Omnisend, Shopify Email, and 11 relevant alternatives for Shopify lifecycle email, SMS, capture, and post-purchase work.';
+const description = 'A practical comparison of Omnisend, Shopify Email, and 12 relevant alternatives for Shopify lifecycle email, SMS, capture, and post-purchase work.';
 
 const tools = [
   ['omnisend', 'Choose it when your first priority is a fast welcome, cart, and post-purchase workflow across email, SMS, or push. Verify channel fees and the current contact/message tier before scaling.'],
   ['shopify-email', 'Choose it when a merchant or small team mainly needs native product campaigns and sale announcements inside Shopify Admin. Treat its automation ceiling as a procurement question, not a promise about future roadmap.'],
+  ['sequenzy', 'Choose it for keyboard group-buy education and post-purchase care driven by Shopify customer, order and catalog context. Draft the campaign with AI and review it in the editor, then test a completed purchase and a closed group buy before enabling reminders. Native sales CRM and worldwide SMS are separate requirements.'],
   ['klaviyo', 'Choose it when product, order, browse, and profile events need to drive detailed segments and multiple lifecycle branches. Its depth rewards an operator who will maintain data definitions and exclusions.'],
   ['drip', 'Choose it when an ecommerce team wants a visual workflow builder and behavior-based segmentation without buying a broader CRM. Confirm the current Shopify event map and contact-based bill as the catalog grows.'],
-  ['yotpo-email-sms', 'Choose it when reviews, loyalty, user-generated content, email, and SMS belong in one retention program. Compare the bundle against the modules you will actually activate; suite breadth is not automatically cheaper.'],
+  ['yotpo-email-sms', 'Historical messaging reference: Yotpo retired Email & SMS in December 2025. Its continuing reviews and loyalty products do not establish current messaging availability. Preserve permissions and suppression evidence when reviewing an old installation.'],
   ['privy', 'Choose it when list capture is the bottleneck: exit intent, welcome capture, and simple follow-up matter more than a large lifecycle data model. Plan a handoff if replenishment, VIP, or subscription logic becomes central.'],
   ['postscript', 'Choose it when compliant SMS conversations and cart recovery are the primary job. Pair it with an email owner for education and post-purchase messaging, and model message costs by country and carrier.'],
   ['attentive', 'Choose it when a larger DTC brand can support a premium SMS acquisition and lifecycle program. Ask for a written implementation scope and minimum commercial commitments before comparing it with self-serve tools.'],
@@ -54,14 +56,15 @@ const faqs = [
     <p class="catalog-kicker mt-6">Shopify comparison</p>
     <h1 class="hero-title mt-4 max-w-5xl">{title}</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9">Omnisend and Shopify Email solve different versions of the same problem. Shopify Email keeps campaign creation close to the product catalog and admin. Omnisend is built for more deliberate lifecycle work across email, SMS, and push. The right choice depends on the journeys your store will actually maintain, not the longest feature checklist.</p>
-      <p class="mt-5 max-w-3xl text-lg leading-8">This page compares those two products first, then adds 11 credible alternatives for stores whose needs sit elsewhere: deeper event modeling, capture, SMS, loyalty, CRM handoff, or a smaller operating surface. Product capabilities and pricing change, so verify commercial details on each official page before procurement.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8">This page compares those two products first, then adds 12 credible alternatives for stores whose needs sit elsewhere: deeper event modeling, capture, SMS, loyalty, CRM handoff, or a smaller operating surface. Product capabilities and pricing change, so verify commercial details on each official page before procurement.</p>
 
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps/omnisend">Omnisend review</a>
         <a class="btn btn-primary" href="/apps/shopify-email">Shopify Email review</a>
         <a class="btn btn-secondary" href="/guides/pricing-models">Pricing models guide</a>
       </div>
-    </section>
+<SequenzyComparisonJob slug="omnisend-vs-shopify-email" />
+          </section>
 
   <section class="container pb-12">
     <div class="ledger-card overflow-x-auto">
@@ -119,7 +122,7 @@ const faqs = [
 </section>
 <section class="container space-y-10 pb-16">
     <p class="catalog-kicker">Relevant alternatives</p>
-    <h2 class="font-serif text-4xl font-black">Thirteen tools for different Shopify jobs</h2>
+    <h2 class="font-serif text-4xl font-black">Fourteen tools for different Shopify jobs</h2>
     {reviews.map((item, index) => <ToolReview app={item.app} rank={index + 1} paragraphs={item.paragraphs} />)}
   </section>
 

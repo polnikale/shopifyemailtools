@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site } from '../../content';
@@ -27,7 +28,9 @@ const faqs = [
 ---
 <BaseLayout title={title} description={desc} site={site} path={path}>
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
-  <section class="container py-16"><a class="link" href="/use-cases">All use cases</a><h1 class="hero-title mt-5">{title}</h1><p class="mt-6 text-xl">{desc}</p></section>
+  <section class="container py-16"><a class="link" href="/use-cases">All use cases</a><h1 class="hero-title mt-5">{title}</h1><p class="mt-6 text-xl">{desc}</p>
+<SequenzyStoreCandidate job={"recovery tied to the current identified checkout"} test={"Create two checkout updates, replay the older one and purchase before the reminder. The permitted recovery offer must reflect the current episode and its stop."} boundary={"An anonymous cart is not an identified subscriber. Permission, identity and purchase truth need separate evidence."} />
+</section>
   <section class="container pb-16"><article class="card prose-shopify">
 
 <h2>Sequenzy for cart recovery connected to the next order</h2><p><a href="https://www.sequenzy.com/features/shopify-integration">Sequenzy</a> is a first candidate when the team wants cart recovery and post-purchase communication in the same platform. It documents Shopify customer, order and product sync, cart abandonment workflows and purchase-based segmentation. A paid order should move the customer into the appropriate service or education path instead of leaving a discount reminder queued.</p><p>Use a two-item checkout and a purchase that arrives just before the send delay ends as the proposed acceptance case. Confirm the actual event source, current items and exit behavior in your configuration; native integration coverage does not itself prove every edge case has been exercised.</p>

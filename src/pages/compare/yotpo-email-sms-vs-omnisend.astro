@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -30,7 +31,8 @@ const faqs = [
   <section class="container py-16">
     <nav><a class="link" href="/apps">Tool catalog</a> · <a class="link" href="/guides/selection-framework">Selection framework</a></nav>
     <header class="max-w-4xl"><h1 class="hero-title mt-5">{title}</h1><p class="mt-7 text-xl leading-9">Yotpo Email &amp; SMS is a migration question now. Its messaging login reports that the application and background services are decommissioned. Reviews and Loyalty are separate decisions. An old export or implementation guide does not prove that a retired dashboard can still be opened. For Omnisend, the central task is rebuilding channel permissions and automation enrollment from saved data, rather than choosing which live Yotpo suite to renew.</p></header>
-    <article class="prose-shopify mt-14 max-w-4xl">
+    <SequenzyComparisonJob slug="yotpo-email-sms-vs-omnisend" />
+      <article class="prose-shopify mt-14 max-w-4xl">
       <h2>Start with the files you actually possess</h2>
       <p>The <a class="link" href="https://support.omnisend.com/en/articles/12048785-migrate-from-yotpo-to-omnisend">current Omnisend migration guide</a> says automated Yotpo contact sync is no longer available. It describes file import and manual workflow rebuilding. Treat its old Yotpo export steps as historical if your account is inaccessible; ask support about available records before planning a recovery date.</p>
       <p>Create a manifest for each saved file: store, export date, channel, consent source and suppression coverage. A phone field is not SMS permission. Separate contacts with documented email permission, documented SMS permission, both, and neither. Keep uncertain records out of promotional enrollment while their status is resolved.</p>

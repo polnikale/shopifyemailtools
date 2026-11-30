@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -64,13 +65,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify popups', tool: 'Privy', reason: 'Exit intent, gamification, and storefront capture.' },
-            { label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Pipelines, lead scoring, and sales follow-up.' },
-            { label: 'Fast capture', tool: 'Privy', reason: 'Popups live in days with minimal setup.' },
-            { label: 'B2B + DTC hybrid', tool: 'ActiveCampaign', reason: 'Deal stages alongside marketing automation.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks for pure DTC when ActiveCampaign feels like overkill.' },
-          ]}
+  {
+    "label": "Shopify popups",
+    "tool": "Privy",
+    "reason": "Exit intent, gamification, and storefront capture."
+  },
+  {
+    "label": "CRM automation",
+    "tool": "ActiveCampaign",
+    "reason": "Pipelines, lead scoring, and sales follow-up."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "Store-event email with explicit consumer and stockist boundaries; a campaign platform is not a wholesale approval engine."
+  },
+  {
+    "label": "Fast capture",
+    "tool": "Privy",
+    "reason": "Popups live in days with minimal setup."
+  },
+  {
+    "label": "B2B + DTC hybrid",
+    "tool": "ActiveCampaign",
+    "reason": "Deal stages alongside marketing automation."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="privy-vs-activecampaign" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

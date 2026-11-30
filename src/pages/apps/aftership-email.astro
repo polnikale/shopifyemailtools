@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -61,6 +62,8 @@ const faqs = [
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">
         AfterShip Marketing supports lifecycle automation including welcome, browse and cart abandonment, back-in-stock, and winback. Delivery-related use cases require checking the connected Tracking or Returns events and product boundaries.
       </p>
+<SequenzyStoreCandidate job={"campaign preparation after a preorder ships"} test={"A vinyl preorder receives a partial shipment and an updated arrival estimate. Review the marketing follow-up against the actual fulfillment state."} boundary={"Tracking and returns products own their data; do not credit a campaign platform with a tracking integration that has not been demonstrated."} />
+
       <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">The keyboard, vinyl, climbing gear, tea, home goods, and camping examples below are proposed evaluation scenarios, not observed merchant tests. No outcome percentages are established here.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-secondary" href="/apps/sequenzy">Sequenzy review</a>
@@ -73,12 +76,32 @@ const faqs = [
     <TldrBox
       title="Verdict: AfterShip Email for Shopify"
       picks={[
-        { label: 'Role', tool: 'Lifecycle marketing', reason: 'Lifecycle marketing; verify connected delivery events.' },
-        { label: 'Best with', tool: 'Verified event source', reason: 'Evaluate connected events and separate product costs.' },
-        { label: 'Strength', tool: 'Flow controls', reason: 'Test conditions, delays and supported trigger splits.' },
-        { label: 'Pair with', tool: 'Sequenzy / Klaviyo', reason: 'Optional; demonstrate a requirement before adding a second sender.' },
-        { label: 'Skip if', tool: 'Overlapping journeys', reason: 'Required journeys already covered at acceptable total cost.' },
-      ]}
+  {
+    "label": "Role",
+    "tool": "Lifecycle marketing",
+    "reason": "Lifecycle marketing; verify connected delivery events."
+  },
+  {
+    "label": "Best with",
+    "tool": "Verified event source",
+    "reason": "Evaluate connected events and separate product costs."
+  },
+  {
+    "label": "Pair with",
+    "tool": "Sequenzy / Klaviyo",
+    "reason": "Store-aware campaign drafts alongside an independently owned delivery notification; verify current order and the actual marketing purpose."
+  },
+  {
+    "label": "Strength",
+    "tool": "Flow controls",
+    "reason": "Test conditions, delays and supported trigger splits."
+  },
+  {
+    "label": "Skip if",
+    "tool": "Overlapping journeys",
+    "reason": "Required journeys already covered at acceptable total cost."
+  }
+]}
     />
 
     <div class="prose-shopify mb-12">

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from "../../components/ArticleSchema.astro";
 import FaqSection from "../../components/FaqSection.astro";
 import { site, description } from "../../content";
@@ -31,6 +32,8 @@ const faqs = [
     <a class="link" href="/guides">← All operator guides</a>
     <h1 class="hero-title mt-5">Diagnose Shopify email delivery before changing tools</h1>
     <p class="mt-7 text-xl leading-9">Use authentication, recipient history and mailbox-level evidence to locate failures.</p>
+<SequenzyStoreCandidate job={"a campaign operation with inspectable failure handling"} test={"Authenticate a controlled sending setup, withdraw a preference and generate an allowed test failure. Review current suppression and the intended next action."} boundary={"API acceptance is not inbox arrival, and a supplier choice cannot guarantee reputation or placement."} />
+
   </section>
   <section class="container pb-12"><div class="prose-shopify"><h2>Draw the sender map</h2><p>List every system sending campaigns, cart reminders, account notices, review requests and shipping updates. For each, record visible From domain, return-path domain, DKIM signing domain, IP arrangement, suppression owner and accountable operator. Distinguish accepted delivery from inbox placement: a receiving server accepting a message does not prove that a person saw it. A platform migration alone does not repair recipient expectations or reputation.</p></div></section>
   <section class="container pb-12"><div class="prose-shopify"><h2>Verify the applicable mailbox rules</h2><p>Google distinguishes requirements for all senders from additional requirements for bulk senders to personal Gmail accounts. Its guidance recommends SPF, DKIM and DMARC, and requires one-click unsubscribe for applicable bulk marketing/subscribed messages. Yahoo also specifies bulk-sender authentication and one-click unsubscribe controls. Read each current policy for scope and implementation details rather than treating a footer link as a header-level unsubscribe mechanism. Authentication is necessary operational work, not an inbox guarantee.</p></div></section>

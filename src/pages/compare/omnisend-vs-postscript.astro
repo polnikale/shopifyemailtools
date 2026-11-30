@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Email + push lifecycle', tool: 'Omnisend', reason: 'Prebuilt ecommerce journeys with multichannel bundling.' },
-            { label: 'SMS specialization', tool: 'Postscript', reason: 'Compliance, two-way text, and Shopify SMS focus.' },
-            { label: 'Stack simplicity', tool: 'Omnisend', reason: 'One tool for three channels at moderate SMS volume.' },
-            { label: 'SMS revenue focus', tool: 'Postscript', reason: 'When text is a primary channel, not an add-on.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email playbooks paired with Postscript for SMS depth.' },
-          ]}
+  {
+    "label": "Email + push lifecycle",
+    "tool": "Omnisend",
+    "reason": "Prebuilt ecommerce journeys with multichannel bundling."
+  },
+  {
+    "label": "SMS specialization",
+    "tool": "Postscript",
+    "reason": "Compliance, two-way text, and Shopify SMS focus."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "A third email choice for purchase-aware follow-up; existing SMS and the regional paid beta require separate decisions."
+  },
+  {
+    "label": "Stack simplicity",
+    "tool": "Omnisend",
+    "reason": "One tool for three channels at moderate SMS volume."
+  },
+  {
+    "label": "SMS revenue focus",
+    "tool": "Postscript",
+    "reason": "When text is a primary channel, not an add-on."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="omnisend-vs-postscript" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

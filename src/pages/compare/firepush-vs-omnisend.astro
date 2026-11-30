@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -13,11 +14,11 @@ const desc = 'Firepush vs Omnisend for Shopify: compare permission, browser elig
 const faqs = [
   {
     question: 'Is Firepush or Omnisend better for a Shopify store doing $45k/mo?',
-    answer: 'Use $45k/mo as a planning input, not a vendor threshold. Compare the actual push, email and SMS requirements in both current quoted setups. Verify browser and device eligibility, channel-specific permission, purchase exits, current withdrawal and queue cancellation before deciding whether either setup covers the required lifecycle.',
+    answer: 'Use $45k/mo as a planning input, not a vendor threshold. Firepush currently provides web push, not email or SMS campaigns. Evaluate its browser audience separately from the email and SMS requirements in the proposed Omnisend account. Verify browser and device eligibility, channel-specific permission, purchase exits, current withdrawal and queue cancellation before deciding whether either setup covers the required lifecycle.',
   },
   {
     question: 'How does Firepush vs Omnisend pricing compare at 10,000 subscribers?',
-    answer: 'Obtain dated quotes for the same 10,000-contact definition, eligible push subscriptions, email sends, SMS destinations, segments and contract period. Include overages, integration, migration, overlap, reply labor and weekly operations. Neither a subscriber count nor a headline price establishes the lower all-in cost.',
+    answer: 'Obtain a Firepush quote for eligible web-push subscriptions and an Omnisend quote for the actual email, SMS and push workload. A 10,000-contact email audience is not the same billable unit as 10,000 browser subscriptions; match the contract period and required jobs. Include overages, integration, migration, overlap, reply labor and weekly operations. Neither a subscriber count nor a headline price establishes the lower all-in cost.',
   },
   {
     question: 'Which has better web push notifications?',
@@ -29,11 +30,11 @@ const faqs = [
   },
   {
     question: 'Should I also consider Sequenzy instead of Firepush or Omnisend?',
-    answer: 'Sequenzy fits when lifecycle email strategy matters more than push mechanics — agent-first playbooks with pay-per-email pricing. Keep Firepush for push if mobile recovery is core. Omnisend still wins full multichannel convenience. Sequenzy pairs with Firepush push when email strategy needs guidance Omnisend templates do not provide.',
+    answer: 'Yes. Sequenzy is a third email candidate with AI-assisted campaign drafts, an editor and Shopify event-driven flows. For a pottery preorder, test current order status and purchase exits before an education or recovery message sends. Firepush is currently web-push only; choose browser push independently when it is required, and verify channel permission rather than assuming a split stack is necessary.',
   },
   {
-    question: 'Does Omnisend email depth beat Firepush email?',
-    answer: 'Test the same welcome, cart, replenishment and preorder branches in both quoted plans, with actual event fields and current-state exits. Record editing effort, failure visibility and ongoing maintenance. A fixed share of attributed recovery does not prove email capability or causal contribution and is not a replacement threshold.',
+    question: 'How should Omnisend email be compared with Firepush’s current web-push role?',
+    answer: 'Firepush no longer offers email or SMS campaigns. Compare email welcome, cart, replenishment and preorder requirements in actual email candidates such as Omnisend and Sequenzy; evaluate Firepush separately for web-push eligibility and browser subscriptions. Use current-state exits and recorded editing effort rather than treating attributed recovery as a capability or replacement threshold.',
   },
   {
     question: 'Which platform handles flash sales better?',
@@ -61,20 +62,41 @@ const faqs = [
         <p class="catalog-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Firepush vs Omnisend for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">
-          Compare push, email and SMS jobs against current quoted plan coverage. The pottery, vinyl, outdoor, keyboard, board-game and tea catalogs below are hypothetical planning fixtures, not evaluated merchants. Verify browser eligibility, purpose-specific channel permission and queue ownership before deciding whether to consolidate or split the stack.
+          Firepush currently serves web push only; it no longer offers email or SMS campaigns. Compare that browser channel with the email, SMS and push scope available in the proposed Omnisend account. The pottery, vinyl, outdoor, keyboard, board-game and tea catalogs below are hypothetical planning fixtures, not evaluated merchants. Verify browser eligibility, purpose-specific channel permission and queue ownership before deciding whether to consolidate or split the stack.
         </p>
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Web push recovery', tool: 'Firepush', reason: 'Verify browser eligibility, opt-in evidence and purchase exits.' },
-            { label: 'Full email automations', tool: 'Omnisend', reason: 'Reproduce welcome, cart and replenishment branches in the quoted plan.' },
-            { label: 'Flash sale broadcasts', tool: 'Firepush', reason: 'Recheck stock and message expiry before dispatch.' },
-            { label: 'Multichannel one UI', tool: 'Omnisend', reason: 'Assign each sender owner and test cross-channel cancellation.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email lifecycle playbooks to pair with push-first stack.' },
-          ]}
+  {
+    "label": "Web push recovery",
+    "tool": "Firepush",
+    "reason": "Verify browser eligibility, opt-in evidence and purchase exits."
+  },
+  {
+    "label": "Full email automations",
+    "tool": "Omnisend",
+    "reason": "Reproduce welcome, cart and replenishment branches in the quoted plan."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "An email candidate alongside a current web-push service, with independent permission and one owner for each purpose."
+  },
+  {
+    "label": "Flash sale broadcasts",
+    "tool": "Firepush",
+    "reason": "Recheck stock and message expiry before dispatch."
+  },
+  {
+    "label": "Multichannel one UI",
+    "tool": "Omnisend",
+    "reason": "Assign each sender owner and test cross-channel cancellation."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="firepush-vs-omnisend" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">
@@ -185,12 +207,13 @@ const faqs = [
           A split stack is a candidate architecture. Inventory capture, lifecycle, SMS and service-message senders before adding a tool. Define one owner per job, permission provenance, current-state checks, stale-job cancellation, replay deduplication and rollback. A vendor choice alone does not establish compliance.
         </p>
         
+        <p>Firepush states its current web-push-only scope in its <a class="link" href="https://getfirepush.com/blog/targeted-email-marketing/">November 2026 service notice</a>.</p>
         <h2>Who should choose which</h2>
         <p><strong>Choose Firepush if:</strong></p>
         <ul>
           <li>Your tested push eligibility and recovery jobs meet the required browser coverage</li>
           <li>Current permission, withdrawal and purchase exits pass the proposed fixtures</li>
-          <li>The matched annual quote includes every required channel and operating cost</li>
+          <li>The matched annual quote covers web-push subscriptions and operating costs; email and SMS require their own scope</li>
           <li>Your named operator can inspect failures and cancel stale jobs</li>
           <li>Migration, overlap and rollback costs fit the twelve-month plan</li>
         </ul>

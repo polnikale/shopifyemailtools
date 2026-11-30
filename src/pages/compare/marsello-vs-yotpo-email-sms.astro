@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -49,7 +50,29 @@ const faqs = [
   <section class="py-14 md:py-20"><div class="container">
     <nav><a class="link" href="/compare">Comparisons</a></nav>
     <header class="max-w-4xl"><p class="catalog-kicker">Migration and buying decision</p><h1 class="hero-title mt-5">{title}</h1><p class="mt-7 text-xl leading-9">Evaluate Marsello when retail loyalty and POS transactions must drive messaging after Yotpo messaging retirement. Decide separately whether to retain Yotpo Reviews or Loyalty, and which ledger owns points.</p></header>
-    <div class="mt-12 max-w-4xl"><TldrBox picks={[{"label": "Retail loyalty candidate", "tool": "Marsello", "reason": "Demonstrate supported POS and ecommerce earn, redeem and reversal paths."}, {"label": "Existing review program", "tool": "Yotpo Reviews", "reason": "Retain if its separately evaluated collection and display jobs remain useful."}, {"label": "Points authority", "tool": "One ledger", "reason": "Decide ownership before enabling points-triggered marketing."}]} /></div>
+    <div class="mt-12 max-w-4xl"><TldrBox picks={[
+  {
+    "label": "Retail loyalty candidate",
+    "tool": "Marsello",
+    "reason": "Demonstrate supported POS and ecommerce earn, redeem and reversal paths."
+  },
+  {
+    "label": "Existing review program",
+    "tool": "Yotpo Reviews",
+    "reason": "Retain if its separately evaluated collection and display jobs remain useful."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Use current Shopify customer and order context to rebuild useful email education after a historical messaging change."
+  },
+  {
+    "label": "Points authority",
+    "tool": "One ledger",
+    "reason": "Decide ownership before enabling points-triggered marketing."
+  }
+]} />
+        <SequenzyComparisonJob slug="marsello-vs-yotpo-email-sms" /></div>
     <div class="mt-12 card overflow-x-auto"><table class="data-table">
       <thead><tr><th>Decision</th><th>Marsello receiving stack</th><th>Existing Yotpo services</th></tr></thead><tbody>
       <tr><td>Messaging</td><td>Evaluate current email/SMS offer and destination coverage</td><td>Email/SMS retired</td></tr>

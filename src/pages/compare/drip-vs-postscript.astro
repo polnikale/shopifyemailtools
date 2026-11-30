@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Email workflows', tool: 'Drip', reason: 'Reproduce education, purchase exits and paused-subscription handling.' },
-            { label: 'SMS specialization', tool: 'Postscript', reason: 'Verify current channel coverage, regional controls and reply routing.' },
-            { label: 'Operator control', tool: 'Drip', reason: 'Inspect event history and cancel stale jobs without losing suppressions.' },
-            { label: 'SMS revenue focus', tool: 'Postscript', reason: 'Use a holdout and matched costs before expanding attributed SMS revenue.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email playbooks paired with Postscript for SMS depth.' },
-          ]}
+  {
+    "label": "Email workflows",
+    "tool": "Drip",
+    "reason": "Reproduce education, purchase exits and paused-subscription handling."
+  },
+  {
+    "label": "SMS specialization",
+    "tool": "Postscript",
+    "reason": "Verify current channel coverage, regional controls and reply routing."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "Shopify-linked campaign drafts and order-aware email; assess any separately paid US/Canada SMS/MMS beta on its actual scope."
+  },
+  {
+    "label": "Operator control",
+    "tool": "Drip",
+    "reason": "Inspect event history and cancel stale jobs without losing suppressions."
+  },
+  {
+    "label": "SMS revenue focus",
+    "tool": "Postscript",
+    "reason": "Use a holdout and matched costs before expanding attributed SMS revenue."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="drip-vs-postscript" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

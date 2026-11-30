@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -43,11 +44,29 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Native baseline', tool: 'Shopify Messaging', reason: 'Campaigns and action-triggered marketing in Shopify.' },
-            { label: 'Additional app', tool: 'tinyEmail', reason: 'Evaluate its workflow and campaign tools against a specific unmet job.' },
-            { label: 'Cost decision', tool: 'Both', reason: 'Compare actual sends, Shopify eligibility and operating work.' },
-          ]}
+  {
+    "label": "Native baseline",
+    "tool": "Shopify Messaging",
+    "reason": "Campaigns and action-triggered marketing in Shopify."
+  },
+  {
+    "label": "Additional app",
+    "tool": "tinyEmail",
+    "reason": "Evaluate its workflow and campaign tools against a specific unmet job."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Use Sequenzy when a native newsletter baseline needs a maintained vinyl-release reminder with an explicit purchase exit."
+  },
+  {
+    "label": "Cost decision",
+    "tool": "Both",
+    "reason": "Compare actual sends, Shopify eligibility and operating work."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="tinyemail-vs-shopify-email" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

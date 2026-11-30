@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'SMS revenue channel', tool: 'Attentive', reason: 'Candidate: demonstrate keyword, drop, permission and reply workflows in the quoted plan.' },
-            { label: 'CRM + email automation', tool: 'ActiveCampaign', reason: 'Candidate: verify required dealer stages, scoring and nurture mappings.' },
-            { label: 'Hybrid wholesale + DTC', tool: 'Both', reason: 'Proposed split: verify integrations, permission mapping and one sender per job.' },
-            { label: 'Enterprise support', tool: 'Attentive', reason: 'Confirm actual onboarding, support scope and incident ownership in the quote.' },
-            { label: 'Automation logic depth', tool: 'ActiveCampaign', reason: 'Demonstrate required branches, goals and CRM actions in the current plan.' },
-          ]}
+  {
+    "label": "SMS revenue channel",
+    "tool": "Attentive",
+    "reason": "Candidate: demonstrate keyword, drop, permission and reply workflows in the quoted plan."
+  },
+  {
+    "label": "CRM + email automation",
+    "tool": "ActiveCampaign",
+    "reason": "Candidate: verify required dealer stages, scoring and nurture mappings."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Use Sequenzy for board-game preorder education and later product-care email rather than treat every preorder buyer as ready for another promotion."
+  },
+  {
+    "label": "Hybrid wholesale + DTC",
+    "tool": "Both",
+    "reason": "Proposed split: verify integrations, permission mapping and one sender per job."
+  },
+  {
+    "label": "Enterprise support",
+    "tool": "Attentive",
+    "reason": "Confirm actual onboarding, support scope and incident ownership in the quote."
+  },
+  {
+    "label": "Automation logic depth",
+    "tool": "ActiveCampaign",
+    "reason": "Demonstrate required branches, goals and CRM actions in the current plan."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="attentive-vs-activecampaign" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

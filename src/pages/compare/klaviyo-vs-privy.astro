@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Onsite capture', tool: 'Privy', reason: 'Popups, wheels, exit intent on PDPs.' },
-            { label: 'Lifecycle platform', tool: 'Klaviyo', reason: 'Browse, cart, replenishment, VIP, SMS.' },
-            { label: 'Pairing pattern', tool: 'Both', reason: 'Privy capture → Klaviyo monetization.' },
-            { label: 'Early-stage capture', tool: 'Privy', reason: 'Purpose-built list growth.' },
-            { label: 'Scale retention', tool: 'Klaviyo', reason: 'Shopify event depth at volume.' },
-          ]}
+  {
+    "label": "Onsite capture",
+    "tool": "Privy",
+    "reason": "Popups, wheels, exit intent on PDPs."
+  },
+  {
+    "label": "Lifecycle platform",
+    "tool": "Klaviyo",
+    "reason": "Browse, cart, replenishment, VIP, SMS."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Turn an opted-in camping preference into a useful product-selection email rather than a generic acquisition discount."
+  },
+  {
+    "label": "Pairing pattern",
+    "tool": "Both",
+    "reason": "Privy capture → Klaviyo monetization."
+  },
+  {
+    "label": "Early-stage capture",
+    "tool": "Privy",
+    "reason": "Purpose-built list growth."
+  },
+  {
+    "label": "Scale retention",
+    "tool": "Klaviyo",
+    "reason": "Shopify event depth at volume."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="klaviyo-vs-privy" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

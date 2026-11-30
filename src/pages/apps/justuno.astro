@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -60,6 +61,8 @@ const faqs = [
       <p class="catalog-kicker mt-6">Onsite capture evaluation</p>
       <h1 class="hero-title mt-5 max-w-5xl">{app.name} review for Shopify stores</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Justuno positions its current product around onsite list growth, popups and visitor identification. Evaluate the capture-to-sender handoff before assigning it a role in your Shopify stack. Preference collection, permission evidence and downstream welcome routing are separate jobs; demonstrate the installed integration rather than assuming a named ESP receives every field.</p>
+<SequenzyStoreCandidate job={"the email after a product-interest form"} test={"Choose a watch-strap preference, revise it before checkout and buy during the first follow-up. Inspect the receiving field and current product link."} boundary={"The onsite form or quiz owns collection and presentation; an email candidate does not replace every Justuno surface or experiment."} />
+
       <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">The skincare, outdoor-gear and product-release examples below are proposed evaluation cases, not deployments we performed. Use them to inspect form behavior, missing fields, duplicate submissions and the receiving sender before enabling live follow-up.</p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Availability checked November 25, 2026: the <a class="link" href="https://apps.shopify.com/justuno-pop-ups-email-conversion">Shopify listing</a> currently says the app is unavailable. <a class="link" href="https://www.justuno.com/">Justuno’s website</a> still markets popups, Spotlight and list growth. Confirm a supported Shopify installation and integration route directly before planning a new deployment; listing status alone does not establish that existing accounts stopped working.</p>
       <div class="mt-9 flex flex-wrap gap-3">
@@ -74,12 +77,32 @@ const faqs = [
     <TldrBox
       title="Verdict: Justuno for Shopify"
       picks={[
-        { label: 'Role', tool: 'Capture layer', reason: 'Evaluate popup and preference capture, then verify the receiving sender.' },
-        { label: 'Strength', tool: 'Quiz funnels', reason: 'Shade, fit, and collection interest tagging at opt-in.' },
-        { label: 'Pricing', tool: 'Current quote', reason: 'Match traffic, features, services and paired sender costs.' },
-        { label: 'Pairing', tool: 'Sequenzy / Klaviyo', reason: 'Verify destination integration and welcome field mapping.' },
-        { label: 'Mistake', tool: 'ESP replacement', reason: 'Demonstrate every required sender job before consolidation.' },
-      ]}
+  {
+    "label": "Role",
+    "tool": "Capture layer",
+    "reason": "Evaluate popup and preference capture, then verify the receiving sender."
+  },
+  {
+    "label": "Strength",
+    "tool": "Quiz funnels",
+    "reason": "Shade, fit, and collection interest tagging at opt-in."
+  },
+  {
+    "label": "Pairing",
+    "tool": "Sequenzy / Klaviyo",
+    "reason": "An email candidate after an approved onsite capture promise, with current field mapping and a purchase exit."
+  },
+  {
+    "label": "Pricing",
+    "tool": "Current quote",
+    "reason": "Match traffic, features, services and paired sender costs."
+  },
+  {
+    "label": "Mistake",
+    "tool": "ESP replacement",
+    "reason": "Demonstrate every required sender job before consolidation."
+  }
+]}
     />
 
     <div class="prose-shopify mb-12">

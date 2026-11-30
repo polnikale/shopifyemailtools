@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -66,10 +67,28 @@ const faqs = [
 
       <div class="mt-12 max-w-4xl">
         <TldrBox picks={[
-          { label: 'Existing email team', tool: 'Mailchimp', reason: 'Cost preservation of templates, audiences and approval habits.' },
-          { label: 'Consolidation candidate', tool: 'Privy', reason: 'Test forms and email together against the actual brief.' },
-          { label: 'Decision test', tool: 'Workflow fit', reason: 'Use group-buy closing and gift-buyer exclusions, not an order-count threshold.' },
-        ]} />
+  {
+    "label": "Existing email team",
+    "tool": "Mailchimp",
+    "reason": "Cost preservation of templates, audiences and approval habits."
+  },
+  {
+    "label": "Consolidation candidate",
+    "tool": "Privy",
+    "reason": "Test forms and email together against the actual brief."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Keep a tea-store newsletter distinct from the welcome promise made by each signup form."
+  },
+  {
+    "label": "Decision test",
+    "tool": "Workflow fit",
+    "reason": "Use group-buy closing and gift-buyer exclusions, not an order-count threshold."
+  }
+]} />
+        <SequenzyComparisonJob slug="privy-vs-mailchimp" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

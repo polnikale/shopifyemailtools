@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Speed to live', tool: 'Omnisend', reason: 'Prebuilt cart, welcome, and post-purchase in days.' },
-            { label: 'Workflow control', tool: 'Drip', reason: 'Visual canvas for custom branching and experiments.' },
-            { label: 'Multichannel', tool: 'Omnisend', reason: 'Email + SMS + push without extra tools.' },
-            { label: 'Operator builders', tool: 'Drip', reason: 'Hands-on logic without enterprise overhead.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided lifecycle playbooks if both feel like wrong-fit extremes.' },
-          ]}
+  {
+    "label": "Speed to live",
+    "tool": "Omnisend",
+    "reason": "Prebuilt cart, welcome, and post-purchase in days."
+  },
+  {
+    "label": "Workflow control",
+    "tool": "Drip",
+    "reason": "Visual canvas for custom branching and experiments."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "Campaign drafts and a product-specific reorder pilot with current subscription coverage, purchase exits and an explicit operator."
+  },
+  {
+    "label": "Multichannel",
+    "tool": "Omnisend",
+    "reason": "Email + SMS + push without extra tools."
+  },
+  {
+    "label": "Operator builders",
+    "tool": "Drip",
+    "reason": "Hands-on logic without enterprise overhead."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="omnisend-vs-drip" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

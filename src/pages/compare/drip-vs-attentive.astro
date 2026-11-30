@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Email workflow depth', tool: 'Drip', reason: 'Reproduce purchase exits and education branches with visible event history.' },
-            { label: 'SMS at enterprise scale', tool: 'Attentive', reason: 'Verify regional permission, withdrawal and peak queue controls.' },
-            { label: 'Solo ops budget', tool: 'Drip', reason: 'Price the same audience and include ongoing operator hours.' },
-            { label: 'Drop-day text revenue', tool: 'Attentive', reason: 'Separate attributed SMS orders from incremental contribution.' },
-            { label: 'Hybrid channel split', tool: 'Both', reason: 'Name each sender owner and cancel stale jobs across both queues.' },
-          ]}
+  {
+    "label": "Email workflow depth",
+    "tool": "Drip",
+    "reason": "Reproduce purchase exits and education branches with visible event history."
+  },
+  {
+    "label": "SMS at enterprise scale",
+    "tool": "Attentive",
+    "reason": "Verify regional permission, withdrawal and peak queue controls."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Use the keyboard order and product context to prepare setup guidance after a completed group buy."
+  },
+  {
+    "label": "Solo ops budget",
+    "tool": "Drip",
+    "reason": "Price the same audience and include ongoing operator hours."
+  },
+  {
+    "label": "Drop-day text revenue",
+    "tool": "Attentive",
+    "reason": "Separate attributed SMS orders from incremental contribution."
+  },
+  {
+    "label": "Hybrid channel split",
+    "tool": "Both",
+    "reason": "Name each sender owner and cancel stale jobs across both queues."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="drip-vs-attentive" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

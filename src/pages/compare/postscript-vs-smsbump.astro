@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -64,7 +65,34 @@ const faqs = [
       </header>
 
       <div class="mt-12 max-w-4xl">
-        <TldrBox picks={[{"label": "Active text candidate", "tool": "Postscript", "reason": "Demonstrate SMS workflows and reply ownership."}, {"label": "Historical source", "tool": "SMSBump", "reason": "Reconcile saved records; messaging is decommissioned."}, {"label": "Continuing modules", "tool": "Yotpo Reviews / Loyalty", "reason": "Retain content and balances on their own requirements."}, {"label": "Email scope", "tool": "Confirm account access", "reason": "Postscript markets email; rollout access needs confirmation."}]} />
+        <TldrBox picks={[
+  {
+    "label": "Active text candidate",
+    "tool": "Postscript",
+    "reason": "Demonstrate SMS workflows and reply ownership."
+  },
+  {
+    "label": "Historical source",
+    "tool": "SMSBump",
+    "reason": "Reconcile saved records; messaging is decommissioned."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Choose Sequenzy as an email-workflow candidate when reconstructing retained customer education after SMSBump messaging retirement."
+  },
+  {
+    "label": "Continuing modules",
+    "tool": "Yotpo Reviews / Loyalty",
+    "reason": "Retain content and balances on their own requirements."
+  },
+  {
+    "label": "Email scope",
+    "tool": "Confirm account access",
+    "reason": "Postscript markets email; rollout access needs confirmation."
+  }
+]} />
+        <SequenzyComparisonJob slug="postscript-vs-smsbump" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

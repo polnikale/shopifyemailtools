@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -48,7 +49,29 @@ const faqs = [
   <section class="py-14 md:py-20"><div class="container">
     <nav><a class="link" href="/compare">Comparisons</a></nav>
     <header class="max-w-4xl"><p class="catalog-kicker">Migration and buying decision</p><h1 class="hero-title mt-5">{title}</h1><p class="mt-7 text-xl leading-9">Evaluate Omnisend for capture and recovery after Yotpo messaging retirement. The buying decision is whether current channel identities, Shopify events and retained review or loyalty jobs can form a dependable receiving workflow.</p></header>
-    <div class="mt-12 max-w-4xl"><TldrBox picks={[{"label": "Capture and recovery", "tool": "Omnisend candidate", "reason": "Demonstrate form-source routing and current purchase exits."}, {"label": "Continuing modules", "tool": "Yotpo Reviews/Loyalty", "reason": "Keep useful jobs with explicit sender and event ownership."}, {"label": "Channel expansion", "tool": "Separate eligibility", "reason": "Phone or email identity alone does not authorize every channel."}]} /></div>
+    <div class="mt-12 max-w-4xl"><TldrBox picks={[
+  {
+    "label": "Capture and recovery",
+    "tool": "Omnisend candidate",
+    "reason": "Demonstrate form-source routing and current purchase exits."
+  },
+  {
+    "label": "Continuing modules",
+    "tool": "Yotpo Reviews/Loyalty",
+    "reason": "Keep useful jobs with explicit sender and event ownership."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Rebuild a consented product digest and a purchase-aware welcome flow using current Shopify data after the historical sender is retired."
+  },
+  {
+    "label": "Channel expansion",
+    "tool": "Separate eligibility",
+    "reason": "Phone or email identity alone does not authorize every channel."
+  }
+]} />
+        <SequenzyComparisonJob slug="omnisend-vs-yotpo-email-sms" /></div>
     <div class="mt-12 card overflow-x-auto"><table class="data-table">
       <thead><tr><th>Decision</th><th>Omnisend receiving stack</th><th>Existing Yotpo services</th></tr></thead><tbody>
       <tr><td>Messaging status</td><td>Current email/SMS/push catalog; verify account scope</td><td>Email/SMS retired</td></tr>

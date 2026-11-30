@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Browse, predictive CLV, variant-level triggers.' },
-            { label: 'Canvas visibility', tool: 'Drip', reason: 'Tag branches on one screen for ops teams.' },
-            { label: 'Browse recovery', tool: 'Klaviyo', reason: 'Collection-level mid-funnel revenue.' },
-            { label: 'GB state logic', tool: 'Drip', reason: 'Concurrent pre-order tag transitions visible.' },
-            { label: 'Agency ecosystem', tool: 'Klaviyo', reason: 'Larger Shopify specialist bench.' },
-          ]}
+  {
+    "label": "Shopify data depth",
+    "tool": "Klaviyo",
+    "reason": "Browse, predictive CLV, variant-level triggers."
+  },
+  {
+    "label": "Canvas visibility",
+    "tool": "Drip",
+    "reason": "Tag branches on one screen for ops teams."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Prepare coffee setup education from the purchased blend, then evaluate a separately eligible later reorder draft."
+  },
+  {
+    "label": "Browse recovery",
+    "tool": "Klaviyo",
+    "reason": "Collection-level mid-funnel revenue."
+  },
+  {
+    "label": "GB state logic",
+    "tool": "Drip",
+    "reason": "Concurrent pre-order tag transitions visible."
+  },
+  {
+    "label": "Agency ecosystem",
+    "tool": "Klaviyo",
+    "reason": "Larger Shopify specialist bench."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="klaviyo-vs-drip" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

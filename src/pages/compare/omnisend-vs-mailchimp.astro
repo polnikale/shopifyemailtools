@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Multichannel presets', tool: 'Omnisend', reason: 'Email, SMS, push journeys fast.' },
-            { label: 'Hub breadth', tool: 'Mailchimp', reason: 'Landing pages, surveys, familiarity.' },
-            { label: 'Mobile recovery', tool: 'Omnisend', reason: 'Push native in automations.' },
-            { label: 'Early broadcasts', tool: 'Mailchimp', reason: 'Known editor for simple sends.' },
-            { label: 'Shopify lifecycle', tool: 'Omnisend', reason: 'Ecommerce templates and triggers.' },
-          ]}
+  {
+    "label": "Multichannel presets",
+    "tool": "Omnisend",
+    "reason": "Email, SMS, push journeys fast."
+  },
+  {
+    "label": "Hub breadth",
+    "tool": "Mailchimp",
+    "reason": "Landing pages, surveys, familiarity."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Keep a recurring product digest distinct from a first-purchase education flow using Shopify customer context."
+  },
+  {
+    "label": "Mobile recovery",
+    "tool": "Omnisend",
+    "reason": "Push native in automations."
+  },
+  {
+    "label": "Early broadcasts",
+    "tool": "Mailchimp",
+    "reason": "Known editor for simple sends."
+  },
+  {
+    "label": "Shopify lifecycle",
+    "tool": "Omnisend",
+    "reason": "Ecommerce templates and triggers."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="omnisend-vs-mailchimp" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

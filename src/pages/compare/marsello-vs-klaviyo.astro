@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Loyalty + email unified', tool: 'Marsello', reason: 'Points, tiers, and email triggers in one retail-native stack.' },
-            { label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Predictive CLV, browse events, and flow sophistication.' },
-            { label: 'POS integration', tool: 'Marsello', reason: 'In-store earn-and-burn without third-party tag sync.' },
-            { label: 'Pure DTC segmentation', tool: 'Klaviyo', reason: 'Browse abandonment and CLV deciles without loyalty overhead.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks if loyalty is handled elsewhere.' },
-          ]}
+  {
+    "label": "Loyalty + email unified",
+    "tool": "Marsello",
+    "reason": "Points, tiers, and email triggers in one retail-native stack."
+  },
+  {
+    "label": "Shopify data depth",
+    "tool": "Klaviyo",
+    "reason": "Predictive CLV, browse events, and flow sophistication."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "Email around a separately authoritative loyalty ledger; verify current benefit entitlement after a return."
+  },
+  {
+    "label": "POS integration",
+    "tool": "Marsello",
+    "reason": "In-store earn-and-burn without third-party tag sync."
+  },
+  {
+    "label": "Pure DTC segmentation",
+    "tool": "Klaviyo",
+    "reason": "Browse abandonment and CLV deciles without loyalty overhead."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="marsello-vs-klaviyo" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

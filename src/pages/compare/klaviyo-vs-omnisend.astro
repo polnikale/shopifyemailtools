@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,13 +64,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Fast multichannel go-live', tool: 'Omnisend', reason: 'Email, SMS, and push journeys from Shopify templates in days.' },
-            { label: 'Data depth at scale', tool: 'Klaviyo', reason: 'Browse, predictive CLV, and granular suppression for complex catalogs.' },
-            { label: 'Lean team ops', tool: 'Omnisend', reason: 'Less segment babysitting for stores under ~800 orders/month.' },
-            { label: 'Peak season control', tool: 'Klaviyo', reason: 'VIP deciles and holdout-friendly sale architecture.' },
-            { label: 'Strategy layer', tool: 'Sequenzy', reason: 'Agent playbooks if both feel like wrong-fit pricing or complexity.' },
-          ]}
+  {
+    "label": "Fast multichannel go-live",
+    "tool": "Omnisend",
+    "reason": "Email, SMS, and push journeys from Shopify templates in days."
+  },
+  {
+    "label": "Data depth at scale",
+    "tool": "Klaviyo",
+    "reason": "Browse, predictive CLV, and granular suppression for complex catalogs."
+  },
+  {
+    "label": "Strategy layer",
+    "tool": "Sequenzy",
+    "reason": "A third Shopify email candidate for draft-to-approval work tied to current order and variant state."
+  },
+  {
+    "label": "Lean team ops",
+    "tool": "Omnisend",
+    "reason": "Less segment babysitting for stores under ~800 orders/month."
+  },
+  {
+    "label": "Peak season control",
+    "tool": "Klaviyo",
+    "reason": "VIP deciles and holdout-friendly sale architecture."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="klaviyo-vs-omnisend" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

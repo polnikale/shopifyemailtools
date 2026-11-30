@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site, description, pageTitle } from '../../content';
@@ -31,6 +32,8 @@ const faqs = [
     <a class="link" href="/use-cases">All use cases</a>
     <h1 class="hero-title mt-5">Shopify replenishment email: useful reorder timing</h1>
     <p>Help customers reorder consumables without pretending to know what remains in their cupboard. Start from product quantities and purchase history, then make the reminder easy to pause or correct.</p>
+<SequenzyStoreCandidate job={"a refill estimate that reflects extra supply"} test={"A tea buyer orders a larger tin, pauses the relevant subscription and buys again before an old reminder. Re-evaluate the useful interval and destination."} boundary={"Consumption is a merchant-owned estimate, not a measured fact about the household. Do not apply a universal schedule."} />
+
     <section class="py-8">
       <h2>Define the product and quantity model</h2>
       <p>Group only products that share a meaningful consumption pattern. Variant size, quantity purchased and bundles can change the interval. A repeat order may reflect a gift, stock-up purchase or promotion rather than an empty supply. Do not describe an estimated reorder date as a measured depletion date.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,7 +64,34 @@ const faqs = [
       </header>
 
       <div class="mt-12 max-w-4xl">
-        <TldrBox picks={[{"label": "Active lifecycle candidate", "tool": "Klaviyo", "reason": "Validate Shopify events and required email/SMS jobs."}, {"label": "Retired messaging", "tool": "Yotpo Email & SMS", "reason": "Not a current purchase or renewal alternative."}, {"label": "Content continuity", "tool": "Reviews / Loyalty", "reason": "Confirm module-specific data and request ownership."}, {"label": "Predictive branches", "tool": "Data eligibility", "reason": "Use a deterministic fallback when fields are absent."}]} />
+        <TldrBox picks={[
+  {
+    "label": "Active lifecycle candidate",
+    "tool": "Klaviyo",
+    "reason": "Validate Shopify events and required email/SMS jobs."
+  },
+  {
+    "label": "Retired messaging",
+    "tool": "Yotpo Email & SMS",
+    "reason": "Not a current purchase or renewal alternative."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Rebuild an eligible email welcome and product-care path in Sequenzy using retained permission evidence and current Shopify orders."
+  },
+  {
+    "label": "Content continuity",
+    "tool": "Reviews / Loyalty",
+    "reason": "Confirm module-specific data and request ownership."
+  },
+  {
+    "label": "Predictive branches",
+    "tool": "Data eligibility",
+    "reason": "Use a deterministic fallback when fields are absent."
+  }
+]} />
+        <SequenzyComparisonJob slug="klaviyo-vs-yotpo-email-sms" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -56,6 +57,8 @@ const faqs = [
       <p class="catalog-kicker mt-6">Loyalty, identity and campaign operations</p>
       <h1 class="hero-title mt-5 max-w-5xl">{app.name} review for Shopify stores</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Marsello combines loyalty with marketing tools for retailers using ecommerce, POS or both. Evaluate whether a shared reward ledger and customer history make the messaging program easier to operate. Checkout channel alone does not establish fit: an online-only store may have a substantial loyalty program, while a physical store may not need one.</p>
+<SequenzyStoreCandidate job={"reward communication after an offline correction"} test={"A tea-shop member redeems a benefit at the counter and returns part of the order before a points-related email. Verify current entitlement with the ledger owner."} boundary={"Sequenzy is the messaging candidate; POS matching, points and reward calculation remain external requirements."} />
+
       <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">The tea retailer, board-game café, pottery studio and keyboard shop below are proposed evaluation cases, not observed merchant tests. This review focuses on identity, reward-state changes and message ownership, without a measured rating or a supplier performance ranking.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-secondary" href="/compare/klaviyo-vs-yotpo-email-sms">Klaviyo vs Yotpo</a>

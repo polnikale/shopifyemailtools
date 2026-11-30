@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Workflow ownership', tool: 'Drip', reason: 'Demonstrate who maintains branches and reviews sale-week edits.' },
-            { label: 'Migration scope', tool: 'Sendlane', reason: 'Request written onboarding deliverables and exclusions.' },
-            { label: 'Recovery safety', tool: 'Drip', reason: 'Test purchase and withdrawal checks before queued delivery.' },
-            { label: 'Support coverage', tool: 'Sendlane', reason: 'Confirm continuing support terms against the same workload.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks if Drip maintenance and Sendlane pricing both feel heavy.' },
-          ]}
+  {
+    "label": "Workflow ownership",
+    "tool": "Drip",
+    "reason": "Demonstrate who maintains branches and reviews sale-week edits."
+  },
+  {
+    "label": "Migration scope",
+    "tool": "Sendlane",
+    "reason": "Request written onboarding deliverables and exclusions."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "A maintained email pilot that checks the retained product and current purchase before the next lifecycle message."
+  },
+  {
+    "label": "Recovery safety",
+    "tool": "Drip",
+    "reason": "Test purchase and withdrawal checks before queued delivery."
+  },
+  {
+    "label": "Support coverage",
+    "tool": "Sendlane",
+    "reason": "Confirm continuing support terms against the same workload."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="drip-vs-sendlane" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

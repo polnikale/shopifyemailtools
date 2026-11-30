@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Ecommerce workflows', tool: 'Drip', reason: 'Inspect branches, event history and cancellation of pending sends.' },
-            { label: 'Hub familiarity', tool: 'Mailchimp', reason: 'Inventory the forms, surveys and landing pages actually in use.' },
-            { label: 'GB state logic', tool: 'Drip', reason: 'Close a preorder while recovery is queued; verify cancellation.' },
-            { label: 'Early-stage simplicity', tool: 'Mailchimp', reason: 'Measure setup and weekly maintenance effort with the same fixtures.' },
-            { label: 'Browse event coverage', tool: 'Drip', reason: 'Verify browse identity, permission and purchase exits without assuming a ceiling.' },
-          ]}
+  {
+    "label": "Ecommerce workflows",
+    "tool": "Drip",
+    "reason": "Inspect branches, event history and cancellation of pending sends."
+  },
+  {
+    "label": "Hub familiarity",
+    "tool": "Mailchimp",
+    "reason": "Inventory the forms, surveys and landing pages actually in use."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Write a camping guide that differs for ultralight and family-tent interests, then connect follow-up to current customer and purchase context."
+  },
+  {
+    "label": "GB state logic",
+    "tool": "Drip",
+    "reason": "Close a preorder while recovery is queued; verify cancellation."
+  },
+  {
+    "label": "Early-stage simplicity",
+    "tool": "Mailchimp",
+    "reason": "Measure setup and weekly maintenance effort with the same fixtures."
+  },
+  {
+    "label": "Browse event coverage",
+    "tool": "Drip",
+    "reason": "Verify browse identity, permission and purchase exits without assuming a ceiling."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="drip-vs-mailchimp" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

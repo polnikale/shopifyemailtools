@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site, description, pageTitle } from '../../content';
@@ -31,6 +32,8 @@ const faqs = [
     <a class="link" href="/use-cases">All use cases</a>
     <h1 class="hero-title mt-5">Loyalty email for Shopify: balances, rewards and recognition</h1>
     <p>Help members understand what they have earned and how to use it. Choose email tooling around the loyalty ledger, account access and program rules before choosing templates.</p>
+<SequenzyStoreCandidate job={"messages based on an approved benefit episode"} test={"Requalify a member after a return and redeem the current benefit before its reminder. Inspect the correct episode and remaining entitlement."} boundary={"The loyalty system owns points, expiry and rewards. Sequenzy is not asserted to be a native points engine."} />
+
     <section class="py-8">
       <h2>Make the loyalty ledger authoritative</h2>
       <p>Write down which system owns membership, available points, pending points, tier and expiry. Email should display that record rather than calculate a second balance. Include the record timestamp and a link to the current account balance when synchronization can lag. A refunded order, redeemed reward or merged account can make yesterday’s email incorrect.</p>

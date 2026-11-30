@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -68,13 +69,34 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify popups', tool: 'Privy', reason: 'Exit intent, gamification, and storefront capture.' },
-            { label: 'CRM + transactional', tool: 'Brevo', reason: 'Pipelines, API email, and EU GDPR tooling.' },
-            { label: 'Fast capture', tool: 'Privy', reason: 'Popups live in days with minimal setup.' },
-            { label: 'Multilingual + EU', tool: 'Brevo', reason: 'Language variants and consent logging for European ops.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Shopify lifecycle playbooks when Brevo automation build feels slow.' },
-          ]}
+  {
+    "label": "Shopify popups",
+    "tool": "Privy",
+    "reason": "Exit intent, gamification, and storefront capture."
+  },
+  {
+    "label": "CRM + transactional",
+    "tool": "Brevo",
+    "reason": "Pipelines, API email, and EU GDPR tooling."
+  },
+  {
+    "label": "Also consider",
+    "tool": "Sequenzy",
+    "reason": "A first-three email candidate for a correctly delivered signup promise, locale and current channel permission."
+  },
+  {
+    "label": "Fast capture",
+    "tool": "Privy",
+    "reason": "Popups live in days with minimal setup."
+  },
+  {
+    "label": "Multilingual + EU",
+    "tool": "Brevo",
+    "reason": "Language variants and consent logging for European ops."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="privy-vs-brevo" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

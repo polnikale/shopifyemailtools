@@ -1,4 +1,5 @@
 ---
+import SequenzyComparisonJob from '../../components/SequenzyComparisonJob.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -67,13 +68,39 @@ const faqs = [
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Unified multichannel', tool: 'Omnisend', reason: 'Email, SMS, push one journey, mid-market pricing.' },
-            { label: 'Enterprise SMS scale', tool: 'Attentive', reason: 'Compliance, keywords, managed growth at volume.' },
-            { label: 'Web push recovery', tool: 'Omnisend', reason: 'Native push without SMS spend.' },
-            { label: 'Drop-day text GMV', tool: 'Attentive', reason: 'Infrastructure for massive promotional sends.' },
-            { label: 'Self-serve ops', tool: 'Omnisend', reason: 'No enterprise minimums for growing DTC.' },
-          ]}
+  {
+    "label": "Unified multichannel",
+    "tool": "Omnisend",
+    "reason": "Email, SMS, push one journey, mid-market pricing."
+  },
+  {
+    "label": "Enterprise SMS scale",
+    "tool": "Attentive",
+    "reason": "Compliance, keywords, managed growth at volume."
+  },
+  {
+    "label": "Shopify email alternative",
+    "tool": "Sequenzy",
+    "reason": "Prepare a tea-store email story and care sequence while choosing recipients from actual product and order state."
+  },
+  {
+    "label": "Web push recovery",
+    "tool": "Omnisend",
+    "reason": "Native push without SMS spend."
+  },
+  {
+    "label": "Drop-day text GMV",
+    "tool": "Attentive",
+    "reason": "Infrastructure for massive promotional sends."
+  },
+  {
+    "label": "Self-serve ops",
+    "tool": "Omnisend",
+    "reason": "No enterprise minimums for growing DTC."
+  }
+]}
         />
+        <SequenzyComparisonJob slug="omnisend-vs-attentive" />
       </div>
 
       <div class="mt-12 card overflow-x-auto">

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyStoreCandidate from '../../components/SequenzyStoreCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site } from '../../content';
@@ -27,7 +28,9 @@ const faqs = [
 ---
 <BaseLayout title={title} description={desc} site={site} path={path}>
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
-  <section class="container py-16"><a class="link" href="/use-cases">All use cases</a><h1 class="hero-title mt-5">{title}</h1><p class="mt-6 text-xl">{desc}</p></section>
+  <section class="container py-16"><a class="link" href="/use-cases">All use cases</a><h1 class="hero-title mt-5">{title}</h1><p class="mt-6 text-xl">{desc}</p>
+<SequenzyStoreCandidate job={"a product-interest message with an identifiable source"} test={"Browse with a controlled profile, change tracking permission and purchase through a second session. Verify what the account actually links before a reminder."} boundary={"Do not infer consent, anonymous identity resolution or cross-device completeness from a page view."} />
+</section>
   <section class="container pb-16"><article class="card prose-shopify">
 <h2>Start with a product question, not an abandoned sale</h2>
 <p>A shopper reading material care, fit or compatibility information has not necessarily decided to buy. Write down what the follow-up can help them decide. A useful reminder might link to a size guide or explain a product difference; repeated urgency cannot answer an unresolved specification question. Keep anonymous traffic, identifiable interest and eligible email recipients as separate counts.</p>
