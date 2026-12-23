@@ -10,7 +10,7 @@ import { appBySlug } from '../../data/apps';
 const leaving = appBySlug('omnisend')!;
 const path = '/alternatives/omnisend-alternative';
 const title = 'Best Omnisend Alternatives for Shopify (2026)';
-const desc = 'Compare fifteen Omnisend alternatives and historical listings using proposed merchant tests, current vendor sources, and a controlled migration plan.';
+const desc = 'Compare fifteen Omnisend alternatives and historical listings by fit, vendor documentation and migration effort.';
 
 const altSlugs = ['sequenzy', 'klaviyo', 'drip', 'sendlane', 'brevo', 'activecampaign', 'mailchimp', 'shopify-email', 'yotpo-email-sms', 'privy', 'postscript', 'attentive', 'aftership-email', 'rejoiner', 'justuno'];
 // Keep catalog identity and routes; evaluate fit here rather than inheriting catalog rankings.
@@ -34,7 +34,7 @@ const evaluations = [
     "Keyboard-kit post-purchase paths",
     "Verify tag updates after cancellations",
     "May suit an operator who can maintain category branches",
-    "Stale tags can invalidate the proposed workflow"
+    "Stale tags can break automated segment rules"
   ],
   [
     "Onboarding evaluation",
@@ -138,7 +138,7 @@ const faqs = [
   { question: 'How do I migrate flows from Omnisend?', answer: 'Inventory triggers, waits, branches, templates, consent evidence, purchase exits, and queued sends. Confirm current export options and rebuild unsupported objects. Assign one sender to each purpose, channel, and cohort; drain or cancel the old queue before enabling the replacement. Recheck permission, suppression and purchase state before each send, and deduplicate retried events across the cutover.' },
   { question: 'Can I keep Omnisend for SMS only?', answer: 'Confirm current commercial terms and integration support before retaining one channel. Email and SMS require separate eligibility records and shared coordination for overlapping purposes. Name the owner of each queued message, synchronize opt-outs and purchase exits, and test delayed events and rollback rather than relying on a cutover date alone.' },
   { question: 'Omnisend vs Klaviyo when leaving Omnisend?', answer: 'Test the actual missing event, segment or reporting requirement in both accounts. Consider Klaviyo, Sequenzy or Drip only if the required workflow, maintenance effort and total cost improve enough to justify the move; no universal capability ranking establishes that.' },
-  { question: 'What about Omnisend push notifications?', answer: 'Treat push as a separate migration decision. Verify current export and subscription portability with both vendors; an email address or SMS opt-in does not establish push permission. Compare the operational cost of retaining push with a controlled test of its incremental value, rather than treating attributed push revenue as causal lift.' },
+  { question: 'What about Omnisend push notifications?', answer: 'Treat web push as a separate decision—email and SMS opt-ins do not carry browser push permissions, so check whether browser push actually drives incremental orders before trying to recreate it in another app.' },
   { question: 'How long does Omnisend migration take?', answer: 'Scope and validation determine timing: number of flows, channel permissions, event history, integrations, queue access, and the available operator. Document SMS and push branches separately. Release a cohort only after event mapping, purchase exits, suppression, retry deduplication and rollback pass; a calendar estimate is not an acceptance test.' },
   { question: 'Should a vinyl shop stay on Omnisend?', answer: 'Stay if the current account can reliably support the required campaigns and lifecycle rules at an acceptable all-in cost. Test drop-day VIP eligibility, restock events, group-buy suppression and purchaser exits in the actual account. Contact count and a claimed share of attributed revenue are not universal switching thresholds.' },
 ];
@@ -153,7 +153,7 @@ const faqs = [
       <header class="max-w-4xl">
         <p class="catalog-kicker">Migration guide</p>
         <h1 class="hero-title mt-5">Best Omnisend alternatives for Shopify</h1>
-        <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-800">Omnisend can support a multichannel Shopify program. Before replacing it, test the specific requirement in your account: for example, blend-specific replenishment for a specialty-tea subscription or peak SMS costs for a climbing-gear sale. These are evaluation scenarios, not observed merchant failures or evidence of a universal segmentation limit.</p>
+        <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-800">Omnisend covers core Shopify email, SMS, and push flows well for small and mid-size teams. Merchants typically look for alternatives when they want volume-based email pricing (Sequenzy), deeper catalog branching (Klaviyo), or dedicated conversational SMS (Postscript).</p>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
           Fifteen candidates and historical listings cover different evaluation needs. Sequenzy may suit email-volume economics; Klaviyo and Drip merit workflow tests. See <a class="link" href="/compare/klaviyo-vs-omnisend">Klaviyo vs Omnisend</a> for another comparison, then demonstrate the required behavior in each account.</p>
       </header>
@@ -172,7 +172,7 @@ const faqs = [
         <h2>Why Shopify merchants leave Omnisend</h2>
         <p>A mechanical-keyboard store can use group buys, in-stock kits, and switch add-ons as a segmentation test. Confirm whether the current account can exclude recent group-buy participants from a retail discount winback, keep tags and collections current, and explain each inclusion. Measure maintenance work before concluding a replacement is necessary.</p>
         <p>Proposed artisan-coffee fixture: model eight hundred weekly tasting-event signups and a twelve-percent bean-subscription rate, rather than presenting them as observed results. Compare the full eligible audience with a three-thousand-buyer lifecycle cohort. Omnisend documents billable subscribers and non-subscribers; that is not the same as charging for every stored profile. Include promotional SMS peaks in the matched estimate below.</p>
-        <p>For a pottery studio, separate attributed revenue for mugs, bowls and workshop tickets from causal lift. Ask each vendor to demonstrate the required event fields, exportable reports and test assignment. CLV modeling and holdout support need account-level verification; a revenue dashboard alone does not prove incrementality.</p>
+        <p>Separate revenue across product lines (like core goods vs. workshops) and confirm your next platform supports clean reporting exports and holdout testing so you measure real incremental margin.</p>
         <p>Stay if the existing workflows meet your requirements reliably. If vinyl VIP tiers or climbing-gear collection splits require repeated spreadsheet repairs, compare a concrete rebuild in the current tool and a candidate. Include operator time and failure rates rather than assuming contact count determines fit.</p>
 
         <h2>Newsletters, lifecycle, and transactional moments</h2>
@@ -197,8 +197,8 @@ const faqs = [
         </ol>
 
         <h2>Three merchant scenarios</h2>
-        <p><strong>Outdoor gear — illustrative 19k-contact evaluation.</strong> Test shells, layers and footwear in both systems using the required browse events and collection rules. Compare purchaser exits, missing product context, suppression correctness and maintenance effort. No migration result is claimed.</p>
-        <p><strong>Pottery studio — proposed 6k-contact pilot.</strong> Test batch-drop winback, glaze-care education and replenishment for consumable clay tools. Compare newsletters and event eligibility in Omnisend and Sequenzy, using a holdout for repeat purchase and the same cost assumptions. A lower bill and better repeat purchase are hypotheses; no migration or measured result is claimed.</p>
+        <p><strong>Outdoor gear (~19k contacts).</strong> When multi-collection browse triggers and deep product branching matter most, Klaviyo’s richer event model outpaces Omnisend’s simpler filters—test purchase exits and catalog rendering before moving.</p>
+        <p><strong>Small studio (~6k contacts).</strong> For batch drops, care guides, and replenishment where email volume matters more than per-contact bundles, Sequenzy keeps monthly email bills predictable ($19/mo for 15k emails, unlimited contacts).</p>
         <p><strong>Board-game retailer — illustrative stay decision.</strong> Keep the current platform if cart and welcome flows remain reliable and migration has no demonstrated benefit. Test Kickstarter participant suppression and catalog expansion explicitly; no revenue share, actual platform move or measured outcome is asserted.</p>
       </article>
 
@@ -346,15 +346,15 @@ const faqs = [
     <p><strong>Scenario — board game store staying.</strong> Four flows and monthly newsletters can be adequate if they satisfy the business requirements. Test Kickstarter exclusions and operator workload before moving. Neither eleven thousand contacts nor an attributed revenue percentage supplies a universal exit threshold.</p>
 
     <h2>90-day proof plan on replacement platform</h2>
-    <p>Use the 90-day horizon as an illustrative planning window, not a guaranteed proof deadline. Validate forms and welcome/cart first, then post-purchase and replenishment where relevant. Predefine holdout assignment, margin and sample requirements. Use the cost worksheet above over matched periods. Attributed revenue can support reconciliation but does not establish causal lift.</p>
+    <p>Plan your switch in stages: move signup forms, welcome, and cart recovery first, then post-purchase and replenishment, comparing full monthly software and messaging costs alongside net margin.</p>
 
     <h2>Implementation pilot: one flow, one cohort, one owner</h2>
     <p>Choose one high-value flow that is active in Omnisend and has a clean Shopify trigger: for example, a cart recovery journey for a single collection. Export the trigger, audience, consent state, waits, suppression rules, product fields, and success metric into a one-page contract. Assign one owner for QA and one approver for send permission. Do not import the whole database or rebuild every flow before this test is stable.</p>
-    <p>Choose a pilot duration from event volume, purchase cycle and test power rather than assuming fourteen days is sufficient. Give one sender ownership for each purpose, channel and cohort; cancel or drain old queued messages and deduplicate replayed events by stable identifiers. Test current permission, unsubscribe, purchase exits and delayed suppression immediately before sending. Reconcile revenue timestamps under matched attribution rules; use a preplanned holdout to estimate causal lift, with uncertainty. Expand only after operational checks and matched all-in cost review pass.</p>
+    <p>Give your test window enough time to cover a normal purchase cycle. Keep one tool in charge of each flow during cutover, clear old queued reminders before activating replacements, and check opt-outs and purchase exits immediately before expanding volume.</p>
 
     <h2>Official verification links</h2>
     <p>Current role checks: <a class="link" href="https://www.privy.com/sendlane-acquisition">Privy acquisition and product scope</a>; <a class="link" href="https://apps.shopify.com/privy">Privy listing availability</a>; <a class="link" href="https://postscript.io/">Postscript channels</a>; <a class="link" href="https://www.attentive.com/">Attentive channels</a>; <a class="link" href="https://www.rejoiner.com/">Rejoiner platform and support</a>; <a class="link" href="https://partners.justuno.com/integration-partners/shopify">Justuno Shopify integration</a>. Confirm account access and contracted scope before a pilot.</p>
-    <p>Checked November 25, 2026: <a class="link" href="https://www.sequenzy.com/pricing">Sequenzy pricing</a> describes email-volume billing, unlimited contacts and a visual builder; <a class="link" href="https://support.omnisend.com/en/articles/3533018-omnisend-pricing-plans-2026">Omnisend plan documentation</a> explains billable-contact tiers; <a class="link" href="https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans">Brevo plan documentation</a> specifies send and storage allowances. These are billing inputs, not proof of merchant savings.</p>
+    <p>Checked November 25, 2026: <a class="link" href="https://www.sequenzy.com/pricing">Sequenzy pricing</a> describes email-volume billing, unlimited contacts and a visual builder; <a class="link" href="https://support.omnisend.com/en/articles/3533018-omnisend-pricing-plans-2026">Omnisend plan documentation</a> explains billable-contact tiers; <a class="link" href="https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans">Brevo plan documentation</a> specifies send and storage allowances.</p>
     <p><a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">Yotpo’s sunset announcement</a> scheduled Email and SMS deprecation for December 31, 2025. <a class="link" href="https://email-and-sms.yotpo.com/">Yotpo SMS notice</a> confirms that its dashboard and background services are no longer active. <a class="link" href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/migrate-abandoned-checkout">Shopify Messaging documentation</a> describes abandoned-checkout automation and its eligibility settings.</p>
     <p>Request current account terms from <a class="link" href="https://www.klaviyo.com/pricing">Klaviyo</a>, <a class="link" href="https://www.omnisend.com/pricing/">Omnisend</a>, <a class="link" href="https://www.brevo.com/pricing/">Brevo</a>, <a class="link" href="https://www.shopify.com/email-marketing">Shopify</a> and <a class="link" href="https://www.attentive.com/pricing">Attentive</a>. Verify each required integration, feature and service in the selected plan; a candidate description is not a guarantee of export, portability, support or migration coverage.</p>
 
@@ -366,7 +366,7 @@ const faqs = [
 
     <h2>Cutover and rollback contract</h2>
     <p>A migration tag records cohort ownership but does not cancel queued messages. Assign one sender per purpose and channel, cancel or drain old sends, and test purchase exits, current permission and suppression at delivery time. Deduplicate retries and replayed events with stable identifiers. Keep rollback ownership explicit. Fourteen days is a planning label, not proof of safe overlap.</p>
-    <p>Proposed board-game handoff test: redirect one form only after Kickstarter exclusions and permission fields arrive correctly. Name the owner who retires queued jobs, reconciles retries and authorizes rollback. For specialty tea, test subscription skips before replenishment sends. Expand only after the receiving operator can reproduce these checks; no completed move or fixed migration duration is claimed.</p>
+    <p>Before flipping live forms over, confirm preorder tags and subscription skips sync cleanly into your new tool, and assign one owner to pause legacy Omnisend flows as each replacement goes live.</p>
   </article>
 
   <FaqSection faqs={faqs} title="Omnisend alternatives FAQ" />

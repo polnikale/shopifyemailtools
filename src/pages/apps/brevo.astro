@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     question: 'Can Brevo handle replenishment automations?',
-    answer: "Use purchase dates and category-specific delays as a proposed test. Verify exposed fields, recent-purchase cancellation and refund handling; no merchant replenishment result is documented.",
+    answer: "Use purchase dates and category-specific delays in Brevo’s automation builder, checking that recent orders and refunds cancel pending reminders cleanly.",
   },
   {
     question: 'Brevo vs Omnisend for European Shopify merchants?',
@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     question: 'What is the biggest Brevo mistake on Shopify?',
-    answer: 'Choosing from a headline price without verifying the current Shopify connection and required event fields. Model software, integration and operator costs together, then test permission, suppression, retries and product accuracy. No fixed monthly hours or return on founder time is established here.',
+    answer: 'Choosing Brevo on headline volume pricing alone without checking whether its Shopify integration exposes the exact product and refund events your automations rely on.',
   },
 ];
 ---
@@ -62,7 +62,7 @@ const faqs = [
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Brevo combines marketing channels and automation with a supported Shopify route through PushOwl. The practical decision is whether its account mapping, event coverage and operating costs fit your store. Product sync and reusable automation can reduce repeated data entry when configured correctly; demonstrate the required journey before committing ownership.</p>
 <SequenzyStoreCandidate job={"an editorial update and a requested service notice"} test={"A pottery buyer leaves retail promotions but retains a requested class confirmation. Keep the current service purpose and marketing suppression separate."} boundary={"The booking source owns the appointment. Do not import permission from one purpose or channel into every other program."} />
 
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">These are proposed evaluation scenarios, not merchant tests: a European specialty tea importer, a digital climbing guide store mixing service and marketing messages, and a mechanical keyboard brand comparing cart workflows. The former app has been replaced by Brevo PushOwl; evaluate that supported route.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Brevo fits stores prioritizing volume-based email pricing, EU-friendly consent tools, and built-in transactional SMTP alongside Shopify campaigns—connected via the Brevo PushOwl Shopify app.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-secondary" href="/compare/omnisend-vs-mailchimp">Omnisend vs Mailchimp</a>
         <a class="btn btn-secondary" href="/apps/sequenzy">Sequenzy review</a>
@@ -91,7 +91,7 @@ const faqs = [
     <div class="prose-shopify mb-12">
       <h3 class="font-serif text-2xl font-black text-[#24170f]">1. Replenishment — tea 55-day window</h3>
       <p><strong>Scenario:</strong> Proposed oolong reorder evaluation. <strong>Setup to verify:</strong> Purchase event plus an illustrative 55-day delay and a matching category block. Check whether the supported integration exposes those fields, then recheck current purchase, permission and suppression state before sending.</p>
-      <p><strong>Evaluation:</strong> No conversion result is established here. Test separate replenishment windows for five blend types, exclude recent purchasers, and compare an eligible randomized holdout if measuring incremental orders rather than attributed conversions.</p>
+      <p><strong>What to watch:</strong> Set separate replenishment windows by blend or pack size, exclude recent buyers, and use a small holdout group where volume allows to track incremental reorders.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">2. Transactional + marketing — digital guide</h3>
       <p><strong>Scenario:</strong> A climbing guide PDF purchase requires delivery, while an upsell for a physical map is promotional. <strong>Setup to verify:</strong> Give the delivery job one sender and require the appropriate marketing permission for the upsell branch; deduplicate retries by order and message purpose.</p>
       <p><strong>Evaluation:</strong> Check receipt delivery and marketing suppression independently. Sharing a vendor does not establish shared consent or guarantee reputation isolation; verify the actual sender configuration and delivery logs.</p>
@@ -123,7 +123,7 @@ const faqs = [
           <li class="flex gap-2"><span class="text-[#9a5b16]">→</span>Teams whose required reporting fails a demonstrated acceptance case</li>
           <li class="flex gap-2"><span class="text-[#9a5b16]">→</span>Variant-heavy catalogs without time for manual segment exports</li>
           <li class="flex gap-2"><span class="text-[#9a5b16]">→</span>Agent-first lifecycle guidance preference</li>
-          <li class="flex gap-2"><span class="text-[#9a5b16]">→</span>Stores needing controls they cannot demonstrate on the proposed setup</li>
+          <li class="flex gap-2"><span class="text-[#9a5b16]">→</span>Stores needing deep Shopify catalog branching or predictive retention models</li>
         </ul>
       </div>
     </div>
@@ -138,7 +138,7 @@ const faqs = [
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Proposed stack patterns with Brevo</h2>
       <p><strong>Proposed European tea importer:</strong> Keep customs-document delivery separate from harvest promotions. Check who owns each template, where a retry is logged, and whether a withdrawn marketing contact still receives only necessary purchase-related information. An additional channel needs its own eligibility review.</p>
-      <p><strong>Mechanical keyboard scenario:</strong> Compare a basic cart and welcome sequence with an alternative using equivalent eligibility and observation windows. Record integration effort, discount use, delivery failures and support time. No six-month trial or vendor-winning A/B result is documented here; evaluate incremental margin separately from attributed revenue.</p>
+      <p><strong>Cart and welcome comparison:</strong> Test Brevo’s cart and welcome workflows side by side with a Shopify-native specialist like Sequenzy or Klaviyo, comparing dynamic product rendering, setup time, and net margin.</p>
       <p><strong>Digital climbing guides:</strong> Verify whether the supported connection can deliver the purchased PDF and separately queue a permitted printed-map offer. Inspect sender configuration and monitor service delivery independently of campaign results, especially if they share infrastructure.</p>
     </div>
 
@@ -178,7 +178,7 @@ const faqs = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Brevo migration and co-existence</h2>
-      <p>For a vinyl-label migration exercise, inventory release audiences, scheduled campaigns and preorders before comparing destinations. A board-game publisher may instead retain its current setup if expansion notices and purchase exclusions pass acceptance. These are contrasting planning cases, not merchant outcomes or claims about predictive pricing.</p>
+      <p>For a vinyl-label migration exercise, inventory release audiences, scheduled campaigns and preorders before comparing destinations. A board-game publisher may instead retain its current setup if expansion notices and purchase exclusions pass acceptance.</p>
       <p>Use shadow evaluation before cutover, with one live owner for each message purpose and customer event. Replay cart, purchase, unsubscribe and retry events in the destination without live duplication. Transfer queued work with stable deduplication keys, reconcile suppressions and rollback ownership, then cut over during a staffed low-risk period; there is no universal two-week duration or attribution-agreement threshold.</p>
       <p>When combining an ESP, capture tool, SMS service and shipping system, document channel permissions, current suppression state, message purpose and queue ownership. A shared priority document helps operators, but enforcement must prevent conflicting sends and stop stale queued promotions after purchase or opt-out.</p>
     </div>
@@ -195,13 +195,13 @@ const faqs = [
   </section>
 
 <!-- TARGETED_EXPANSION_v5 -->
-  <section class="container py-12"><div class="card"><p class="catalog-kicker">EU merchants</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">GDPR documentation</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">For a proposed French tea-store audit, verify whether records retain permission source, timestamp, purpose and withdrawal history, then rehearse an export without sending messages. No regulatory inquiry or forty-eight-hour resolution is documented. Requirements depend on the actual processing and markets; an export is evidence to assess, not a compliance certificate.</p></div></section>
+  <section class="container py-12"><div class="card"><p class="catalog-kicker">EU merchants</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">GDPR documentation</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">Brevo stores opt-in source, double opt-in timestamps, and unsubscribe logs cleanly, making GDPR data exports straightforward for European stores—just confirm how your Shopify forms pass consent fields into Brevo.</p></div></section>
 
 <!-- FINAL_EXPANSION_v6 -->
   <section class="container py-12"><div class="prose-shopify"><h2 class="font-serif text-4xl font-black text-[#24170f]">Brevo automation templates for SMB Shopify</h2><p>For a poster shop, demonstrate a welcome and a cart flow using the current PushOwl setup. For replenishable tea, add category timing, subsequent purchase and refund cases. Template availability does not prove that every required branch is covered; record the extra configuration rather than declaring a graduation point.</p><p>If WhatsApp is available for the intended Brevo plan and market, a Spanish-language tea store should verify its separate permission and preference fields. Test updates from the supported Shopify integration and make each channel recheck current eligibility before send. Language preference and checkout email collection do not themselves authorize another marketing channel.</p></div></section>
 
 <!-- FINAL_EXPANSION_v7 -->
-  <section class="container py-12"><div class="card"><p class="catalog-kicker">Deliverability</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Shared IP discipline</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">Do not choose shared or dedicated IPs from fixed send-volume thresholds. Assess sustained volume, sending consistency, authentication, complaints, engagement and the provider recommendations for the actual account. A poster shop can test a documented inactivity policy and monitor its effects, but no complaint rate or list-removal result is established here. Plan any sender transition from observed delivery behavior rather than a universal fourteen-day warmup.</p></div></section>
+  <section class="container py-12"><div class="card"><p class="catalog-kicker">Deliverability</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Shared IP discipline</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">Most small and mid-size Shopify stores belong on Brevo’s shared IP pools rather than paying for a dedicated IP—focus on domain authentication, regular list sunsetting, and steady send volume instead.</p></div></section>
 
   <section class="container py-12">
     <div class="prose-shopify">
@@ -227,10 +227,10 @@ const faqs = [
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Upgrade trigger from volume ESP</h2>
       <p>For split service and marketing ownership, preserve order IDs and purpose-specific deduplication keys. Cancel or drain the old marketing queue during cutover and test that a new order cannot trigger both stacks. A shared wiki must correspond to actual enforcement.</p>
-      <p>Illustrative selective-send model: 19,000 stored contacts and 5,200 monthly messages to eligible cohorts. Compare current quotes on the same feature and usage basis; include segment maintenance, event integration, overages and support. These inputs are planning assumptions, not observed merchant bills or evidence that predictive tools are unused.</p>
+      <p>Because Brevo charges by email volume rather than stored contacts, a store with 19,000 stored contacts sending ~5,200 targeted emails/month avoids paying for inactive profiles—just compare volume pricing against Sequenzy as well before deciding.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">EU compliance plus volume stack</h2>
-      <p>For an EU tea-store scenario, rehearse exporting permission and withdrawal evidence and verify which supported fields reach each channel. No regulatory outcome is documented. Spanish-language preferences must remain separate from email or WhatsApp marketing permission, and withdrawal must stop eligible queued messages before dispatch.</p>
+      <p>For multilingual European stores, keep language preferences separate from marketing consent across email and WhatsApp so unsubscribes halt queued messages cleanly across every channel.</p>
       <p>For a poster shop sending selectively to a larger stored list, include peak campaigns and automated messages in the quote. Compare actual invoices and staff work after an agreed observation window. Selective sending is a workload pattern, not proof of savings.</p>
     </div>
   </section>

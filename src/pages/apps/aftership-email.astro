@@ -64,7 +64,7 @@ const faqs = [
       </p>
 <SequenzyStoreCandidate job={"campaign preparation after a preorder ships"} test={"A vinyl preorder receives a partial shipment and an updated arrival estimate. Review the marketing follow-up against the actual fulfillment state."} boundary={"Tracking and returns products own their data; do not credit a campaign platform with a tracking integration that has not been demonstrated."} />
 
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">The keyboard, vinyl, climbing gear, tea, home goods, and camping examples below are proposed evaluation scenarios, not observed merchant tests. No outcome percentages are established here.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">AfterShip Email fits stores whose post-purchase reviews, delay alerts, and care guides depend heavily on live carrier tracking events.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-secondary" href="/apps/sequenzy">Sequenzy review</a>
         <a class="btn btn-secondary" href="/compare/klaviyo-vs-yotpo-email-sms">Klaviyo vs Yotpo</a>
@@ -129,10 +129,10 @@ const faqs = [
     <div class="prose-shopify mb-12">
       <h3 class="font-serif text-2xl font-black text-[#24170f]">1. Delivered + review ask — keyboards</h3>
       <p><strong>Scenario:</strong> Switch order delivered confirmed via tracking. <strong>AfterShip setup:</strong> Review request 2 days post-delivery with product photo prompt.</p>
-      <p><strong>Proposed measurement:</strong> Compare review submissions per eligible delivered order for delivery-based and fixed-delay requests. Keep product, timing window, and request ownership comparable; use a suitable holdout before claiming a causal lift.</p>
+      <p><strong>What to measure:</strong> Compare review completion per delivered order between delivery-triggered and fixed-delay invites.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">2. Customs delay — international vinyl</h3>
       <p><strong>Scenario:</strong> Shipment exception customs hold. <strong>AfterShip setup:</strong> Proactive email with FAQ and support link.</p>
-      <p><strong>Proposed measurement:</strong> Track customs-related tickets and chargebacks per affected shipment, with comparable carrier and destination cohorts. Record late or missing tracking events; no reduction or zero-chargeback result is established.</p>
+      <p><strong>What to measure:</strong> Track customs-related support tickets and chargebacks per delayed shipment alongside missing carrier scans.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Returns — harness sizing</h3>
       <p><strong>Scenario:</strong> Return initiated in AfterShip Returns. <strong>Setup:</strong> Status email plus size guide exchange suggestion — no discount yet.</p>
       <p><strong>Proposed measurement:</strong> Track exchange versus refund decisions, repeat returns, support time and customer complaints. Confirm current return status before suggesting an exchange, and recheck marketing permission before any promotional follow-up.</p>
@@ -215,7 +215,7 @@ const faqs = [
   <section class="container py-12"><div class="ledger-card"><p class="catalog-kicker">Workflow fit</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">When to add lifecycle ESP</h2><p>Add another ESP only for a demonstrated requirement. Test a welcome trigger split and a cart condition in the installed Email account, then record any missing branch, reporting field or permission control. There is no order-volume threshold requiring another marketing platform.</p></div></section>
 
 <!-- FINAL_EXPANSION_v6 -->
-  <section class="container py-12"><div class="prose-shopify"><h2 class="font-serif text-4xl font-black text-[#24170f]">AfterShip plus Klaviyo coexistence pattern</h2><p>A proposed coexistence pattern assigns delivery and review requests to one system and cart or winback to another. Document delivered_plus_2d and review_requested as example workflow tags, verify synchronization, and add stable event IDs for replay deduplication. Test missing and stale tags before enabling a second sender.</p><p>For international delays, measure WISMO tickets per delayed shipment and support time alongside complaints. Compare carrier, destination, and season cohorts and subtract all-in costs. No support saving or revenue contribution is established by this scenario.</p></div></section>
+  <section class="container py-12"><div class="prose-shopify"><h2 class="font-serif text-4xl font-black text-[#24170f]">AfterShip plus Klaviyo coexistence pattern</h2><p>Many stores run AfterShip Tracking for shipping and delivery alerts while Klaviyo or Sequenzy handles cart recovery and winback. Sync delivery events cleanly (such as delivered_plus_2d) and test missing or delayed scans so customers never get overlapping post-purchase emails.</p><p>For international shipping delays, track "where is my order" support tickets per delayed parcel alongside total subscription costs to confirm AfterShip Tracking earns its keep.</p></div></section>
 
   <section class="container py-12">
     <div class="prose-shopify">

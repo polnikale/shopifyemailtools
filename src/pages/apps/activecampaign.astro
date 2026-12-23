@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     question: 'What determines implementation readiness?',
-    answer: 'Required data arrives, reps receive the correct tasks, ordinary retail orders avoid deal creation, purchases cancel obsolete messages and an operator can pause or roll back the workflow. Staff coverage and unresolved mappings determine timing; no fixed launch duration is established.',
+    answer: 'You are ready to launch when Shopify order data arrives cleanly, sales reps receive wholesale tasks without retail orders cluttering pipelines, and purchases cancel queued follow-ups.',
   },
   {
     question: 'What should a CRM handoff acceptance test contain?',
@@ -60,7 +60,7 @@ const faqs = [
 <SequenzyStoreCandidate job={"commerce education before the sales owner responds"} test={"A stockist asks for a catalog after buying a sample. Reconcile the sample purchase and current sales assignment before the next retail email."} boundary={"The CRM remains responsible for opportunities and approval; Sequenzy is an email candidate, not a wholesale sales engine."} />
 
       <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">
-        All merchant scenarios below are illustrative planning examples, not observed results. Use them to evaluate the workflow: a $320 AOV custom turntable shop with quote requests, a hybrid wholesale tea Shopify account, and a vinyl DTC store assessing whether it needs sales CRM.
+        Common fits include high-AOV custom goods with quote requests, hybrid wholesale/DTC Shopify accounts, and stores weighing whether they actually need a built-in sales CRM.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-secondary" href="/compare/drip-vs-activecampaign">Drip vs ActiveCampaign</a>
@@ -94,15 +94,15 @@ const faqs = [
     <div class="prose-shopify mb-12">
       <h3 class="font-serif text-2xl font-black text-[#24170f]">1. Quote request — custom turntable</h3>
       <p><strong>Scenario:</strong> $2,400 build inquiry form submission. <strong>ActiveCampaign setup:</strong> CRM deal created, rep assigned, nurture sequence until call booked.</p>
-      <p> <strong>Proposed evaluation:</strong> Measure quote-to-order conversion against a pre-agreed baseline; no conversion lift is established here.</p>
+      <p> <strong>What to measure:</strong> Track quote-to-order conversion against your prior baseline.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">2. Wholesale tea onboarding</h3>
       <p><strong>Scenario:</strong> Hybrid Shopify wholesale tag applied. <strong>Setup:</strong> Branch B2B welcome with MOQ terms vs DTC consumer path.</p>
-      <p> <strong>Proposed evaluation:</strong> Check B2B/DTC routing and required fields in a sandbox; compare the same workflow requirements across vendors.</p>
+      <p> <strong>What to check:</strong> Test B2B vs. DTC routing and company fields in a staging store before launching.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Standard vinyl welcome — complexity check</h3>
-      <p> <strong>Scenario:</strong> $95 AOV, no sales team, unnecessary lead scoring. <strong>Proposed evaluation:</strong> Compare a marketing-only workflow with a CRM-linked workflow; record setup effort, maintenance ownership and current quotes before choosing.</p>
+      <p> <strong>Scenario:</strong> $95 AOV DTC store with no sales team. <strong>What to weigh:</strong> Compare ActiveCampaign against a marketing-only ESP like Sequenzy or Klaviyo so you do not pay for unused CRM seats.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">4. Site tracking — climbing gym bulk inquiry</h3>
       <p><strong>Scenario:</strong> Repeated visits to bulk order page without purchase. <strong>Setup:</strong> Score threshold triggers sales email with custom quote CTA.</p>
-      <p> <strong>Proposed evaluation:</strong> Measure qualified inquiries from the scored segment; use a comparison group before attributing lift to scoring.</p>
+      <p> <strong>What to measure:</strong> Track qualified inquiries from the scored segment against an unscored control.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -173,7 +173,7 @@ const faqs = [
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">ActiveCampaign in a three-layer Shopify stack</h2>
       <p>ActiveCampaign makes sense when Shopify journeys overlap with consultative sales, wholesale, or high-ticket follow-up.</p>
-      <p>The <a class="link" href="https://www.activecampaign.com/pricing">current pricing matrix</a> separates marketing plans from enhanced CRM add-ons, including Pipelines and Sales Engagement. Lead scoring is listed within Pipelines. Budget the actual seats, sends and components rather than assuming every marketing subscription includes a sales system. Reviewed November 25, 2026; no dollar price or supplier saving is established.</p>
+      <p>ActiveCampaign’s <a class="link" href="https://www.activecampaign.com/pricing">pricing</a> separates email marketing tiers from CRM add-ons like Pipelines and Sales Engagement (where lead scoring lives). Budget seats and add-ons together rather than assuming every email tier includes the full CRM.</p>
       
     </div>
   </section>
@@ -238,7 +238,7 @@ const faqs = [
       <p>
         <strong>Scenario B — Custom keyboard consults.</strong> Route qualified build requests from a permission-aware survey into a sales pipeline; test promotional suppression while the deal is open.
       </p>
-      <p><strong>Scenario C — Marketing-only tea DTC.</strong> Reproduce welcome and replenishment without creating deals. Compare maintenance and matched quotes with another viable setup. No six-month migration, unused-seat bill or replacement outcome is established.</p>
+      <p><strong>Scenario C — Marketing-only DTC store.</strong> If you only run welcome, cart, and replenishment flows without sales deals, compare ActiveCampaign’s cost and maintenance against Sequenzy or Klaviyo.</p>
       <ul>
         <li>Retention and sales ops genuinely share one database requirement?</li>
         <li>Rep follow-up workflows justify CRM complexity over Klaviyo plus HubSpot?</li>
@@ -250,7 +250,7 @@ const faqs = [
       </p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Pipeline hygiene before Shopify depth investment</h2>
-      <p> Empty deal stages do not by themselves determine the bill. Audit paid add-ons, seats and contact accounting alongside the usefulness of the pipeline. For custom keyboard consults, test survey-to-pipeline routing and promotional suppression during an active deal. Verify queued messages as well as new enrollments; no effect on discount behavior is established here.</p>
+      <p>Audit CRM add-ons, seats, and contact tiers alongside how actively your team uses deal pipelines, and make sure open sales quotes suppress automated retail promo emails.</p>
       <p>A team without a sales process can evaluate the marketing plan independently of CRM add-ons. Remove unused branches only after identifying their recipients and queued jobs. Preserve suppression records and campaign history needed for future eligibility and reconciliation.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Split-stack documentation</h2>

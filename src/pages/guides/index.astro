@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     "question": "What should a completed reading task produce?",
-    "answer": "A store-specific artifact with an owner: a scorecard, cost model, cutover map, eligibility rule, offer register or measurement plan. Record unresolved decisions and proposed checks; reading alone does not validate a workflow."
+    "answer": "A concrete internal doc with an owner—a vendor scorecard, pricing model, cutover checklist, exclusion matrix, or coupon register—rather than notes nobody revisits."
   }
 ];
 ---
@@ -64,14 +64,14 @@ const faqs = [
   </section>
   <section class="container py-12"><div class="prose-shopify">
     <h2>Turn reading into an assigned change</h2>
-    <p>Use one handoff record: observed problem, affected audience, current sender, proposed change, dependency, owner, acceptance evidence and recovery action. Link the current configuration or export and date it. Keep a proposed test distinct from an executed test with captured results. If the data needed for a decision is missing, assign its collection rather than treating an example in a guide as your baseline.</p>
-    <p>For a new retention hire, a useful proposed sequence is to inventory live senders and permissions first, map overlaps and active offers next, and then review audience and measurement definitions. Procurement can wait until the inventory shows a capability gap. During a migration, change that order to address cutover dependencies; an arbitrary reading calendar should not override a live operational risk.</p>
+    <p>Keep one lightweight handoff record for every major change: the problem, affected segment, current sender, planned update, owner, and rollback plan, linked directly to your live flow settings.</p>
+    <p>For a new retention hire, start by inventorying live senders and consent rules, then map overlapping flows and active coupon codes, and finally align on attribution and segment definitions before evaluating new tools.</p>
     <h2>Three proposed routing examples</h2>
     <p><strong>A bill has increased:</strong> collect billed audience counts, send volume, add-ons and renewal terms; use the pricing worksheet before deleting contacts or switching platforms. Take the resulting requirements into selection. This is a diagnostic path, not evidence that any vendor is cheaper.</p>
     <p><strong>A shopper reports two incompatible offers:</strong> preserve the messages, code terms and event history. The collision guide helps assign dispatch ownership; the discount guide helps reconcile outstanding promises and redemption rules. Do not infer an unsubscribe improvement or a revenue gain from fixing the configuration.</p>
-    <p><strong>A repeat-purchase program is proposed:</strong> use replenishment to decide product eligibility and reorder context, segmentation to define the audience, and attribution to design evaluation. Subscription status and recent purchases may change eligibility. These are proposed planning examples, not merchant case studies.</p>
+    <p><strong>Building a repeat-purchase program:</strong> combine the replenishment guide for reorder timing, the segmentation guide for audience rules, and the attribution guide for measuring incremental lift while suppressing active subscribers and recent buyers.</p>
     <h2>Use the rest of the site for a different job</h2>
-    <p><a class="link" href="/use-cases">Use-case playbooks</a> focus on individual workflows. <a class="link" href="/for">Store-type pages</a> add product and audience constraints. <a class="link" href="/apps">App pages</a> and <a class="link" href="/compare">comparisons</a> help investigate suppliers after requirements are clear. Verify current capabilities and terms directly before committing; this hub does not establish a winner or certify those pages.</p>
+    <p><a class="link" href="/use-cases">Use-case playbooks</a> focus on individual workflows. <a class="link" href="/for">Store-type pages</a> add product and audience constraints. <a class="link" href="/apps">App pages</a> and <a class="link" href="/compare">comparisons</a> help you evaluate platforms once your requirements are clear.</p>
     <p>Sequenzy may be included in a candidate demonstration alongside other tools that meet your requirements. Bring the same scenarios and evidence requests to each supplier. Keep unresolved integration, pricing, operator and jurisdiction questions in the decision record instead of assuming a recommendation resolves them.</p>
   </div></section>
   <FaqSection faqs={faqs} title="Operator guides hub FAQ" />

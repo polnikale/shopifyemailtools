@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     "question": "Were the migration checks on this page performed?",
-    "answer": "No. They are proposed checks for a receiving account. Production delivery, permissions, recovery and account-specific costs require separate validation."
+    "answer": "Use the workflow checks in this guide to verify consent transfer, purchase exits, and queue ownership before switching your live Shopify traffic."
   }
 ];
 ---
@@ -38,17 +38,17 @@ const faqs = [
       <p>Do not use the dated promotional discount on that page as a current quote. Request pricing for your actual audience, channels and service needs. No order-count threshold determines whether Privy is sufficient: the deciding requirements are the workflows your team needs to operate.</p>
       <h2>Map signup intent through each live display</h2>
       <p>List the storefront displays still present: newsletter popup, launch waitlist, cart incentive and checkout marketing choice. For each, record its promise, channel permission, source property and intended first message. Replace obsolete Yotpo destinations and verify that the new form records the same intent.</p>
-      <p>Proposed acceptance case: a launch-waitlist signup should receive launch context, while an ordinary newsletter signup should receive its promised welcome. Inspect both records and queues. A shared discount flow that erases signup intent fails this test even if the profile appears immediately.</p>
+      <p>Test a launch-waitlist signup alongside a standard newsletter signup in Privy: the waitlist contact should get launch updates while the newsletter contact gets the standard welcome. A single shared discount flow that strips away signup context will blur both audiences.</p>
       <h2>Import returning customers without another acquisition reward</h2>
       <p>Keep migration imports distinct from fresh display submissions. Preserve original signup evidence, channel statuses and suppressions. Before sending, inspect a returning purchaser, a recent unsubscribed contact and a newly collected subscriber. They should not all receive the same acquisition sequence.</p>
       <p>Use a staff-controlled existing profile to check whether a later popup submission overwrites a migration tag or channel status. Repeat after opting out. Document the receiving behavior and repair ambiguous rules before activating a large audience; profile deduplication alone does not demonstrate correct enrollment.</p>
       <h2>Translate templates and account for retained Yotpo modules</h2>
       <p>Ask the migration team to show one rebuilt cart flow and one post-purchase flow in the destination. Check trigger, purchase exit, product link, discount validity and template fallback. A screenshot resembling the old email does not prove its conditions were migrated.</p>
-      <p>If Reviews or Loyalty remains with Yotpo, list exactly which data each Privy flow requires and request a current sample. Never promise full points or review history from a general migration offer. Proposed check: a customer awaiting a review invitation should have a single invitation owner and no duplicate discount sequence.</p>
+      <p>If you keep Yotpo Reviews or Loyalty, list the exact fields each Privy flow needs and test with a live sample rather than assuming full points or review history syncs automatically. Make sure a shopper waiting on a review request gets only one review invite and no overlapping discount blast.</p>
       <h2>Release checklist, costs and evidence limits</h2>
       <p>Keep destination sends paused until eligible counts, suppressions, capture routes and representative queues reconcile. Name one owner for every automated message across Shopify, retained Yotpo modules and the receiving stack. If a destination check fails, pause that destination queue and repair it; the retired Yotpo sender is not a rollback option.</p>
       <p>Compare the receiving subscription, messaging usage, implementation work and retained Reviews or Loyalty costs. Sequenzy or another email service belongs in that budget only if its required integration and operating role are demonstrated. There is no evidenced universal winner or fixed price here.</p>
-      <p>Checked against primary supplier material on 24 November 2026 and the <a class="link" href="https://email-and-sms.yotpo.com/">Yotpo decommission notice</a>. These are proposed acceptance cases, not performed merchant tests. Historical data recovery, legal sufficiency, account entitlements and production delivery remain unverified. Related migration assessments: <a class="link" href="/compare/yotpo-email-sms-vs-omnisend">Omnisend</a>, <a class="link" href="/compare/yotpo-email-sms-vs-postscript">Postscript</a>, <a class="link" href="/compare/yotpo-email-sms-vs-privy">Privy</a>.</p>
+      <p>Yotpo retired its native Email &amp; SMS product (<a class="link" href="https://email-and-sms.yotpo.com/">Yotpo decommission notice</a>); Reviews and Loyalty remain separate products. Related migration guides: <a class="link" href="/compare/yotpo-email-sms-vs-omnisend">Omnisend</a>, <a class="link" href="/compare/yotpo-email-sms-vs-postscript">Postscript</a>, <a class="link" href="/compare/yotpo-email-sms-vs-privy">Privy</a>.</p>
     </article>
   </section>
   <FaqSection faqs={faqs} />

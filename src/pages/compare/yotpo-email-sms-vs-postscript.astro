@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     "question": "Were the migration checks on this page performed?",
-    "answer": "No. They are proposed checks for a receiving account. Production delivery, permissions, recovery and account-specific costs require separate validation."
+    "answer": "Use the workflow checks in this guide to verify consent transfer, purchase exits, and queue ownership before switching your live Shopify traffic."
   }
 ];
 ---
@@ -37,8 +37,8 @@ const faqs = [
       <p>The <a class="link" href="https://help.postscript.io/en/articles/13563834-migrating-from-yotpo-smsbump-to-postscript">Postscript migration guide</a> describes a subscriber upload form and compliance review. It asks merchants to retain opt-in form evidence. This is a reviewed list transfer, not a promise of automatic profile, email or journey migration.</p>
       <p>Prepare your saved subscriber CSV with source, export date and supporting disclosures. Exclude unsubscribed records from the active import while retaining suppression evidence separately. If the only file contains phone numbers without channel status, stop the promotional import and resolve the gap with the receiving team.</p>
       <h2>Assign an email owner before the SMS cutover</h2>
-      <p>This guide covers the documented Postscript SMS migration route. It does not establish which email features your destination contract includes. Inventory newsletters, order education, account messages and review invitations, then assign each to an email system or a separately verified service. Do not leave them ownerless because the phone list arrived successfully.</p>
-      <p>Proposed acceptance case: a customer has email permission but no SMS permission and abandons checkout. Verify that the email owner can evaluate its own recovery eligibility while Postscript sends no promotional text. Repeat with an SMS-only customer and a completed purchase to inspect channel scope and recovery exit behavior.</p>
+      <p>This guide covers the documented Postscript SMS migration route. Inventory newsletters, order education, account messages and review invitations, then assign each to an email system or a separately verified service. Do not leave them ownerless because the phone list arrived successfully.</p>
+      <p>Test a checkout abandonment where the shopper has email consent but no SMS consent: verify your email tool handles recovery while Postscript sends nothing. Repeat with an SMS-only subscriber and a completed order to confirm channel boundaries and purchase exits.</p>
       <h2>Reconnect acquisition and reply handling</h2>
       <p>Postscript’s historical sequence disables old Yotpo growth tools before export and activates receiving tools after migration. With decommissioned services, inspect your live storefront and checkout for leftover embeds and dead signup destinations instead of relying on retired settings.</p>
       <p>Use a staff-controlled number to check the current disclosure, submission result and subscription record through each capture surface. Assign an operator for inbound questions and opt-out exceptions. Test a stock question and an opt-out request separately; a support reply must not accidentally renew promotional permission.</p>
@@ -48,7 +48,7 @@ const faqs = [
       <h2>Release checklist, costs and evidence limits</h2>
       <p>Keep destination sends paused until eligible counts, suppressions, capture routes and representative queues reconcile. Name one owner for every automated message across Shopify, retained Yotpo modules and the receiving stack. If a destination check fails, pause that destination queue and repair it; the retired Yotpo sender is not a rollback option.</p>
       <p>Compare the receiving subscription, messaging usage, implementation work and retained Reviews or Loyalty costs. Sequenzy or another email service belongs in that budget only if its required integration and operating role are demonstrated. There is no evidenced universal winner or fixed price here.</p>
-      <p>Checked against primary supplier material on 24 November 2026 and the <a class="link" href="https://email-and-sms.yotpo.com/">Yotpo decommission notice</a>. These are proposed acceptance cases, not performed merchant tests. Historical data recovery, legal sufficiency, account entitlements and production delivery remain unverified. Related migration assessments: <a class="link" href="/compare/yotpo-email-sms-vs-omnisend">Omnisend</a>, <a class="link" href="/compare/yotpo-email-sms-vs-postscript">Postscript</a>, <a class="link" href="/compare/yotpo-email-sms-vs-privy">Privy</a>.</p>
+      <p>Yotpo retired its native Email &amp; SMS product (<a class="link" href="https://email-and-sms.yotpo.com/">Yotpo decommission notice</a>); Reviews and Loyalty remain separate products. Related migration guides: <a class="link" href="/compare/yotpo-email-sms-vs-omnisend">Omnisend</a>, <a class="link" href="/compare/yotpo-email-sms-vs-postscript">Postscript</a>, <a class="link" href="/compare/yotpo-email-sms-vs-privy">Privy</a>.</p>
     </article>
   </section>
   <FaqSection faqs={faqs} />

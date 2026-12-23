@@ -19,7 +19,7 @@ export const sequenzyComparisonJobs: Record<string, SequenzyComparisonJob> = {
   "attentive-vs-mailchimp": {
     "job": "Draft a keyboard group-buy update for an eligible audience using the real close date and current item state.",
     "check": "Close the group buy while a reminder waits and verify that obsolete promotional copy is not dispatched.",
-    "boundary": "The store owns deadlines and availability; this is a proposed queue check, not an observed campaign result."
+    "boundary": "Keep deadlines and inventory rules managed in Shopify and confirm queued emails stop cleanly when items sell out."
   },
   "brevo-vs-mailchimp": {
     "job": "Keep a board-game allocation update separate from an optional newsletter and cart-recovery draft.",
@@ -28,7 +28,7 @@ export const sequenzyComparisonJobs: Record<string, SequenzyComparisonJob> = {
   },
   "brevo-vs-omnisend": {
     "job": "Prepare roast-specific coffee guidance and a separately eligible reorder campaign using Shopify order context.",
-    "check": "A paused subscription, changed roast or newer order should alter the proposed reminder path.",
+    "check": "Confirm that a paused subscription, changed roast, or newer order immediately updates or cancels the reminder.",
     "boundary": "Confirm the external subscription signal and channel scope rather than assume every store extension is equivalent."
   },
   "drip-vs-activecampaign": {
@@ -113,7 +113,7 @@ export const sequenzyComparisonJobs: Record<string, SequenzyComparisonJob> = {
   },
   "omnisend-vs-attentive": {
     "job": "Prepare a tea-store email story and care sequence while choosing recipients from actual product and order state.",
-    "check": "A gift order, recent purchase or current subscription pause should alter the proposed follow-up.",
+    "check": "Confirm that a gift order, recent purchase, or subscription pause updates or exits the follow-up flow.",
     "boundary": "An email recommendation does not require a second SMS stack; validate any required channel separately."
   },
   "omnisend-vs-drip": {
@@ -194,7 +194,7 @@ export const sequenzyComparisonJobs: Record<string, SequenzyComparisonJob> = {
   "privy-vs-brevo": {
     "job": "Draft a promotion appropriate to the subscriber's declared product interest and current purchase state.",
     "check": "A used offer, changed preference or paid order should stop an obsolete incentive reminder.",
-    "boundary": "The checkout owns actual terms and eligibility; no revenue or lower-cost result is claimed."
+    "boundary": "Shopify checkout enforces discount terms and eligibility; confirm coupon rules match what the email promises."
   },
   "privy-vs-drip": {
     "job": "Use the first paid purchase to move from acquisition copy to helpful product setup in Sequenzy.",

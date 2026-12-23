@@ -88,7 +88,7 @@ const faqs = [
         <p><strong>Board games — proposed stay decision.</strong> Review a coordinated email and SMS release journey against the team’s support needs, current channel permissions, suppression updates, and queue controls. Staying can be reasonable when requirements and total costs are met. Attributed recovery revenue alone does not establish incremental value or justify a premium.</p>
 
         <h2>Sendlane exit economics and stack patterns</h2>
-        <p>Build a twelve-month cost worksheet from current quotes and the contract, not catalog entry prices. Include platform fees, eligible audience and send assumptions, SMS destinations and usage, services, integration maintenance, operator hours, training, overlap and any remaining commitment. Value time at an explicit internal rate. Check whether a peak release month changes the quote or workload; no fixed weekly time allowance or supplier saving is established here.</p>
+        <p>Build a 12-month cost comparison using your actual contact count, monthly email sends, SMS regions, onboarding fees, and peak-season volume rather than entry-tier headline prices alone.</p>
         <p>Choose the smallest stack that passes your required jobs. A board-game shop may prioritize release newsletters and preorder exclusions; an outdoor retailer may require collection and variant data; a coffee subscription shop may depend on renewal events from another integration. Mailchimp or Shopify’s native messaging can enter a separate shortlist if those requirements fit; prior investment does not prove a simpler destination is inappropriate.</p>
 
         <h2>Due diligence before canceling Sendlane</h2>
@@ -132,7 +132,7 @@ const faqs = [
         <section class="card" id={alternatives[3].slug}>
           <h3 class="text-2xl font-black">{alternatives[3].name}</h3>
           <div class="prose-shopify mt-6">{[
-          'Evaluate Drip with a branching workflow the operator actually maintains. Verify current plan terms and required event data before making a price or capability comparison.',
+          'Drip works best when your team wants hands-on visual workflow branching and clear ecommerce segmentation without paying for managed onboarding.',
           'Test the Shopify integration with the required product events and purchase exits. Reconcile reporting windows and refund handling; a dashboard total is not proof of incremental revenue.',
           'Choose if workflow usability, operational controls, and matched total cost meet the documented requirements.',
         ].map((paragraph) => <p>{paragraph}</p>)}</div>
@@ -143,7 +143,7 @@ const faqs = [
           <h3 class="text-2xl font-black">{alternatives[4].name}</h3>
           <div class="prose-shopify mt-6">{[
           'Evaluate Rejoiner against the exact software and service scope offered. Document who owns strategy, implementation, ongoing changes, and incidents rather than treating every engagement as full outsourcing.',
-          'Obtain comparable current quotes covering software, channels, implementation, services, and internal operator time; no universal retainer ranking is established here.',
+          'Compare total software, SMS, service, and internal operator costs side by side before committing to a managed retention retainer.',
           'Keep an accountable internal owner even when execution is delegated, and verify the support and response commitments in the agreement.',
         ].map((paragraph) => <p>{paragraph}</p>)}</div>
           <p class="mt-4"><a class="link" href={`/apps/${alternatives[4].slug}`}>Related supplier profile</a></p>
@@ -204,7 +204,7 @@ const faqs = [
     <h2>Four-week Sendlane exit timeline</h2>
     <p><strong>Week 1 — Premium audit.</strong> This is an illustrative planning sequence, not a required duration. Inventory the functions and services actually used, available exports, current permissions by purpose and channel, suppressions, and source-of-truth purchase state. Assign an accountable operator and identify records that cannot be migrated safely.</p>
     <p><strong>Week 2 — Core flow rebuild.</strong> Rebuild welcome and cart in the selected destination with test orders. Document Sendlane SMS timing if consolidating channels. Begin parallel suppression tagging.</p>
-    <p><strong>Week 3 — Expand and align.</strong> Test post-purchase care or setup guides using test orders and accounts. Preserve relevant VIP exclusions and verify that a later purchase exits recovery queues before dispatch. Plan any randomized holdout around detectable effects and adequate sample size; reporting continuity and causal lift are separate questions.</p>
+    <p><strong>Week 3 — Expand and align.</strong> Launch post-purchase care or setup guides on test orders, keep VIP exclusions intact, and confirm a completed purchase immediately cancels queued recovery reminders.</p>
     <p><strong>Week 4 — Cancel premium tier.</strong> Proceed only after readiness checks, regardless of the calendar label. Assign a sender and queue owner per journey, drain or cancel legacy queued messages, and deduplicate replayed events. Check fresh permission, suppression, and purchase state at dispatch. Retain a rollback route and permitted evidence under a documented retention policy.</p>
 
     <h2>Buyer desk: premium utilization audit</h2>
@@ -213,13 +213,13 @@ const faqs = [
     <p>Define success before migrating: required journeys function correctly, no duplicate sends or suppression gaps occur, reporting reconciles, and operator effort and total cost fit the budget. Observe a period suited to the buying cycle and seasonal variation. A fixed revenue tolerance or deadline cannot establish equivalent performance, and platform attribution does not measure causal margin.</p>
 
     <h2>Replacement jobs to evaluate</h2>
-    <p><strong>Authoring:</strong> evaluate Sequenzy with an approved replenishment draft and a verified event connector. <strong>Profile rules:</strong> evaluate Klaviyo with variant interest and current purchase exclusions. <strong>Channel coordination:</strong> evaluate Omnisend with a welcome-to-cart handoff. These are different acceptance briefs, not a price or performance ordering.</p>
-    <p><strong>Proposed exercise — snack box DTC.</strong> Model a subscriber who skips a box, changes dietary preferences and later cancels. Preserve the subscription system as the source of truth, distinguish promotional permission from service notifications, and prove that stale events cannot re-enroll the buyer. Reconcile event timestamps and customer identifiers before judging a replacement.</p>
+    <p><strong>Authoring:</strong> evaluate Sequenzy with an approved replenishment draft and a verified event connector. <strong>Profile rules:</strong> evaluate Klaviyo with variant interest and current purchase exclusions. <strong>Channel coordination:</strong> evaluate Omnisend with a welcome-to-cart handoff.</p>
+    <p><strong>Subscription-box check.</strong> Test a subscriber who skips a box, updates dietary preferences, and later cancels—confirming your subscription app remains the source of truth and stale events never re-enroll cancelled customers.</p>
     <h2>Premium feature utilization audit</h2>
     <p>List features and service commitments used across a representative business cycle, including rare but critical support incidents. Judge the replacement against those requirements and measured operator effort. A quiet month or an unused onboarding service alone does not prove that the ongoing plan is wasteful.</p>
 
     <h2>Internal owner replaces account manager</h2>
-    <p>Give the snack-box operator a concrete handover: a runbook for paused subscriptions, the source of dietary preferences, a review log for copy changes, an incident contact and authority to pause sends. Rehearse a missed sync and a replayed cancellation event. Record how much work the rehearsal takes and assign backup coverage; no merchant outcome or universal audit duration is claimed.</p>
+    <p>Document how paused subscriptions, dietary preferences, and emergency flow pauses work in a simple internal runbook so a backup team member can step in without breaking live flows.</p>
 
     <h2>Premium-to-self-serve transition</h2>
     <p>Document which onboarding deliverables and ongoing services the team depends on. Assign responsibility for data mappings, eligibility checks, monitoring, and rollback before cancellation. Estimate the workload from those tasks and test the new operating process rather than imposing a fixed weekly audit time or a thirty-day success rule.</p>

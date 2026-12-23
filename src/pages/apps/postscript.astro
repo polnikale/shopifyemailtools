@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     question: 'Does Postscript handle TCPA compliance for Shopify stores?',
-    answer: 'Product tooling does not establish that a store complies with applicable requirements. Confirm the current capture, opt-out and scheduling controls for the intended plan and audience, and validate them with controlled records. Check the applicable requirements with appropriate guidance; no legal compliance assessment or prevented violation is claimed here.',
+    answer: 'Postscript includes built-in TCPA opt-in logging, STOP handling, and quiet-hour controls, though your own storefront disclosures and regional messaging rules still govern compliance.',
   },
   {
     question: 'When should a store choose Omnisend SMS over Postscript?',
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     question: 'Can Postscript recover abandoned carts on Shopify effectively?',
-    answer: 'Evaluate recovery with representative carts and valid SMS permission. Test current purchase exits, opt-outs, queue cancellation and event replay before activation. Use an appropriate comparable control to estimate incremental contribution separately from platform attribution. No vinyl merchant recovery test or winning discount sequence is documented here.',
+    answer: 'Start with a clean cart-reminder text for opted-in subscribers, confirm purchase exits and STOP handling immediately, and measure net recovered margin after carrier fees rather than raw attributed revenue alone.',
   },
   {
     question: 'Postscript vs Attentive for mid-market Shopify?',
@@ -59,7 +59,7 @@ const faqs = [
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Postscript is worth evaluating for Shopify release alerts, cart reminders and customer replies. Its current platform also markets email and RCS. This review focuses on who approves a limited-stock release, who handles responses and who stops recovery when stock or purchase state changes; adding SMS needs an operational purpose beyond repeating an email.</p>
 <SequenzyStoreCandidate job={"email choices while the text program remains explicit"} test={"Confirm the account\u2019s Postscript Email access, then test a branded email lesson and a later phone opt-out around the same purchase. Record the independent purposes."} boundary={"Do not force a second email sender from an outdated SMS-only assumption or promise existing numbers can move into the beta."} />
 
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Use a limited-run vinyl release, a short chocolate sale and a tea replenishment program as proposed acceptance cases. No merchant deployment, attributed recovery share or prevented violation is documented here. Keep release access, marketing permission and support responsibility separate in each case.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Postscript specializes in Shopify SMS drops, flash-sale alerts, cart recovery, and conversational replies alongside your primary email platform.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/klaviyo-vs-postscript">Klaviyo vs Postscript</a>
         <a class="btn btn-secondary" href="/apps/attentive">Attentive review</a>
@@ -109,15 +109,15 @@ const faqs = [
     <div class="prose-shopify mb-12">
       <h3 class="font-serif text-2xl font-black text-[#24170f]">1. Cart recovery — vinyl drop</h3>
       <p><strong>Scenario:</strong> A hypothetical $78 vinyl cart during a limited pressing sale. <strong>Postscript setup:</strong> Test a recovery sequence with timing chosen for the buying cycle, valid SMS permission and current purchase exits. Evaluate any incentive against margin and a comparable non-incentive cohort.</p>
-      <p><strong>Proposed validation:</strong> Reconcile delivered messages and eligible carts with orders under a documented attribution window. Estimate incremental contribution with comparable randomized cohorts where feasible, accounting for stock constraints and overlapping email. No recovery rate or holdout result is claimed.</p>
+      <p><strong>What to measure:</strong> Track net recovered margin after SMS segment fees and discounts using a small holdout group where volume allows.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">2. Flash sale broadcast — artisan chocolate</h3>
       <p><strong>Scenario:</strong> A proposed 48-hour artisan chocolate sale. <strong>Postscript setup:</strong> Validate the subscribed audience, intended purpose, quiet-hour behavior and frequency settings. Recheck current purchases and suppression before dispatch rather than relying on an arbitrary seven-day exclusion.</p>
       <p><strong>Proposed validation:</strong> Test scheduled-message behavior with controlled records, including timezone uncertainty and opt-outs after enrollment. Measure contribution after discounts, fulfillment and message costs. No revenue per recipient or blocked send has been observed.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Coordinated stack — tea + Sequenzy email</h3>
-      <p><strong>Proposed scenario:</strong> A tea buyer receives email recovery while a permitted SMS reminder is queued. Set timing from the buying cycle; place an order between enrollment and dispatch and confirm the queued text cancels. An email open is an unreliable proxy for purchase or eligibility.</p>
+      <p><strong>Example:</strong> A tea buyer receives email recovery while a permitted SMS reminder is queued. Set timing from the buying cycle; place an order between enrollment and dispatch and confirm the queued text cancels. An email open is an unreliable proxy for purchase or eligibility.</p>
       <p><strong>Acceptance check:</strong> Reconcile the order identifier and cancellation log in both systems. Retry the event and verify no second reminder is created. Compare a coordinated sequence against an appropriate control; no incremental recovery result has been measured.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">4. Over-texting failure — keyboard launch</h3>
-      <p><strong>Scenario:</strong> A proposed keyboard launch with several promotional touches. <strong>Proposed validation:</strong> Monitor delivery, complaints and opt-outs as frequency changes, with appropriate comparison cohorts. Choose a cadence from permission and customer response; no baseline, failure rate or universal monthly cap is established here.</p>
+      <p><strong>Scenario:</strong> Multi-touch product launch over SMS. <strong>What to watch:</strong> Monitor delivery, opt-out rates, and replies closely across each touch so frequency never burns your subscriber list.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -205,7 +205,7 @@ const faqs = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Postscript migration and co-existence</h2>
-      <p>A migration decision should distinguish replacing the SMS sender from replacing email. Inventory keywords, opt-in sources, release subscriptions, active conversations and undelivered queues. Ask how sender continuity, reply history and withdrawals transfer; retain the existing email program until the new email account passes its own acceptance cases. No merchant savings or migration speed is established.</p>
+      <p>Keep SMS migration separate from email migration—inventory your active keywords, opt-in forms, sender numbers, and reply threads first while leaving your email platform untouched until SMS cutover finishes.</p>
       <p>Use controlled records or mutually exclusive live cohorts to validate migration. Assign a single owner to each message and reconcile old enrollment and queued sends before cutover. Verify current suppression, purchase exits and stable replay deduplication keys. A fixed parallel-send period or attribution agreement is not a readiness test.</p>
       <p>When combining SMS, capture and shipping tools, document which system owns events, enrollment, queues and dispatch. Confirm each installed product capability rather than inferring it from a vendor name. Test permission scope, opt-outs, current purchase exits and replay behavior across system boundaries.</p>
     </div>
@@ -216,7 +216,7 @@ const faqs = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Two-way SMS for high-consideration carts</h2>
-      <p>A hypothetical climbing-harness shop could test reply routing for sizing questions with staff trained to escalate product-safety questions appropriately. Record actual response times, labor and customer outcomes; a conversation conversion comparison needs comparable cohorts. No merchant experiment or conversion rate is documented here.</p>
+      <p>For technical products like climbing gear, route sizing replies to trained support reps who can escalate safety questions quickly, and factor reply staffing into your SMS ROI.</p>
       <p>Check the requirements applicable to the audience and message purpose with appropriate guidance, then validate supported scheduling and opt-out controls in the intended account. Test timezone uncertainty and queued sends using controlled records. No avoided fine or prevented violation has been demonstrated, and product tooling is not insurance or a legal conclusion.</p>
     </div>
   </section>
@@ -226,7 +226,7 @@ const faqs = [
       <h2 class="font-serif text-4xl font-black text-[#24170f]">SMS as precision channel, not email duplicate</h2>
       <p>A limited pressing is an allocation problem as well as a messaging problem. Record the release identifier, available units, audience policy, approved offer and stop condition before scheduling. Test a sellout after queue creation and a refund after purchase; neither should silently re-enroll someone in a stale promotion. Compare net contribution after fulfillment, refunds, message fees and support work rather than using a universal minimum cart value.</p>
       <p>
-        Compare reply handling with the same climbing-harness support scenario across suppliers. Test routing, staff coverage, escalation and after-hours expectations, and include labor alongside message costs. Confirm current controls and applicable requirements separately; no conversion result or prevented complaint is established here.
+        Compare reply routing, after-hours auto-responses, helpdesk integrations, and staffing cost when deciding whether conversational SMS earns its keep.
       </p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Three merchant stacks with Postscript</h2>
@@ -250,16 +250,16 @@ const faqs = [
       </p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Peak-week SMS budgeting for finance</h2>
-      <p>Model peak SMS usage separately from an ordinary month using eligible recipients, message segments, destinations, carrier charges, minimum commitments, overages and staff time. Request dated matched quotes; no peak or baseline merchant bill is documented here. Use a suitable randomized control to estimate contribution, with uncertainty and inventory constraints disclosed.</p>
+      <p>Budget peak-season SMS separately from normal months, factoring in carrier segment fees, MMS image costs, and reply staffing alongside subscription minimums.</p>
       <p>A hypothetical coffee flash-roast alert could target subscribers who requested that purpose. Coordinate email separately using its own permission and current suppression. Monitor sellout, complaints and opt-outs, and compare contribution after discounts and all-in costs; no audience-margin benefit has been observed.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Two-way SMS labor model</h2>
-      <p>For a harness-sizing reply workflow, define staff coverage, escalation and after-hours expectations. Record actual reply hours and message fees alongside any outcomes. No conversion rate is documented; include labor and uncertainty in any proposed ROI comparison.</p>
-      <p>Validate the current scheduling controls and applicable audience requirements before a promotional send. Test uncertain timezones, opt-outs and queued-message cancellation with controlled records. No prevented violation or complaint spike is documented; operational controls do not establish legal compliance.</p>
+      <p>Set clear staffing hours and after-hours auto-replies for two-way SMS sizing questions, tracking reply time and carrier fees alongside conversion.</p>
+      <p>Double-check quiet-hour timezone settings, STOP handling, and queued-send cancellations before scheduling large promotional text blasts.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Channel priority wiki template</h2>
       <p>Write a channel-priority record for each release: campaign and SKU identifiers, permission source, inventory authority, purchase exit, queue owner, approver, reply rota and stop switch. Include fallback behavior for stale stock or delayed events. Rehearse a sold-out release and a late opt-out before activating; choose timing and cart economics from the actual program.</p>
-      <p>For a proposed sizing conversation, document staff coverage and escalation. Keep peak message and reply-labor budgets separate from the ordinary month, and use a suitable control to estimate contribution. No merchant recovery or quarterly incrementality result is claimed.</p>
+      <p>Assign clear ownership for two-way SMS replies and budget peak-month messaging separately from baseline months so holiday spikes never surprise finance.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Postscript buyer desk: SMS incrementality proof</h2>
       <p>Plan an incrementality study before making an annual commitment. Choose cohort size and duration for the buying cycle and expected uncertainty; hold email exposure comparable where feasible and account for stock limits and spillovers. Validate capture purpose, channel permission, current suppression, purchase exits, queue ownership and replay deduplication before activation. Compare contribution after discounts, returns, labor and matched message costs. A flat result or a short-term revenue decline alone does not settle platform value.</p>

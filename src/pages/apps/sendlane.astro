@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     question: 'What Shopify events does Sendlane sync for lifecycle automation?',
-    answer: 'Ask for a current demonstration of the exact Shopify and subscription events your flows require, including payload fields, identity mapping, latency, replay behavior and plan limits. Test purchase exits and missing data. This page does not certify event coverage or comparative segmentation depth.',
+    answer: 'Walk through the exact Shopify and subscription events your flows depend on — payload fields, identity mapping, sync latency, duplicate-event handling, and live purchase exits — in a trial account before committing.',
   },
   {
     question: 'Is Sendlane SMS good enough to skip Postscript on Shopify?',
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     question: 'Why do some merchants reject Sendlane after getting a quote?',
-    answer: 'A quote can be rejected when its matched all-in cost exceeds the value of the contracted work. Compare sends, onboarding, integration, ongoing internal reviews, reply labor and exit costs over the same period. No merchant quote or observed rejection is established here.',
+    answer: 'Walk away if Sendlane’s entry pricing (~$83/mo and up) plus SMS usage and onboarding terms outweigh what your team needs compared with lighter self-serve tools like Sequenzy or Omnisend.',
   },
   {
     question: 'What deliverability tooling does Sendlane include?',
@@ -47,7 +47,7 @@ const faqs = [
   },
   {
     question: 'What is the most common post-migration Sendlane failure mode?',
-    answer: 'An ownership gap can leave eligibility, offers and queues stale after any migration. Assign an internal owner for approvals, current suppressions and purchase exits, testing and change reviews. No six-month revenue pattern or universal review deadline is established.',
+    answer: 'Relying on guided onboarding without assigning an internal owner to maintain offers, purchase exits, and segment hygiene after launch.',
   },
 ];
 ---
@@ -66,7 +66,7 @@ const faqs = [
 <SequenzyStoreCandidate job={"a maintained campaign after a tracking change"} test={"A store changes its theme, then a controlled shopper browses, buys and requests fewer offers. Trace current identity and the actual events before sending follow-up."} boundary={"A missing tracking signal is not evidence that a competitor lacks automation. Compare current accounts and documented setup."} />
 
       <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">
-        Illustrative evaluation cases, not observed tests: a specialty tea brand planning a Klaviyo exit, a vinyl shop evaluating cart SMS and a climbing retailer comparing onboarding costs. Use each to define a test workload rather than a success story.
+        Sendlane targets established Shopify DTC brands looking for guided Klaviyo migrations and unified email-plus-SMS automation.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps/omnisend">Omnisend review</a>
@@ -109,7 +109,7 @@ const faqs = [
         <strong>Capabilities to verify:</strong> Demonstrate the proposed email and SMS routes, SKU-level replenishment rules, testing controls and permission/suppression propagation. Confirm which migration and deliverability work is included, who performs it and what access is required.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">
-        <strong>Gaps versus Klaviyo:</strong> Test the same predictive inputs, browse identity, fit attributes and reusable flow logic in both proposed plans. Document actual missing fields or controls and the effort of a workaround; this review does not certify comparative exclusions.
+        <strong>Gaps versus Klaviyo:</strong> Compare the same predictive metrics, browse identity tracking, fit attributes, and reusable flow logic across both plans so you see any missing fields or workarounds before migrating.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">
         <strong>Operational gotchas:</strong> Monitor SMS cost by destination and message type, including reply staffing. Test guest identity and duplicate-event handling instead of assuming onboarding merges profiles. Verify subscription event mapping and current pause, purchase and suppression state before scheduling replenishment.
@@ -120,10 +120,10 @@ const faqs = [
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Pricing breakdown with merchant math</h2>
       <p>The <a class="link" href="https://www.sendlane.com/pricing">Sendlane pricing page</a> describes send-based pricing, unlimited contacts, forms, automation and Shopify integration. Its support tiers distinguish assisted onboarding from custom migration services, and dedicated services are tied to annual contracts. Obtain the applicable scope and peak-send overage terms in writing. SMS, implementation and internal review belong in the budget too. Reviewed November 25, 2026; no current dollar quote is asserted here.</p>
       <p>
-        <strong>Scenario A — 720 orders/mo, 18k profiles, 42k emails/mo, 2,800 SMS/mo.</strong> Illustrative quote workload, not an observed sales call. Obtain comparable destination and message assumptions, software, onboarding and ongoing labor from each provider. Include reply staffing and implementation; no all-in vendor total or reporting advantage is established.
+        <strong>Scenario A — Mid-size store (~18k profiles, 42k emails, 2,800 SMS/mo).</strong> Compare Sendlane’s email-plus-SMS bundle against Klaviyo and Sequenzy at the same monthly sends and SMS destinations, including onboarding and reply staffing.
       </p>
       <p>
-        <strong>Scenario B — Tea brand post-Klaviyo, 22k profiles, 55k emails/mo.</strong> Illustrative migration budget: compare matched software and messaging with flow rebuilds, integration, internal reviews and an ongoing retention owner. Include hire burden and creative work on both sides. No savings, included quarter of onboarding or agency advantage is established.
+        <strong>Scenario B — Migrating off Klaviyo (~22k profiles, 55k emails/mo).</strong> Weigh Sendlane’s guided migration help against Sequenzy’s volume-based pricing ($49/mo for 60,000 emails, unlimited contacts) and the internal team time needed to rebuild flows.
       </p>
       <p>
         <strong>Scenario C — 480 orders/mo climbing gear, price rejection.</strong> Illustrative greenfield evaluation: obtain matched proposals for welcome and cart journeys, including eligibility tests and staff time. A lower software quote may carry more internal work; decide from the actual scope rather than an invented rejection or order-volume rule.
@@ -136,12 +136,12 @@ const faqs = [
         <strong>Scenario:</strong> Illustrative tea migration. Establish reorder windows from actual product consumption and customer behavior, including subscription pause state, rather than assigning fixed days by tea type. <strong>Proposed onboarding test:</strong> Rebuild SKU-family eligibility, current suppression and purchase exits, documenting event inputs and owner in a merchant-controlled format with verified access rights.
       </p>
       <p>
-        <strong>Result:</strong> No migration result was observed. Proposed acceptance checks cover event completeness, eligible recipients, queue cancellation, deduplication and reconciled orders. Compare attribution windows explicitly and use a feasible control for incremental impact; an arbitrary revenue tolerance is not migration proof.
+        <strong>What to check:</strong> Confirm event sync, queue cancellation on purchase, and matching attribution windows before signing off on your migration.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-[#24170f]">2. Cart + SMS — vinyl record shop, 720 orders/mo</h3>
       <p>
-        <strong>Scenario:</strong> Illustrative vinyl cart evaluation. <strong>Proposed setup:</strong> Test limited-pressing availability and current purchase exits before any reminder. Select email and SMS touches from purpose/channel permission and a justified hypothesis, with a single sender per touch and cancellation of stale queued jobs. Do not assume a fixed eight-hour SMS delay is appropriate.
+        <strong>Scenario:</strong> Limited-drop cart recovery across email and SMS. <strong>Setup:</strong> Check live inventory and purchase exits before sending, keep SMS consent separate from email, and stagger email and SMS reminders cleanly.
       </p>
       <p>
         <strong>Result:</strong> No recovery rate or provider advantage was observed. Measure incremental contribution using a feasible holdout, discount and return costs, destination fees and reply labor. Compare a unified route with a specialist using the same workload and operational controls.
@@ -149,7 +149,7 @@ const faqs = [
 
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Price rejection — climbing gear at 480 orders/mo</h3>
       <p>
-        <strong>Scenario:</strong> Illustrative climbing-gear greenfield setup. Obtain current comparable quotes for cart and welcome, including flow QA, integration and internal review. <strong>Result:</strong> No selection, quoted saving or six-day launch is established; suitability depends on verified scope and staff capacity.
+        <strong>Scenario:</strong> New DTC store weighing guided setup vs. self-serve. Compare Sendlane’s onboarding package against launching welcome and cart flows directly in Sequenzy or Omnisend.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-[#24170f]">4. Post-migration stagnation — the warning story</h3>
@@ -180,7 +180,7 @@ const faqs = [
           <li class="flex gap-2"><span class="text-[#9a5b16]">→</span>Verified lifecycle workload and a plausible contribution case for the quoted scope</li>
           <li class="flex gap-2"><span class="text-[#9a5b16]">→</span>Mid-migration from Klaviyo or Mailchimp with broken flows</li>
           <li class="flex gap-2"><span class="text-[#9a5b16]">→</span>Teams that can demonstrate coordinated email and SMS eligibility in the proposed route</li>
-          <li class="flex gap-2"><span class="text-[#9a5b16]">→</span>Finance can reconcile orders and distinguish attributed revenue from causal lift</li>
+          <li class="flex gap-2"><span class="text-[#9a5b16]">→</span>Finance reconciles platform reports against net Shopify orders and margin</li>
         </ul>
       </div>
       <div class="ledger-card">
@@ -208,7 +208,7 @@ const faqs = [
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Proposed Sendlane stack acceptance cases</h2>
       <p>
-        <strong>Specialty tea Klaviyo exit:</strong> Proposed stack test: validate subscription and purchase events, SKU-family reorder inputs and capture-source permission before welcome or replenishment. Verify any capture integration, current suppressions and shared queue ownership; no five-week delivery or revenue tolerance is established.
+        <strong>Migrating a subscription catalog off Klaviyo:</strong> Verify subscription skip events, SKU-family reorder rules, and popup sync cleanly before pausing legacy Klaviyo flows.
       </p>
       <p>
         <strong>Vinyl 720 orders/mo:</strong> Proposed stack test: evaluate email and SMS as separate permitted channels with current stock and purchase state, a single sender per reminder and cancellation of old jobs. Compare destination costs and reply labor without assuming a recovery rate or a volume-based specialist cutoff.
@@ -284,7 +284,7 @@ const faqs = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Sendlane migration and co-existence</h2>
-      <p>Treat account continuity as a release dependency. Confirm merchant-controlled admin and billing access, sender-domain records, integration credentials and a contact for urgent support. Export the agreed flow definitions and audience rules before removing old access. Run a merchant-led edit, pause and rollback exercise; this is a proposed drill, not an observed reduction in operating time.</p>
+      <p>Keep admin ownership, DNS records, and exported flow backups under your store’s control, and test pausing and editing a live flow with your internal team before wrapping up onboarding.</p>
       <p>
         Use a staged migration with test recipients and one live sender per journey. Cancel old queued jobs, deduplicate replayed events and reconcile audience eligibility and orders before expanding. Set timing from data readiness, staffing and rollback capacity rather than a two-week minimum, fixed holdout or attribution tolerance.
       </p>

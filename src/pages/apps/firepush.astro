@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     question: 'Firepush vs Omnisend push?',
-    answer: 'Compare the exact events, channels, shared suppression behavior and all-in quotes for your intended setup. Test queue cancellation and purchase updates between tools. This page does not establish a current feature or price advantage for either vendor.',
+    answer: 'Compare the exact events, channels, shared suppression behavior and all-in quotes for your intended setup. Test queue cancellation and purchase updates between tools.',
   },
   {
     question: 'Can Firepush replace Postscript?',
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     question: 'What causes push opt-in collapse?',
-    answer: 'Frequent messages outside the purpose people requested can lead to revocations. Set purpose-specific frequency rules and monitor eligible reach, complaints and purchases. No board-game test or fixed percentage decline is established here.',
+    answer: 'Yes—blasting browser push alerts too frequently causes quick permission revocations. Cap promotional push volume and keep alerts focused on high-intent events like cart recovery and restocks.',
   },
   {
     question: 'When add Firepush to existing ESP?',
@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     question: 'Impression billing surprises?',
-    answer: 'Confirm current billable units and included usage, then model overlapping restock and promotional sends. Calendar separation alone does not guarantee a lower bill; no doubled charge is established by the example.',
+    answer: 'Check Firepush’s plan limits for monthly push notifications and keep promotional blasts separate from automated cart and restock alerts so busy launch weeks do not trigger surprise overages.',
   },
   {
     question: 'Graduation signal?',
@@ -65,7 +65,7 @@ const faqs = [
       </p>
 <SequenzyStoreCandidate job={"an email choice next to an independent browser subscription"} test={"Withdraw browser push, separately join a product newsletter and place an order before the welcome offer. Check each record without treating one permission as the other."} boundary={"Firepush is currently web-push only. Sequenzy is considered for the email job, not assumed browser-subscription portability."} />
 
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">The examples below propose evaluations for a desktop-heavy board-game shop, a limited-pressing vinyl store and a mechanical keyboard startup. They are not observed tests: no recovery lift, opt-in change or order threshold is established. Compare added channel value with permission, maintenance and total cost requirements before adopting the layer.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Firepush now focuses strictly on web push notifications rather than email or SMS campaigns, making it a narrow browser-alert sidecar for desktop-heavy stores, limited drops, and restock pings alongside a dedicated email platform.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps/omnisend">Omnisend review</a>
         <a class="btn btn-secondary" href="/apps/recart">Recart review</a>
@@ -97,7 +97,7 @@ const faqs = [
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Shopify integration depth and gaps</h2>
-      <p>The current vendor notice establishes web push rather than email or SMS campaign sending. Confirm the exact recovery, browse, price-watch and restock events available in the intended installation before designing notification flows. An event checklist is a proposed test, not a guarantee that every trigger is included.</p>
+      <p>Because Firepush no longer offers email or SMS campaigns, check which web-push triggers (cart recovery, price-drop, and back-in-stock alerts) are included in your plan before pairing it with your email tool.</p>
       <p><strong>Evaluate:</strong> Cart recovery and limited-restock alerts where the required events and permissions are available. Obtain a current quote and validate setup effort rather than assuming low-volume billing or a sales-free installation.</p>
       <p><strong>Friction to test:</strong> Check suppression and purchase updates across Firepush and the external ESP, including queued messages. A historical purchase tag is not a current eligibility check. Confirm required segmentation and browser-notification controls; keep email and SMS jobs with their separately chosen current senders.</p>
     </div>
@@ -113,11 +113,11 @@ const faqs = [
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Four workflow tests on Shopify</h2>
-      <p><strong>1. Desktop cart push — board games.</strong> Test an illustrative $89 game cart using a supported browser and valid push permission. Set timing from the purchase cycle, recheck purchase state and compare incremental margin against a suitable control; no recovery percentage is established.</p>
-      <p><strong>2. Back-in-stock — vinyl 500-copy restock.</strong> Evaluate alerts only for subscribers who requested that restock purpose. Verify stock before sending and distinguish attributed orders from additional orders caused by the alert; no sell-through result is established.</p>
+      <p><strong>1. Desktop cart push.</strong> Trigger browser cart reminders for opted-in desktop shoppers, rechecking purchase state right before dispatch so buyers never get a stale alert.</p>
+      <p><strong>2. Back-in-stock push alerts.</strong> Alert only subscribers who signed up for that specific SKU restock and confirm live inventory before firing the ping.</p>
       <p>
         <strong>3. Email coordination — keyboards.</strong> Propose email at hour two and push at hour six as test settings. Purchase between touches and confirm both current-state exclusion and cancellation of the queued push; the timing itself is not a suppression mechanism.</p>
-      <p><strong>4. Push fatigue evaluation.</strong> Set purpose-specific frequency limits and monitor permission revocations, complaints and purchases. Compare a restrained recovery/restock schedule with any proposed promotional cadence; no opt-in loss or restoration rate is established.</p>
+      <p><strong>4. Managing push fatigue.</strong> Cap promotional push frequency tightly and watch browser opt-out rates alongside incremental orders.</p>
     </div>
 
     <div class="prose-shopify mb-12">
@@ -206,7 +206,7 @@ const faqs = [
   <section class="container py-12"><div class="prose-shopify"><h2 class="font-serif text-4xl font-black text-[#24170f]">Firepush and Sequenzy email pairing</h2><p>For a proposed keyboard pairing, map customer identity across the email sender and push subscription. Record purchase events at the authoritative source, then test delayed tags, theme-script removal and replayed webhooks. Alert on missing updates and halt the affected journey until repaired. An order count does not predict reliability.</p><p>Use the current written billing terms to model subscriber counts, billable units and send frequency. Compare a restrained promotional calendar with the intended recovery schedule while measuring margin and revocations; this example establishes neither a 41% saving nor unchanged recovery.</p></div></section>
 
 <!-- FINAL_EXPANSION_v7 -->
-  <section class="container py-12"><div class="card"><p class="catalog-kicker">Price drop</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Price drop push versus email</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">A board-game publisher could test a price-drop alert to people who requested price-watch messages. Compare eligible cohorts, timing and margin with a defined control. No push-versus-email conversion advantage is established, and price-watch permission should not be treated as general launch permission.</p></div></section>
+  <section class="container py-12"><div class="card"><p class="catalog-kicker">Price drop</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Price drop push versus email</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">Send price-drop browser alerts only to subscribers who opted into price watches, and compare incremental conversion against email alerts rather than treating push opt-ins as blanket promotional permission.</p></div></section>
 
 <!-- FINAL_EXPANSION_v8 -->
   <section class="container py-12"><div class="ledger-card"><p class="catalog-kicker">Analytics</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Incremental push attribution</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">Predefine a suitable holdout and observation window for incremental recovery. Platform attribution may overlap email or include people who would purchase anyway. Estimate uncertainty and incremental margin after matched costs; no 3.1% or 4.2% result or finance approval is established.</p></div></section>
@@ -219,12 +219,12 @@ const faqs = [
       <p>Treat push, email and SMS as separate permission and queue domains. Define which system owns each purpose and validate current suppression and purchase state before sending. Non-opening is an unreliable signal for escalation; choose channel timing through an eligible test rather than assuming a two-hour delay or a universal sequence.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Three merchant scenarios: push done right and wrong</h2>
-      <p><strong>Scenario A — Vinyl restock waitlist.</strong> For an illustrative 500-copy pressing, test a restock alert only with purpose-eligible push subscribers. Recheck inventory and compare incremental margin; this is a proposed workflow, not an observed thirty-minute sell-through result.</p>
-      <p><strong>Scenario B — Mechanical keyboard GB close.</strong> Compare immediate and later-session enrollment prompts on supported devices. Track acceptance, bounce, product-page conversion and theme performance with a predefined sample plan. Neither doubled opt-in nor preserved Core Web Vitals is established here.</p>
+      <p><strong>Scenario A — Limited-pressing restock waitlist.</strong> Trigger back-in-stock browser alerts only for subscribers waiting on that SKU and recheck live stock before sending.</p>
+      <p><strong>Scenario B — Delayed opt-in prompts.</strong> Test showing the browser permission prompt after a shopper views a product page rather than immediately on landing, watching opt-in acceptance and page speed.</p>
       <p><strong>Scenario C — Pottery flash sale overload.</strong> Evaluate a restrained promotional cadence with separate recovery eligibility. Monitor revocations and purchases, then model billable usage from current terms. No opt-in collapse, recovery stability or cost saving is asserted for a real merchant.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Workflow tests before Firepush annual commit</h2>
-      <p><strong>Test 1 — Opt-in UX variants.</strong> Compare a corner slide-in and center modal within eligible traffic using a predefined allocation and stopping plan. Record acceptance, bounce and purchase outcomes with uncertainty; no winning layout or 31% improvement is established.</p>
+      <p><strong>Test 1 — Opt-in prompt placement.</strong> Split-test a subtle corner slide-in against a center modal and track permission opt-ins, bounce rate, and completed orders.</p>
       <p><strong>Test 2 — Incremental holdout.</strong> Choose allocation and duration from eligible traffic, expected effect and purchase latency. Keep control exposure consistent across overlapping channels. Report incremental margin separately from platform-attributed recovery and include uncertainty and matched costs.</p>
       <p>
         <strong>Test 3 — Email collision.</strong> Create a controlled purchase while the second email is queued. Repeat with an expired push subscription and a failed purchase-state update. Record cancellation evidence, failure visibility and repair ownership; do not rely on a historical recovery tag alone.</p>

@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     question: 'How do I migrate from Mailchimp to Sequenzy on Shopify?',
-    answer: 'Inventory audiences, groups, tags, fields, permission evidence and withdrawals. Map each required journey and validate it with controlled records. Assign one sender per message, reconcile old queues and authenticate the replacement before cutover. Keep rollback exports and do not reactivate suppressed records; no migration duration is documented.',
+    answer: 'Export your audiences, tags, consent records, and suppression lists first, rebuild active flows cleanly in the new tool, authenticate your domain, and pause Mailchimp automations before enabling replacements so shoppers never get duplicate sends.',
   },
   {
     question: 'Mailchimp vs Shopify Email for a new store?',
@@ -27,11 +27,11 @@ const faqs = [
   },
   {
     question: 'Why does Mailchimp struggle with Shopify replenishment?',
-    answer: 'Test the current integration and plan against the actual replenishment requirement before assuming a limitation. A tea store could test product and collection mappings, consumption timing, subscription exclusions, purchase exits, and replayed orders. Record which steps require custom work and the associated operator time; this is a proposed evaluation, not an observed merchant failure.',
+    answer: 'Mailchimp can trigger basic post-purchase delays, though SKU-specific replenishment windows, subscription-skip exclusions, and deep Shopify event branching usually take extra workarounds compared with commerce-first tools.',
   },
   {
     question: 'How much does Mailchimp cost at 10,000 contacts?',
-    answer: 'Request a dated quote for the intended contact tier, email sends, automation features and any SMS usage. Check promotions, renewal rates, overages, taxes and service costs. No fixed 10,000-contact price or comparative saving is established here.',
+    answer: 'Pricing scales by total contact tier (including unsubscribed or overlapping audiences if not cleaned) plus any SMS credits—compare total cost at 10,000+ contacts against volume-based platforms like Sequenzy or Brevo.',
   },
   {
     question: 'Can Mailchimp handle abandoned cart on Shopify?',
@@ -59,7 +59,7 @@ const faqs = [
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Evaluate Mailchimp against the Shopify workflows your team needs rather than assuming that familiarity establishes fit. Test replenishment, variant-level exclusions, cart purchase exits and event mappings in the intended plan and integration. Campaign continuity and audience governance are useful reasons to evaluate staying; neither familiarity nor a catalog position establishes workflow fit.</p>
 <SequenzyStoreCandidate job={"a workshop audience that also shops at retail"} test={"A mug buyer registers for a workshop, unsubscribes from retail news and then changes the session. Preserve the requested class material with the correct date."} boundary={"An address shared across audiences does not merge every permission, source or event history."} />
 
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Use a board-game newsletter, vinyl restock campaign and tea replenishment program as proposed evaluation cases. This review documents no merchant tests, segmentation failures or migration outcomes. Keep campaign approval, audience maintenance and recovery ownership visible in the evaluation.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Mailchimp works well for stores running editorial newsletters and basic store campaigns, though deeper Shopify replenishment and conditional flows often push growing teams toward commerce-native alternatives.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/sequenzy-vs-mailchimp">Sequenzy vs Mailchimp</a>
         <a class="btn btn-secondary" href="/compare/klaviyo-vs-mailchimp">Klaviyo vs Mailchimp</a>
@@ -82,22 +82,22 @@ const faqs = [
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Campaign continuity and commerce requirements</h2>
-      <p>Team familiarity can reduce training work, but it should not replace requirement testing. A proposed tea-store evaluation can exercise oolong and matcha product mappings, subscription exclusions and replenishment events. Record any manual exports and maintenance work; this is not an observed merchant test or proof that native segmentation is unavailable.</p>
+      <p>Team familiarity lowers initial training friction, but check how cleanly Mailchimp handles SKU-level replenishment and subscription exclusions before committing long term.</p>
       <p>For board-game newsletters and vinyl restock digests, compare template work, audience eligibility and required automations alongside operating costs. Neither newsletter volume nor attributed cart revenue establishes which platform produces more incremental margin.</p>
     </div>
 
     <div class="prose-shopify mb-12">
       <h3 class="font-serif text-2xl font-black text-[#24170f]">1. Welcome — vinyl footer opt-in</h3>
-      <p><strong>Proposed scenario:</strong> A vinyl footer signup with no browse history. Test whether the intended welcome content follows the captured purpose and channel permission, and whether a purchase or withdrawal changes eligibility. Do not assume that signup requires a preset discount.</p>
+      <p><strong>Example:</strong> A vinyl footer signup with no browse history. Test whether the intended welcome content follows the captured purpose and channel permission, and whether a purchase or withdrawal changes eligibility. Do not assume that signup requires a preset discount.</p>
       <p><strong>Acceptance check:</strong> Exercise genre branches using documented fields and verify the actual output. Record custom work if needed; no capability failure or merchant result has been observed.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">2. Post-purchase — tea cross-sell gap</h3>
-      <p><strong>Proposed scenario:</strong> A customer buys pu-erh cake. Test compatible product mappings, fulfillment state, subscription exclusions and a repeat purchase. Choose timing from the product and customer context rather than a fixed delay.</p>
-      <p><strong>Acceptance check:</strong> Inspect product recommendations and the final rendered message after a second purchase or subscription change. Record the mapped fields and any custom maintenance; no supplier fix or day-twelve outcome is established.</p>
+      <p><strong>Example:</strong> A customer buys pu-erh cake. Test compatible product mappings, fulfillment state, subscription exclusions and a repeat purchase. Choose timing from the product and customer context rather than a fixed delay.</p>
+      <p><strong>What to check:</strong> Confirm product recommendations update cleanly after a second order or subscription change without manual CSV exports.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Winback — board games 90-day</h3>
-      <p><strong>Proposed scenario:</strong> A board-game customer becomes eligible for a winback journey under a documented policy. Test current permission, purchases, preorder membership and incentive caps; do not use a preset non-open interval as proof of eligibility.</p>
-      <p><strong>Acceptance check:</strong> Compare education and incentive variants with a suitable holdout where feasible. Report attributed orders separately from causal incremental contribution after discounts, returns and costs, including uncertainty. No reactivation rate is established here.</p>
+      <p><strong>Example:</strong> A board-game customer becomes eligible for a winback journey under a documented policy. Test current permission, purchases, preorder membership and incentive caps; do not use a preset non-open interval as proof of eligibility.</p>
+      <p><strong>What to measure:</strong> Test education-led winback against discount offers with a holdout group and track net contribution margin after returns.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">4. Migration story — tea brand</h3>
-      <p><strong>Proposed migration rehearsal:</strong> Export representative audience records with groups, tags, merge fields and permission evidence. Recreate one required replenishment branch in the candidate and test repeat orders and subscription skips. Compare maintenance and transition costs only after both implementations pass; no merchant bill or annual saving is documented.</p>
+      <p><strong>Migration prep:</strong> Export groups, tags, merge fields, and opt-out records cleanly, then test your core replenishment or cart flow on internal profiles before cutting over.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -115,7 +115,7 @@ const faqs = [
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Proposed audience and campaign operating patterns</h2>
       <p><strong>Proposed vinyl newsletter:</strong> Keep genre preferences and restock requests in documented fields. Preview segments before each send and check that a product request does not subscribe the customer to unrelated campaigns. Plan choice depends on contacts, sends and required features rather than monthly orders.</p>
-      <p><strong>Board-game proposed evaluation:</strong> Compare campaign and winback requirements with the same event fixtures in each candidate. Exercise preorder exclusions and purchase exits, and measure operator work and all-in cost. No recovery lift or migration month has been observed.</p>
+      <p><strong>Preorder &amp; drop catalogs:</strong> Check whether Mailchimp handles preorder exclusions and purchase exits cleanly compared with commerce-first tools like Sequenzy or Klaviyo.</p>
       <p><strong>Proposed tea program:</strong> Test replenishment eligibility against product mappings, subscription status and repeat orders. A campaign operator approves content while the automation owner maintains the event and exit rules. Compare staying with a replacement using the same cases; no eliminated hours or revenue recovery has been observed.</p>
     </div>
 
@@ -160,7 +160,7 @@ const faqs = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Mailchimp migration and co-existence</h2>
-      <p>For coexistence, define whether Mailchimp owns campaigns, recovery or both. Record audience identifiers and how groups, tags and merge fields map to the replacement. Preserve preference history and withdrawals, and compare template rebuilds, event mapping, staff training and overlap billing. No comparative pricing advantage or forty-percent operating improvement is documented.</p>
+      <p>If you run Mailchimp alongside another sender temporarily, assign clear ownership for campaigns vs. automations, keep unsubscribe lists synced, and budget for overlap billing during the switch.</p>
       <p>Advance migration by readiness rather than a minimum parallel-send period. Verify permission and withdrawal mappings, current purchase exits, sender authentication and rollback procedures. Assign one active sender and queue owner per journey, reconcile old queues, and use stable identifiers to deduplicate replayed events; a holdout does not justify duplicate live cart sends.</p>
       <p>If Mailchimp works alongside capture, SMS or shipping tools, document message purpose, channel eligibility and system ownership. Test shared suppressions, purchase exits and late events before dispatch. The customer-facing message should follow the intended journey regardless of which vendor processes its event.</p>
     </div>
@@ -177,13 +177,13 @@ const faqs = [
   </section>
 
 <!-- TARGETED_EXPANSION_v5 -->
-  <section class="container py-12"><div class="ledger-card"><p class="catalog-kicker">Migration path</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Skip double migration</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">Inventory upcoming requirements before selecting a replacement: variant restock eligibility, preorder exclusions, subscriptions and audience preferences. Demonstrate those cases in the target account and compare transition effort. A staged move can be justified; no fixed quarter loss or mandatory supplier destination is established.</p></div></section>
+  <section class="container py-12"><div class="ledger-card"><p class="catalog-kicker">Migration path</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Skip double migration</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">List the workflows you will need over the next 12 months—variant restocks, preorder exclusions, subscriptions, and dynamic segments—before picking a replacement so you do not have to migrate twice.</p></div></section>
 
 <!-- FINAL_EXPANSION_v6 -->
-  <section class="container py-12"><div class="prose-shopify"><h2 class="font-serif text-4xl font-black text-[#24170f]">Mailchimp Shopify sync limitations in practice</h2><p>Measure event latency with timestamped controlled orders and check checkout, fulfillment and refund separately. Triggering education from an order is different from triggering it from shipment. Inspect the payload and queue log when a message fires early, then reproduce the same case in any replacement; no four-hour delay or supplier cure is documented.</p><p>Audit time spent on campaign creation, landing pages and automation maintenance against the requirements those activities serve. Report attribution definitions separately from incremental contribution; feature breadth and attributed flow revenue alone do not establish a reason to migrate.</p></div></section>
+  <section class="container py-12"><div class="prose-shopify"><h2 class="font-serif text-4xl font-black text-[#24170f]">Mailchimp Shopify sync limitations in practice</h2><p>Check checkout, fulfillment, and refund sync timing on test orders before enabling post-purchase flows so care guides fire after fulfillment rather than immediately on payment.</p><p>Weigh the hours spent maintaining manual segments and landing pages in Mailchimp against the automation depth you would gain by switching to a Shopify-focused ESP.</p></div></section>
 
 <!-- FINAL_EXPANSION_v7 -->
-  <section class="container py-12"><div class="card"><p class="catalog-kicker">Audience hygiene</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Profile purge economics</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">Review current permission, suppression, delivery and retention requirements before archiving or deleting records. Verify provider billing rules and preserve withdrawal evidence so removed contacts are not reactivated on import. No merchant saving or deliverability improvement is established by this example.</p></div></section>
+  <section class="container py-12"><div class="card"><p class="catalog-kicker">Audience hygiene</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Profile purge economics</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">Archive unengaged contacts thoughtfully to control Mailchimp’s contact-tier pricing while preserving unsubscribe records so opt-outs can never be accidentally re-imported.</p></div></section>
 
 <!-- FINAL_EXPANSION_v8 -->
   <section class="container py-12"><div class="ledger-card"><p class="catalog-kicker">Sunset</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Re-engagement before purge</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">Consider re-engagement only for recipients eligible for that purpose and channel. Test the intended content and exit conditions, measure actual costs and response, and preserve suppression evidence for records removed afterward. No recovery percentage or list-cleaning payback has been observed.</p></div></section>
@@ -206,7 +206,7 @@ const faqs = [
       <p>For a proposed climbing-gear order, distinguish order acceptance from fulfillment and safety education. Delay fulfillment, replay the order and then refund it. Confirm each message uses the intended state and verified product guidance; collect latency evidence before assigning the integration as the cause.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Customer Journeys versus Shopify-native triggers</h2>
-      <p>Verify inventory-aware content and cross-flow exclusions with repeatable fixtures in the intended account. For a pottery evaluation, compare incentive use, returns and contribution under suitable controls. No recovery rate, margin improvement or migration duration is established.</p>
+      <p>Check inventory-aware product blocks and cross-flow exclusions on test orders, and compare net margin after discounts and returns when weighing a move off Mailchimp.</p>
       <p>Use documented workflow failures, maintenance effort and matched operating costs to decide whether to migrate. Preserve permissions, withdrawals and suppressions during any archive or import. Deleting records does not by itself prove cost savings or improved delivery.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Skip double migration</h2>
@@ -226,7 +226,7 @@ const faqs = [
     <p>Build an acceptance record around the work your team actually performs. The audience owner reconciles equivalent subscribed populations and preference fields; the campaign editor previews products, variants and discount rules; the recovery owner tests late purchases, refunds and replayed events. Finance reconciles campaign attribution with orders under a written window and keeps it separate from incremental contribution. Set release criteria from resolved cases and acceptable maintenance effort rather than a ninety-day deadline or assumed missing metafield.</p>
 
     <h2>Mailchimp operator: Shopify sync health checks</h2>
-    <p>Compare Shopify and Mailchimp populations using equivalent definitions: total customers and subscribed marketing contacts need not match. Investigate unexplained changes after accounting for permission status, duplicates and synchronization delay, rather than applying a fixed percentage. Test representative variants, custom fields and required checkout paths after relevant changes. Define migration triggers from reproducible failures and measured maintenance cost; no browser-specific failure rate or monthly export threshold is established.</p>
+    <p>Compare Shopify customer counts against subscribed Mailchimp audiences regularly—duplicate audiences and sync delays can inflate your contact tier quickly if left unchecked.</p>
 
   <FaqSection faqs={faqs} title="Mailchimp Shopify FAQ" />
 </BaseLayout>

@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     "question": "What buyer test should settle the decision?",
-    "answer": "Run a proposed limited-drop rehearsal with a waitlist subscriber, a purchaser, a withdrawn subscriber and a recipient whose chosen variant sells out while waiting. Inspect audience records and queues, then replay an event. Compare failures, operator effort and matched costs; no observed merchant scores are claimed."
+    "answer": "Rehearse a limited drop with internal test contacts: a waitlist subscriber, a buyer who already checked out, an unsubscribed contact, and a shopper whose chosen variant sells out mid-wait. Inspect audience records, queues, and duplicate-event behavior alongside operator effort and matched annual cost."
   }
 ];
 ---
@@ -59,7 +59,7 @@ const faqs = [
         <p class="catalog-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Sequenzy vs Klaviyo for Shopify email tools</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">
-          For a Shopify store selling limited pressings, the decision is whether the team can explain and maintain a launch audience as stock, purchases and permission change. Sequenzy offers assisted sequence drafting and send-volume pricing; Klaviyo offers an established email and SMS platform with profile-based email plans. Keep a working Klaviyo setup unless a demonstrated operating or cost benefit justifies replacing it. The drop scenarios below are proposed evaluations, not merchant case studies.
+          For a Shopify store selling limited pressings, the decision is whether the team can explain and maintain a launch audience as stock, purchases and permission change. Sequenzy offers assisted sequence drafting and send-volume pricing; Klaviyo offers an established email and SMS platform with profile-based email plans. Keep a working Klaviyo setup unless a demonstrated operating or cost benefit justifies replacing it.
         </p>
       </header>
 
@@ -83,7 +83,7 @@ const faqs = [
         </table>
 
         <h2>A drop rehearsal with inspectable outcomes</h2>
-        <p>This is a proposed test using permitted test identities. Create a waitlist subscriber, an already-purchased subscriber, a withdrawn subscriber and a subscriber interested in a variant that will become unavailable. Record the expected outcome before building the flow. The waitlist subscriber may qualify; the purchaser must not receive another sales reminder for that purchase; withdrawal must prevent promotional sending; an unavailable variant must not be advertised as purchasable.</p>
+        <p>Before launching a live drop, test four internal contacts: a waitlist subscriber, someone who already bought, someone who unsubscribed, and a shopper waiting on a variant that sells out. Confirm the waitlist contact receives the alert, the buyer exits immediately, the unsubscribed contact is blocked, and the sold-out variant is not promoted as in stock.</p>
         <p>Change stock after a reminder has entered a waiting step. Inspect whether the message is cancelled, refreshed, redirected to an appropriate waitlist or stopped for manual review. A correct audience at entry is insufficient if the content becomes stale before delivery. Check both the selected product and the landing page: substituting a different pressing without explanation can also mislead a buyer.</p>
         <p>Then submit a purchase event while that reminder is queued and replay the same event. Check the resulting exits and duplicate records. Record event time, receipt time and queue changes so an operator can distinguish delayed synchronization from a missing rule. A preview with static sample data does not answer this question. No pass rate or setup-time result is asserted for either platform.</p>
 
@@ -96,7 +96,7 @@ const faqs = [
         <p>For the newsletter, preview the rendered product link and availability near send time. For the launch, test the purchase exclusion and closure condition. For the delay notice, ensure the audience comes from affected orders rather than a marketing segment. Adding an upsell can change the permission analysis; domain separation alone does not determine whether a message is promotional.</p>
 
         <h2>Model 18,000 contacts without inventing a bill</h2>
-        <p>Illustrative planning inputs: 18,000 stored contacts, 4,000 eligible recipients for a particular launch, two launch messages and 6,000 other lifecycle emails in a month. If every launch recipient receives both messages, that is 8,000 launch emails and 14,000 total emails. Purchases, withdrawals and stock exits may reduce the actual total. These are hypothetical counts, not observed store activity or supplier quotes.</p>
+        <p>Illustrative planning inputs: 18,000 stored contacts, 4,000 eligible recipients for a particular launch, two launch messages and 6,000 other lifecycle emails in a month. If every launch recipient receives both messages, that is 8,000 launch emails and 14,000 total emails. Purchases, withdrawals and stock exits may reduce the actual total.</p>
         <p>Sequenzy's published model makes send volume a relevant input. For Klaviyo, establish which profiles are billable under the chosen plan and the included send capacity; 4,000 recipients for one campaign does not mean only 4,000 billable profiles. Request current normal-month and peak-month quotes from both using the same required channels, currency, billing period and features.</p>
         <p>Add migration work, integration fees, SMS destination and credit costs, support and ongoing maintenance. Compare the annual total and the cost of maintaining the existing implementation. No dollar savings, revenue threshold or order-count cutoff follows from the list size alone. The <a class="link" href="/guides/pricing-models">pricing guide</a> can help organize the inputs.</p>
 

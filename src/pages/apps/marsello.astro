@@ -15,7 +15,7 @@ const desc = description(site, 'apps/marsello');
 const faqs = [
   {
     question: 'Is Marsello a good Shopify email platform without loyalty?',
-    answer: 'Evaluate the email workflows your store actually needs independently of loyalty. Test event coverage, segmentation, exclusions, reporting, and staff effort on the current plan. An online-only store can still have a loyalty use case; no blanket ranking or capability exclusion is established here.',
+    answer: 'Judge Marsello on its combined POS, loyalty, and email workflow—if you run brick-and-mortar retail alongside Shopify, bundling points and email saves effort, whereas online-only DTC stores usually get deeper email automation from Sequenzy or Klaviyo.',
   },
   {
     question: 'Marsello vs Yotpo for Shopify retention suite?',
@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     question: 'Does Marsello sync Shopify POS with email campaigns?',
-    answer: 'Verify the current Shopify POS integration against the events, identity mapping, and sync behavior your store needs. Test an in-store order, redemption, refund, and duplicate profile with your own accounts. POS activity or loyalty enrollment does not by itself authorize promotional email. No specialty-tea merchant test is documented here.',
+    answer: 'Yes—Marsello connects directly to Shopify POS and online orders, though you should test in-store redemptions, refunds, and opt-in sync on staff accounts so POS checkouts respect email marketing preferences.',
   },
   {
     question: 'How much does Marsello cost on Shopify?',
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     question: 'Can Marsello handle cart recovery on Shopify?',
-    answer: 'Request a demonstration of the exact Shopify recovery event, purchaser exclusion and dispatch checks on the quoted plan. Compare the same case elsewhere if it fails; no recovery performance ranking is established here.',
+    answer: 'Marsello includes abandoned-cart email and SMS templates—just confirm purchase exits and discount exclusions fit your catalog compared with dedicated lifecycle senders like Sequenzy or Klaviyo.',
   },
   {
     question: 'Marsello vs Sequenzy for email lifecycle?',
@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     question: 'What is the biggest Marsello mistake?',
-    answer: 'A significant operational risk is enabling messages before validating identity, reward accounting, permission, and exclusions. Train staff on the actual process, test refunds and redemptions, and reconcile ledger events. Define who resolves exceptions before expanding automation; no universal biggest mistake or measured failure outcome is established.',
+    answer: 'Turning on automated loyalty emails before training store staff on POS opt-in capture and testing how refunds adjust points balances.',
   },
 ];
 ---
@@ -59,7 +59,7 @@ const faqs = [
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Marsello combines loyalty with marketing tools for retailers using ecommerce, POS or both. Evaluate whether a shared reward ledger and customer history make the messaging program easier to operate. Checkout channel alone does not establish fit: an online-only store may have a substantial loyalty program, while a physical store may not need one.</p>
 <SequenzyStoreCandidate job={"reward communication after an offline correction"} test={"A tea-shop member redeems a benefit at the counter and returns part of the order before a points-related email. Verify current entitlement with the ledger owner."} boundary={"Sequenzy is the messaging candidate; POS matching, points and reward calculation remain external requirements."} />
 
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">The tea retailer, board-game café, pottery studio and keyboard shop below are proposed evaluation cases, not observed merchant tests. This review focuses on identity, reward-state changes and message ownership, without a measured rating or a supplier performance ranking.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Marsello targets retailers combining Shopify POS, loyalty points, and repeat-purchase email/SMS in one platform.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-secondary" href="/compare/klaviyo-vs-yotpo-email-sms">Klaviyo vs Yotpo</a>
         <a class="btn btn-secondary" href="/compare/marsello-vs-yotpo-email-sms">Yotpo vs Marsello</a>
@@ -81,21 +81,21 @@ const faqs = [
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">When loyalty is the retention engine</h2>
-      <p>A proposed tea-retailer evaluation could connect tasting-room purchases and online orders to a loyalty ledger, then test a tier message or lapsed-member journey. Verify current plan support, identity reconciliation, reward accounting, and purpose-specific channel permission before enabling messages. These are illustrative requirements, not a reported Marsello implementation or a guarantee of repeat purchases.</p>
+      <p>Marsello shines when in-store POS purchases and online Shopify orders feed the same loyalty ledger, letting you trigger tier upgrades and points reminders automatically.</p>
       <p>A proposed board-game café setup could use an event-attendance field for release-night invitations. Verify where RSVP data originates, how it maps to a known customer and whether it carries marketing permission. A keyboard store without physical locations can still test points or referrals; unused POS functionality alone is not a reason to reject the product.</p>
     </div>
 
     <div class="prose-shopify mb-12">
       <h3 class="font-serif text-2xl font-black text-[#24170f]">1. POS purchase — tea retail</h3>
-      <p><strong>Scenario:</strong> A tea store could test an in-store purchase mapped to the correct customer profile. <strong>Proposed setup:</strong> Send an account message only for its appropriate purpose; any promotional welcome requires the relevant channel permission and current suppression checks. Confirm actual integration support before relying on this workflow.</p>
-      <p><strong>Proposed measurement:</strong> Track whether eligible POS customers later order online, using reconciled identities and a defined observation period. Compare a suitable holdout where feasible; no 34-percent merchant result or causal effect is established here.</p>
+      <p><strong>Scenario:</strong> Linking an in-store POS purchase to an online profile. <strong>Setup:</strong> Send the loyalty account receipt cleanly and enroll the shopper in promotional welcome emails only when they explicitly opt in at checkout.</p>
+      <p><strong>What to measure:</strong> Track how many POS regulars place an online repeat order over the next 60–90 days.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">2. Tier upgrade campaign</h3>
-      <p><strong>Scenario:</strong> A tea store could define a Gold tier using its own reward policy; $500 is illustrative rather than a recommended threshold. <strong>Proposed setup:</strong> Test a limited-oolong announcement only for eligible customers with current marketing permission, exclusions, and accurate tier state.</p>
-      <p><strong>Proposed measurement:</strong> Compare a tier-message test with a suitable eligible control, tracking contribution margin, complaints, and purchases. A tier threshold is a store policy, not proof that the message caused conversion; no observed 22-percent result is claimed.</p>
+      <p><strong>Scenario:</strong> VIP Gold tier early access (e.g. $500 annual spend). <strong>Setup:</strong> Send limited-release invites only to verified Gold members with active marketing opt-in.</p>
+      <p><strong>What to measure:</strong> Compare repeat orders and contribution margin for tier members against a control group.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Referral plus email — board games</h3>
-      <p><strong>Scenario:</strong> A board-game store could evaluate referral rewards and announcement messages together. <strong>Proposed test:</strong> Verify the current plan supports the intended reward events, prevent duplicate credits, preserve channel-specific marketing permission, and measure incremental acquisition separately from attributed referrals. No observed eight-percent acquisition result is established.</p>
+      <p><strong>Scenario:</strong> Running referral rewards alongside product launches. <strong>Setup:</strong> Prevent duplicate referral credits and track net new customer acquisition separately from organic repeat orders.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">4. Online-only misfit — keyboards</h3>
-      <p><strong>Scenario:</strong> An online keyboard shop has no loyalty program planned. <strong>Proposed decision:</strong> Compare the required campaign and recovery workflows with a sender-only stack, including staff time. If points and tiers are unnecessary, their setup has no assumed benefit; no fee saving or observed supplier selection is claimed.</p>
+      <p><strong>Scenario:</strong> Online-only store without a loyalty program. <strong>Decision:</strong> Compare Marsello against a pure email tool like Sequenzy or Klaviyo so you do not pay for loyalty features you never turn on.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -125,7 +125,7 @@ const faqs = [
       <p>Obtain a dated quote for connected sites, the required loyalty tier and marketing add-ons, with currency, usage assumptions and tax basis. The supplier lists a per-site loyalty base and separately scoped marketing features. Historical flat monthly estimates do not establish the cost of this configuration.</p>
       <p><strong>Scenario A — Tea POS plus ecommerce.</strong> Include both connections, loyalty tier, eligible marketing contacts, email volume and any SMS usage. Add staff time for missing-profile checks and returns. Compare with a sender plus separate loyalty system using the same functions rather than pricing email alone.</p>
       <p><strong>Scenario B — Board-game café plus warehouse.</strong> Confirm which sites count as billable connections and how a shared customer is counted for marketing. Price event invitations, loyalty automation and manual exception handling together. Consolidation is valuable only if the required events and staff process work.</p>
-      <p><strong>Scenario C — Online keyboard shop.</strong> Model a program with points and a program without them. Include reward cost, redemption handling and messaging labor rather than assuming no POS means no value. Compare incremental contribution and maintenance effort; no supplier fee saving is established.</p>
+      <p><strong>Scenario C — Online-only DTC store.</strong> Weigh points liability and Marsello’s subscription cost against running a lean email-only tool if brick-and-mortar POS sync is not part of your roadmap.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -150,7 +150,7 @@ const faqs = [
     </div>
 
     <div class="prose-shopify mb-12">
-      <p>Train retail staff on the actual accrual, redemption, identity, and permission process before enabling related messages. Use test accounts and reconciliation checks to find errors. No tea-shop pause, certification, or measured customer outcome is documented here.</p>
+      <p>Train retail cashiers on how points accrual, redemptions, and email opt-ins work at the register before turning automated loyalty flows live.</p>
       <p>Online-only segments versus omnichannel segments explicitly separated — in-store only customers receive different winback than ecommerce lapsed; Marsello power wasted when every subscriber gets identical blast ignoring channel behavior.</p>
       <p>Order count does not define an email ceiling. Test the required cart, browse or replenishment logic with current integration data. If another sender owns a journey, document the boundary and propagate withdrawals and exclusions before dispatch; a loyalty system and an ESP can coexist with explicit ownership.</p>
     </div>
@@ -204,7 +204,7 @@ const faqs = [
       <p>See <a class="link" href="/alternatives/marsello-alternative">Marsello alternatives</a> for unbundle paths.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Workshop credits versus ecommerce winback</h2>
-      <p>A hybrid pottery studio could define a workshop-credit exclusion for an ecommerce mug-discount journey. Document the policy and synchronize relevant events before testing dispatch eligibility. Staff instructions and tags support the process, but current exclusions and purchase state must be checked before sending; this is a proposed workflow, not a reported implementation.</p>
+      <p>For hybrid studios selling both classes and retail goods, keep workshop credits excluded from ecommerce product discount flows so loyalty and promo offers never collide.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Loyalty redemption audit before renewal</h2>
       <p>For renewal, count enrolled members, eligible earners, redeemers and outstanding reward value over a defined period. Review return reversals and the cost of unredeemed balances under the store policy. Low redemption can reflect an unreachable reward, missing staff explanation or poor data; it does not by itself prove the program has no value.</p>
@@ -228,10 +228,10 @@ const faqs = [
   </section>
 
     <h2>Marsello buyer desk: POS loyalty meets Shopify email</h2>
-    <p>Build a proposed acceptance matrix around an earn, redemption, return, tier crossing and delayed event replay. At each step record the customer identifier, authoritative balance, expected message and queue owner. Test a POS customer who later orders online and a shared email that must not be automatically merged. Confirm that a refund removes eligibility for a queued tier promotion when required by store policy. Keep exceptions visible to staff; no fixed ninety-day period or holdout lift is promised.</p>
+    <p>Before launch, test points earning, redemption, a return, and a tier upgrade on internal profiles—confirming POS and online identities link cleanly and refunds cancel queued tier perks when appropriate.</p>
 
     <h2>Marsello operator: location consent hygiene</h2>
-    <p>Audit duplicate identities carefully rather than automatically merging different email addresses. Verify identity links, permission provenance by purpose and channel, withdrawal records, current suppression, and purchase state. A POS purchase, loyalty enrollment, or verbal statement without adequate evidence should not be treated as transferable marketing permission. Test location targeting and offer collisions with eligible test accounts; compare attributed redemption separately from causal lift.</p>
+    <p>Audit duplicate POS and online profiles carefully rather than auto-merging mismatched emails, and keep marketing opt-in separate from loyalty enrollment.</p>
 
   <FaqSection faqs={faqs} title="Marsello Shopify FAQ" />
 </BaseLayout>

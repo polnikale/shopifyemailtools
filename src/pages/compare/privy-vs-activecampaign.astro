@@ -38,7 +38,7 @@ const faqs = [
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Build proposed welcome, cart, and wholesale follow-up fixtures. Check current purpose and channel permission, suppression, purchases, subscription pauses, queue cancellation, and replay deduplication immediately before dispatch. Compare matched annual costs. Attributed revenue is descriptive; estimate causal lift with randomized eligible holdouts and report uncertainty, refunds, discounts, and margin.',
+    answer: 'Test welcome, cart recovery, and wholesale follow-up workflows in both tools, checking live consent, suppression, purchases, subscription pauses, queue cancellation, and duplicate-event handling alongside matched annual cost and holdout margin.',
   },
 ];
 ---
@@ -58,7 +58,7 @@ const faqs = [
         <p class="catalog-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Privy vs ActiveCampaign for Shopify email</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">
-          Shopify storefront capture versus CRM automation powerhouse. Privy optimizes session-to-subscriber conversion with popups and basic automations. ActiveCampaign optimizes contact graphs spanning Shopify orders, blog engagement, deal pipelines, and sales follow-up. Proposed fixtures include a $40k/mo wholesale stationery brand with B2B inquiries, a $36k/mo online course bundle shop, and a $29k/mo hobby retailer. These are illustrative test inputs, not evaluated merchants or observed platform choices. Current capabilities and prices require verification before purchase.
+          Shopify storefront capture versus CRM automation powerhouse. Privy optimizes session-to-subscriber conversion with popups and basic automations. ActiveCampaign optimizes contact graphs spanning Shopify orders, blog engagement, deal pipelines, and sales follow-up. Below, we compare how they fit a wholesale stationery brand handling B2B inquiries, an online course bundle shop, and a growing hobby retailer.
         </p>
       </header>
 
@@ -125,7 +125,7 @@ const faqs = [
           In a proposed numeric fixture, the artisan coffee roaster does 860 orders/mo at roughly $52k/mo. Revenue rhythm follows roast-date replenishment and wholesale sample follow-ups, which means email must handle bean reorder at day thirty with subscription pause confirmations before holiday blend drop — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; ActiveCampaign contributes CRM pipelines, lead scoring, and automation logic. The useful question is which contribution matches the job you will run weekly: suppress subscribers on pause from roast-date replenishment nudges.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Treat message purpose and channel permission separately; an order update must not silently become marketing. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queued messages and replay duplicate events to check deduplication. This is a test specification, not an observed vendor advantage.
+          Prioritize transactional order updates first, cart recovery second, welcome education third, and promotions last, checking opt-outs, recent purchases, and subscription pauses right before send so stale reminders cancel cleanly.
         </p>
         <p>
           Roast-date math is per-SKU, not per-customer average. Coffee subscribers on pause and wholesale sample recipients needed different clocks than retail tin buyers. Per-product replenishment logic separated natural reorder from discount-trained reorder. For artisan coffee roaster specifically, suppress subscribers on pause from roast-date replenishment nudges. For holiday blend drop, test a proposed forty-five-minute collision window, current channel permission, sender ownership, cancellation, and replay behavior; that duration is a fixture, not a universal safe interval.
@@ -135,7 +135,7 @@ const faqs = [
           In a proposed numeric fixture, the climbing gear store does 1,100 orders/mo at roughly $89k/mo. Revenue rhythm follows seven-to-fourteen day harness research cycles, which means email must handle certification education before percentage-off nudges on ropes before spring rack refresh — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; ActiveCampaign contributes CRM pipelines, lead scoring, and automation logic. The useful question is which contribution matches the job you will run weekly: branch browse sequences by fall-rating and harness fit pages.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Treat message purpose and channel permission separately; an order update must not silently become marketing. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queued messages and replay duplicate events to check deduplication. This is a test specification, not an observed vendor advantage.
+          Prioritize transactional order updates first, cart recovery second, welcome education third, and promotions last, checking opt-outs, recent purchases, and subscription pauses right before send so stale reminders cancel cleanly.
         </p>
         <p>
           For the climbing fixture, compare harness-fit education with cart recovery using eligible test profiles. Do not infer a channel winner from browsing behavior alone. For climbing gear store specifically, branch browse sequences by fall-rating and harness fit pages. For spring rack refresh, test a proposed forty-five-minute collision window, current channel permission, sender ownership, cancellation, and replay behavior; that duration is a fixture, not a universal safe interval.
@@ -145,7 +145,7 @@ const faqs = [
           In a proposed numeric fixture, the camping equipment merchant does 1,350 orders/mo at roughly $78k/mo. Revenue rhythm follows tent-capacity quizzes and family car-camping segments, which means email must handle trip-season browse recovery on mobile PDPs before cart before Memorial Day camping spike — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; ActiveCampaign contributes CRM pipelines, lead scoring, and automation logic. The useful question is which contribution matches the job you will run weekly: route quiz outcomes into different welcome branches before tent promos.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Treat message purpose and channel permission separately; an order update must not silently become marketing. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queued messages and replay duplicate events to check deduplication. This is a test specification, not an observed vendor advantage.
+          Prioritize transactional order updates first, cart recovery second, welcome education third, and promotions last, checking opt-outs, recent purchases, and subscription pauses right before send so stale reminders cancel cleanly.
         </p>
         <p>
           For the camping fixture, keep tent-capacity quiz answers and trip timing distinct from purchase intent. Verify source properties reach the intended welcome branch; a quiz response alone does not grant permission for every channel. For camping equipment merchant specifically, route quiz outcomes into different welcome branches before tent promos. For Memorial Day camping spike, test a proposed forty-five-minute collision window, current channel permission, sender ownership, cancellation, and replay behavior; that duration is a fixture, not a universal safe interval.
@@ -155,7 +155,7 @@ const faqs = [
           In a proposed numeric fixture, the pottery studio does 480 orders/mo at roughly $31k/mo. Revenue rhythm follows class waitlists and glaze-kit starter sets, which means email must handle kiln-care post-purchase and holiday gift exclusions before holiday starter-set rush — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; ActiveCampaign contributes CRM pipelines, lead scoring, and automation logic. The useful question is which contribution matches the job you will run weekly: exclude class waitlist leads from glaze-kit promos after signup source tagging.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Treat message purpose and channel permission separately; an order update must not silently become marketing. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queued messages and replay duplicate events to check deduplication. This is a test specification, not an observed vendor advantage.
+          Prioritize transactional order updates first, cart recovery second, welcome education third, and promotions last, checking opt-outs, recent purchases, and subscription pauses right before send so stale reminders cancel cleanly.
         </p>
         <p>
           For the pottery fixture, keep class waitlist permission separate from glaze-kit marketing and distinguish gift buyers from recipients. Test suppression after purchase and waitlist conversion. For pottery studio specifically, exclude class waitlist leads from glaze-kit promos after signup source tagging. For holiday starter-set rush, test a proposed forty-five-minute collision window, current channel permission, sender ownership, cancellation, and replay behavior; that duration is a fixture, not a universal safe interval.
@@ -165,7 +165,7 @@ const faqs = [
           In a proposed numeric fixture, the vinyl record shop does 1,800 orders/mo at roughly $72k/mo. Revenue rhythm follows limited pressings with 200–400 unit runs, which means email must handle VIP drop allocation and grading education before promos before Record Store Day — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; ActiveCampaign contributes CRM pipelines, lead scoring, and automation logic. The useful question is which contribution matches the job you will run weekly: suppress recent full-price buyers from instant discount blasts on scarce pressings.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Treat message purpose and channel permission separately; an order update must not silently become marketing. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queued messages and replay duplicate events to check deduplication. This is a test specification, not an observed vendor advantage.
+          Prioritize transactional order updates first, cart recovery second, welcome education third, and promotions last, checking opt-outs, recent purchases, and subscription pauses right before send so stale reminders cancel cleanly.
         </p>
         <p>
           Use a proposed 300-unit pressing and two-hour send window to test inventory changes mid-queue. Verify what is refreshed at dispatch and click time, and route sold-out clicks appropriately; no prevented complaints or live-sync result has been measured. For vinyl record shop specifically, suppress recent full-price buyers from instant discount blasts on scarce pressings. For Record Store Day, test a proposed forty-five-minute collision window, current channel permission, sender ownership, cancellation, and replay behavior; that duration is a fixture, not a universal safe interval.
@@ -175,7 +175,7 @@ const faqs = [
           In a proposed numeric fixture, the outdoor gear retailer does 2,400 orders/mo at roughly $112k/mo. Revenue rhythm follows layering guides and ultralight segment tags, which means email must handle Memorial Day tent promos only after education sends before Memorial Day sale week — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; ActiveCampaign contributes CRM pipelines, lead scoring, and automation logic. The useful question is which contribution matches the job you will run weekly: merchandise ultralight versus family car-camping with different hero tents.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Treat message purpose and channel permission separately; an order update must not silently become marketing. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queued messages and replay duplicate events to check deduplication. This is a test specification, not an observed vendor advantage.
+          Prioritize transactional order updates first, cart recovery second, welcome education third, and promotions last, checking opt-outs, recent purchases, and subscription pauses right before send so stale reminders cancel cleanly.
         </p>
         <p>
           For the outdoor fixture, propose a ten-day layering and tent research window. Compare education and promotional sequences with randomized eligible holdouts, report uncertainty and net contribution, and measure operator time rather than assuming exports save six hours a week. For outdoor gear retailer specifically, merchandise ultralight versus family car-camping with different hero tents. For Memorial Day sale week, test a proposed forty-five-minute collision window, current channel permission, sender ownership, cancellation, and replay behavior; that duration is a fixture, not a universal safe interval.

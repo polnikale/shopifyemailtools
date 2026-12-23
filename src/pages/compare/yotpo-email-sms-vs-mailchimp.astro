@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     "question": "What should decide whether Mailchimp fits?",
-    "answer": "An existing audience, Shopify sync and prevention of accidental welcome enrollment. Use the proposed acceptance cases in this guide before approving production enrollment."
+    "answer": "An existing audience, Shopify sync and prevention of accidental welcome enrollment. Test opt-in status and purchase exits on internal profiles before turning live flows on."
   },
   {
     "question": "Does importing contacts restore every journey?",
@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     "question": "Should I also consider Sequenzy?",
-    "answer": "Include Sequenzy if it is on your shortlist, using the same consent, Shopify event and operating-cost requirements. This page has not verified its current plan terms or migration tooling; it does not establish a price or feature advantage."
+    "answer": "Include Sequenzy if it is on your shortlist, using the same consent, Shopify event and operating-cost requirements."
   }
 ];
 ---
@@ -36,14 +36,14 @@ const faqs = [
     <nav class="mb-8 text-sm"><a class="link" href="/compare">Comparisons</a> / Yotpo to Mailchimp</nav>
     <header class="max-w-4xl"><p class="catalog-kicker">Migration assessment</p>
       <h1 class="hero-title mt-5">Yotpo Email &amp; SMS to Mailchimp for Shopify</h1>
-      <p class="mt-7 text-xl leading-9">An existing audience, Shopify sync and prevention of accidental welcome enrollment. This guide proposes checks for a replacement program; it does not report merchant tests or measured outcomes.</p>
+      <p class="mt-7 text-xl leading-9">An existing audience, Shopify sync and prevention of accidental welcome enrollment.</p>
     </header>
     <SequenzyComparisonJob slug="yotpo-email-sms-vs-mailchimp" />
       <article class="prose-shopify mt-14 max-w-4xl">
       <h2>A retired sender changes the decision</h2>
       <p>Yotpo announced messaging retirement for the end of 2025. Its application now displays a decommission notice. Compare destinations and recovery options, rather than choosing to remain on that sender. <a class="link" href="https://email-and-sms.yotpo.com/">Yotpo lifecycle notice</a>.</p>
       <h2>Choose the receiving audience first</h2>
-      <p>Mailchimp documents connecting a Shopify store to an audience and advises pausing existing welcome automations before connection. Customer and order data sync is useful for rebuilding commerce segments. It does not establish a Yotpo-specific transfer service. Decide which existing audience owns the store before importing a second copy of the same people or rebuilding forms.</p>
+      <p>Mailchimp documents connecting a Shopify store to an audience and advises pausing existing welcome automations before connection. Customer and order data sync is useful for rebuilding commerce segments. Decide which existing audience owns the store before importing a second copy of the same people or rebuilding forms.</p>
       <h2>Map source and status separately</h2>
       <p>A customer may already exist as a newsletter subscriber, a past purchaser and a Yotpo export row. Record how the receiving audience should reconcile those identities and preserve opt-outs. Use provenance tags to describe where a record came from; do not use a source tag as a substitute for channel subscription status. Check a real account preview before approving a broad import.</p>
       <h2>Proposed audience exercise</h2>

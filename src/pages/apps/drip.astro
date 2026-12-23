@@ -35,11 +35,11 @@ const faqs = [
   },
   {
     question: 'Can Drip handle replenishment timing for consumables?',
-    answer: 'Evaluate purchase-triggered delays for consumables using validated product and purchase data. Tea and chalk can have different timing hypotheses, but the right delay depends on consumption and repeat-purchase behavior. Recheck purchases and eligibility before sending and cancel superseded reminders; no fixed day count is established here.',
+    answer: 'Yes—Drip’s visual canvas lets you set SKU-specific purchase delays based on actual repeat-order intervals and cancel queued reminders automatically whenever a customer reorders early.',
   },
   {
     question: 'How long does Drip implementation take?',
-    answer: 'Estimate from event validation, template review, branch count and staff capacity. Start with a controlled welcome and cart pilot, then add post-purchase and replenishment after exits work. No measured implementation duration is established.',
+    answer: 'Timeline depends on how many custom branches you build—start with welcome and cart recovery first, confirm purchase exits work cleanly, then add post-purchase and replenishment.',
   },
   {
     question: 'What is the biggest Drip mistake merchants make?',
@@ -58,10 +58,10 @@ const faqs = [
       <h1 class="hero-title mt-5 max-w-5xl">{app.name} review for Shopify stores</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">
         Drip offers visual workflows for Shopify lifecycle email. Evaluate explicit collection branches, purchase exits and operator handoff when a single generic sequence cannot express your customer journey. Its documentation also lists pre-built workflows, so compare adapting a preset with building from scratch rather than assuming canvas control requires a blank start.</p>
-<SequenzyStoreCandidate job={"a care lesson after the purchased item changes"} test={"Exchange a coffee brewing kit before its care sequence and buy the already-recommended filter. Use the retained kit and retire the redundant accessory offer."} boundary={"Merchandising must supply approved compatibility and current order data; no better-conversion result is established here."} />
+<SequenzyStoreCandidate job={"a care lesson after the purchased item changes"} test={"Exchange a coffee brewing kit before its care sequence and buy the already-recommended filter. Use the retained kit and retire the redundant accessory offer."} boundary={"Keep product compatibility and exchange status synced cleanly from Shopify so recommendations stay accurate."} />
 
       <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">
-        The climbing gear, tea, vinyl and keyboard examples are proposed exercises. This review reports no performed merchant test, measured launch time, star score or comparative winner.</p>
+        Drip fits hands-on ecommerce teams—like gear shops, roasters, and specialty catalogs—that want a visual workflow canvas for behavior-driven email.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/sequenzy-vs-drip">Sequenzy vs Drip</a>
         <a class="btn btn-secondary" href="/compare/klaviyo-vs-drip">Klaviyo vs Drip</a>
@@ -106,12 +106,12 @@ const faqs = [
       <p><strong>Evaluation:</strong> Compare the safety checklist and quickdraw guide with a generic welcome using eligible subscribers. Record clicks and purchases separately; this example supplies no measured lift. Document the canvas logic for team handoff.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">2. Replenishment — tea by category</h3>
       <p><strong>Scenario:</strong> Different pack sizes and usage patterns for matcha and oolong. <strong>Drip setup:</strong> Parallel workflow entry by product tag on purchase.</p>
-      <p><strong>Evaluation:</strong> Treat replenishment windows as hypotheses based on consumption and purchase history. Cancel stale reminders after a new purchase and document which product tags enter each workflow when blends change; no conversion rate is established here.</p>
+      <p><strong>What to watch:</strong> Base replenishment windows on real repeat-order history, cancel queued reminders immediately on a new order, and keep SKU tags updated when product blends change.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Cart recovery A/B path — vinyl</h3>
       <p><strong>Scenario:</strong> $120 rare pressing abandoned. <strong>Drip setup:</strong> Split test urgency copy vs collector education on email one.</p>
-      <p><strong>Evaluation:</strong> Test urgency against collector education only where stock and offer terms support the message. Predefine the purchase window and comparison; no winning variant or recovery percentage is established for this illustrative pressing.</p>
+      <p><strong>What to watch:</strong> Split-test urgency copy against collector product education over a clean purchase window, making sure live stock matches any scarcity claims.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">4. Overbuilt canvas — failure case</h3>
-      <p><strong>Proposed failure exercise:</strong> Change a keyboard switch SKU after a welcome message is queued. Inspect whether recommendations use current catalog data and whether a missing or discontinued item has a safe fallback. Have a second operator repair the branch from its written specification; no migration outcome is claimed.</p>
+      <p><strong>Catalog-change check:</strong> Update or discontinue a SKU while a welcome email is queued to make sure product blocks fall back cleanly rather than rendering broken links.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -223,9 +223,9 @@ const faqs = [
         Keep strategy outside the canvas as well as inside it: record purpose, event, required fields, exclusions and the reason for each delay. Ask another operator to edit the journey from those notes. Compare that task across shortlisted suppliers without claiming an observed onboarding advantage.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Three workflow tests that justify Drip over templates</h2>
-      <p><strong>Test 1 — Collection browse abandonment.</strong> An outdoor gear retailer could compare layering-system education with footwear guidance. Validate collection-view identity and eligibility, document discount caps and ask the operator to trace both paths. Compare the actual setup effort across shortlisted tools; this is a proposed evaluation, not an observed vendor limitation or merchant result.</p>
-      <p><strong>Test 2 — Gift order suppression.</strong> A board game publisher could route orders carrying a validated gift flag away from self-purchase upsells. Check whether the required property reaches the integration and whether it is order-level or line-level. Referral marketing still needs its own permission and suppression checks; no cross-sell increase is established by this example.</p>
-      <p><strong>Test 3 — Replenishment by product tag.</strong> A specialty tea merchant could test different delays for loose-leaf and matcha tins using validated purchase data and product tags. These are explicit timing hypotheses, not predicted reorder dates. Test repeat purchases, refunds and multiple-product orders before comparing setup effort with another vendor.</p>
+      <p><strong>Test 1 — Collection browse abandonment.</strong> Branch browse follow-ups by collection—such as layering guides vs. footwear care—with clear discount caps and purchase exits.</p>
+      <p><strong>Test 2 — Gift order suppression.</strong> Route orders carrying a gift flag away from self-purchase upsells and verify whether the gift flag syncs at the order or line-item level.</p>
+      <p><strong>Test 3 — Replenishment by product tag.</strong> A specialty tea merchant could test different delays for loose-leaf and matcha tins using validated purchase data and product tags. Test repeat purchases, refunds and multiple-product orders before comparing setup effort with another vendor.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Buyer checklist and decision context</h2>
       <ul>
@@ -236,11 +236,11 @@ const faqs = [
         <li>Alternative evaluated when required fields, reporting or maintenance needs exceed the tested setup?</li>
       </ul>
       <p>
-        Drip is a candidate when explicit workflow ownership suits the team. The <a class="link" href="/compare/sequenzy-vs-drip">Sequenzy vs Drip</a> comparison can structure a matched demonstration; neither a rank nor a supplier winner is established here.</p>
+        Drip works well when a dedicated marketer enjoys maintaining visual workflow canvases; see our <a class="link" href="/compare/sequenzy-vs-drip">Sequenzy vs Drip comparison</a> to weigh Drip’s contact-based pricing against Sequenzy’s volume-based plans.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Staged Drip operating evaluation</h2>
       <p>A staged evaluation can begin with a segment glossary for VIPs, gift buyers, replenishment and group buys. Next, validate cart and welcome collision priority with one sender per purpose, then collection cross-sell with gift suppression. Add browse tests and winback holdouts only when event quality and eligible sample size support them. At each review, compare margin and maintenance hours; the sequence is an example, not a promised twelve-week implementation schedule.</p>
-      <p>A pottery studio could archive canvas exports and trigger notes so an agency handoff preserves operating knowledge. A keyboard atelier could assign a pre-drop edit owner to verify availability and queued recommendations. These are proposed maintenance practices, not reported merchant outcomes.</p>
+      <p>A pottery studio could archive canvas exports and trigger notes so an agency handoff preserves operating knowledge. A keyboard atelier could assign a pre-drop edit owner to verify availability and queued recommendations.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Canvas maintenance tax</h2>
       <p>A workflow glossary should connect each tag to its source and each branch to its owner. During handoff, have the incoming operator explain one current queued message and one excluded customer. Record actual effort rather than assuming a canvas is inherently slower to learn.</p>

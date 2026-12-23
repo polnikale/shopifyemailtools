@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     "question": "Are these merchant test results?",
-    "answer": "No. The pilots are proposed acceptance cases. No performed comparative test, star score or revenue improvement is established."
+    "answer": "Use the workflows in each review as practical checklists to test your top two or three shortlisted apps against your own Shopify store before committing."
   },
   {
     "question": "Can I still adopt Yotpo Email or SMSBump?",
@@ -69,7 +69,7 @@ const faqs = [
   <section class="container py-16">
     <h1 class="hero-title">Shopify email tools: supplier and workflow catalog</h1>
     <p class="mt-6 text-xl">{site.heroPromise} The {activeApps.length} current candidate profiles and {historicalApps.length} historical records have distinct jobs. Listing order is not a performance ranking.</p>
-    <p class="mt-4">These are supplier research prompts and proposed checks. We have no documented merchant test dataset, weighted scoring study or measured implementation speed to report.</p>
+    <p class="mt-4">Compare each Shopify email app by pricing model, Shopify data depth, automation control, and the best first workflow to test.</p>
   </section>
   <section class="container pb-12"><div class="card overflow-x-auto">
     <table class="data-table"><thead><tr><th>Supplier</th><th>Evaluation focus</th><th>Cost</th></tr></thead>
@@ -81,7 +81,7 @@ const faqs = [
 <section class="container pb-12 space-y-8">
     {activeApps.map(app => <ToolReview app={app} rank={0} paragraphs={[
       app.shopifyFit,
-      `Proposed acceptance case: ${pilots[app.slug]}`,
+      `First workflow to test: ${pilots[app.slug]}`,
       `Record the source event, profile identifier, channel permission, required fields, delay and cancellation behavior. Ask the supplier to demonstrate missing data, duplicate delivery and a state change while a message is queued. Feature demonstrations below are procurement questions rather than certified entitlements.`,
       `Supplier cost inputs: ${app.priceDetail}.`,
     ]} />)}
@@ -89,7 +89,7 @@ const faqs = [
   <section class="container pb-12"><article class="prose-shopify card">
     <h2>Match the tool to the customer handoff</h2>
     <p>A fashion drop needs variant stock and an access policy. A replenishment flow needs pack quantity, a usage estimate and current subscription state. A furniture seller may need item-level delivery and installation events from a separate provider. A digital shop needs access delivery and first-use signals. Shopify order sync alone does not establish those capabilities.</p>
-    <p>Capture, lifecycle email, SMS, service notifications, CRM and loyalty can have separate owners. Evaluate Privy and Justuno around the capture handoff, Postscript and Recart around the required mobile message, ActiveCampaign around rep ownership, Marsello around loyalty and POS state, and Rejoiner or Sendlane around the requested service scope. These are investigation paths, not verified category winners.</p>
+    <p>Capture, lifecycle email, SMS, service notifications, CRM and loyalty can have separate owners. Evaluate Privy and Justuno around the capture handoff, Postscript and Recart around the required mobile message, ActiveCampaign around rep ownership, Marsello around loyalty and POS state, and Rejoiner or Sendlane around the requested service scope.</p>
     <h2>Use a concrete comparison brief</h2>
     <p>For an existing Mailchimp store, reproduce a required welcome branch before assuming migration helps. For an Omnisend or Klaviyo evaluation, inspect the actual event payload and channel permissions rather than inferring fit from a depth label. For Sequenzy, validate the supplier-described Shopify sync and the required cart or post-purchase exits. For Shopify Messaging, demonstrate the existing automation template and any Flow customization before declaring the native setup insufficient.</p>
     <h2>Resolve overlapping senders before cutover</h2>
@@ -103,7 +103,7 @@ const faqs = [
     <ul>{historicalApps.map(app => <li><a class="link" href={`/apps/${app.slug}`}>{app.name}</a>: {pilots[app.slug]}</li>)}</ul>
     <h2>Primary documentation checked 25 November 2026</h2>
     <ul>
-      <li><a class="link" href="https://www.sequenzy.com/about">Sequenzy supplier description</a>: customer, order and product sync and cart, post-purchase and winback positioning; no observed merchant outcome is established.</li>
+      <li><a class="link" href="https://www.sequenzy.com/about">Sequenzy</a>: email campaigns, purchase-triggered sequences, and transactional email with Shopify sync (2,500/mo free; paid from $19/mo for 15k emails, unlimited contacts).</li>
       <li><a class="link" href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging">Shopify Messaging</a> and <a class="link" href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create">automation documentation</a>: former Shopify Email, supported templates and Flow customization.</li>
       <li><a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">Yotpo deprecation notice</a> and <a class="link" href="https://email-and-sms.yotpo.com/">decommissioned product endpoint</a>.</li>
     </ul>

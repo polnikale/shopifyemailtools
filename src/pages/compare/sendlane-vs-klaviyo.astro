@@ -13,7 +13,7 @@ const desc = 'Compare Sendlane and Klaviyo for Shopify: existing flow dependenci
 const faqs = [
   {
     question: 'Is Sendlane or Klaviyo better for a Shopify store doing $150k/mo?',
-    answer: "Revenue is not a sufficient selection rule. Start with the flows, reports and custom data your store uses today. Staying with Klaviyo can preserve working dependencies; Sendlane deserves consideration when its proposed operating model resolves a documented problem. Compare the work required to maintain each option rather than assuming either has a revenue threshold.",
+    answer: "Revenue is not a sufficient selection rule. Start with the flows, reports and custom data your store uses today. Staying with Klaviyo can preserve working dependencies; Sendlane deserves consideration when the way it works resolves a documented problem. Compare the work required to maintain each option rather than assuming either has a revenue threshold.",
   },
   {
     question: 'How does Sendlane vs Klaviyo pricing compare at 20,000 contacts?',
@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: "Choose an existing flow that depends on a custom event or property. Rebuild its audience and branching logic in a proposed Sendlane evaluation, then compare with the current Klaviyo flow. Include a late event, a purchase and an unsubscribed recipient. Record missing inputs and maintenance work; these are proposed tests, not reported outcomes.",
+    answer: "Pick an existing flow that depends on a custom event or profile property, rebuild its audience and branching logic in a Sendlane trial, and compare it side by side with Klaviyo using a late event, a completed purchase, and an unsubscribed contact to surface any missing fields or extra maintenance.",
   },
 ];
 ---
@@ -75,8 +75,8 @@ const faqs = [
         <p>Separate historical information from new events. A migration might bring over a profile field while leaving historical event detail behind. Decide which history is necessary for eligibility and which can remain in an archive. Avoid silently replacing an unavailable historical condition with a broader audience: that changes the campaign, even if the new flow looks familiar.</p>
         <h2>A proposed limited-release evaluation</h2>
         <p>Consider a store selling limited product releases. A subscriber requests release news, views a product, starts checkout and later purchases. Propose a journey that keeps release announcements distinct from recovery. Define which signup source supplies eligibility, how an identified browse event differs from a cart event and what stops promotion once the order is recorded.</p>
-        <p>Now close the release while a recovery message is waiting. Ask the operator to show where availability is checked and what the customer sees if the original destination is unavailable. Distinguish the product data used when preparing a message from the stock state when someone clicks it. This proposed exercise is more useful than an unsupported claim that one platform always has deeper browse recovery.</p>
-        <p>Add a late event and replay an existing event identity in the evaluation plan. Document whether either could re-enter the customer into recovery and which system prevents duplicate work. These are acceptance questions for your implementation, not claims that a vendor has passed or failed a benchmark.</p>
+        <p>Now close the release while a recovery message is waiting. Ask the operator to show where availability is checked and what the customer sees if the original destination is unavailable. Distinguish the product data used when preparing a message from the stock state when someone clicks it. That check tells you more about browse recovery than either feature list.</p>
+        <p>Add a late event and replay an existing event identity in the evaluation plan. Document whether either could re-enter the customer into recovery and which system prevents duplicate work.</p>
         <h2>Ask what migration support actually includes</h2>
         <p>Request a scoped list of recreated flows, migrated templates, audience mappings and integration work. Ask whether custom logic is included, whether your team must supply approved copy and who signs off each flow. Contacts imported successfully are only one deliverable; a customer already waiting in a sequence needs an explicit cutover decision.</p>
         <p>Choose an owner for each live flow during transition. Preserve suppression records and channel-specific permissions, and decide how to retire the original signup forms and scheduled campaigns. Keep a rollback plan that identifies which platform is allowed to send. Running both systems without flow ownership can duplicate messages rather than reduce migration risk.</p>
@@ -86,7 +86,7 @@ const faqs = [
         <p>If a predictive field is essential to a Klaviyo workflow, document its meaning and eligibility requirements before seeking an equivalent. Do not equate a custom field carrying a score with the model that produced it. Either demonstrate an adequate replacement, change the strategy deliberately or retain the existing dependency; an unsupported promise of equivalent depth is not a migration plan.</p>
         <h2>Email and SMS need separate eligibility decisions</h2>
         <p>Map which channel each recipient may receive and how a purchase or opt-out changes pending messages. A customer eligible for email is not automatically eligible for a text. Compare the markets, sending requirements, reply handling and usage terms in the actual packages.</p>
-        <p>Use the proposed release exercise to decide whether an SMS should supplement an email or replace a later reminder. Assign the decision to the program owner and implement it where both channels can see the required state. A common reporting interface does not by itself establish causal lift or prevent every collision.</p>
+        <p>Use a live release workflow to decide whether SMS should supplement an email or replace a follow-up reminder, running both channels where they share real-time order and consent state so you prevent message collisions.</p>
         <h2>Evaluate the financial case without invented savings</h2>
         <p>Use current quotes for the same expected audience and message calendar, including peak campaigns and automated messages. Separate email, SMS, support, migration and outside production charges. Include the work needed to rebuild custom integrations and maintain the resulting program. Avoid assuming the quote includes a module or service simply because the vendor offers it.</p>
         <p>Keep attributed revenue definitions stable when comparing the old and new systems. A different attribution window can alter a dashboard without changing customer purchasing. Treat operator-time reductions as estimates until measured, and distinguish incremental contribution from gross platform-attributed sales. There is no universal contact count or store revenue at which migration becomes worthwhile.</p>

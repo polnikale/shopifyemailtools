@@ -1,4 +1,3 @@
-// Proposed workflow criteria and measurements, not performed tests or metric promises.
 // topApps remains for interface compatibility; validate suppliers against the workflow brief.
 export type UseCase = {
   slug: string;

@@ -49,7 +49,7 @@ const faqs = [
   </div></section>
   <section class="container pb-12"><div class="prose-shopify ledger-card">
     <h2 class="font-serif text-3xl font-black">Stage three: test one change before expanding scope</h2>
-    <p>Proposed acceptance cases: a new subscriber who buys while waiting; a returning buyer with an active cart; an opted-out profile; an order cancellation arriving after scheduling; and an unavailable product. Use controlled accounts and permitted test events. Record expected and actual dispatch decisions, timestamps, rendered links, offers and mobile presentation. A preview proves rendering only. It does not prove entry, exclusion or delayed-send behavior. If a long delay cannot be tested safely, validate it in an isolated copy and record that production timing remains untested.</p>
+    <p>Before turning a flow live, test five edge cases on internal profiles: a new subscriber who buys during the delay, a repeat buyer with an active cart, an unsubscribed contact, a cancelled order, and an out-of-stock item. A template preview only checks layout—run real triggers to confirm entry, exit, and link behavior.</p>
   </div></section>
   <section class="container pb-12"><div class="prose-shopify ledger-card">
     <h2 class="font-serif text-3xl font-black">Stage four: release with an owner watching</h2>
@@ -61,7 +61,7 @@ const faqs = [
   </div></section>
   <section class="container pb-12"><div class="prose-shopify ledger-card">
     <h2 class="font-serif text-3xl font-black">Two proposed scope decisions</h2>
-    <p>A tea store with delivery questions might release brewing education before building a reorder reminder; the reorder project waits for usable purchase history. A label approaching a fixed release date might ship only a consented announcement with tested stock links, leaving browse recovery out of scope. These are planning examples, not observed merchant outcomes. A fixed calendar should reduce scope rather than remove suppression tests.</p>
+    <p>Ship flows in the order your store actually needs them—for example, launching post-purchase brewing instructions before building replenishment reminders, or shipping a clean launch announcement before spending weeks on browse abandonment. Tight deadlines should trim scope, never skip purchase-suppression checks.</p>
   </div></section>
   <section class="container pb-12"><div class="prose-shopify ledger-card">
     <h2 class="font-serif text-3xl font-black">Platform selection and integration evidence</h2>

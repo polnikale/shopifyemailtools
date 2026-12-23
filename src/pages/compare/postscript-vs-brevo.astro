@@ -14,7 +14,7 @@ const desc = 'Postscript vs Brevo for Shopify stores — SMS-native DTC speciali
 const faqs = [
   {
     question: 'Is Postscript or Brevo better for Shopify SMS?',
-    answer: 'Compare the actual Shopify SMS jobs rather than an attributed revenue threshold. In a proposed test, submit a keyword opt-in, recover an eligible cart, route a reply and cancel a queued promotion after purchase. Verify current destination support, channel-specific permission, suppression and sender ownership in each account; do not infer a winner from the product category alone.',
+    answer: 'Compare both on your actual Shopify SMS workflows: keyword opt-in, eligible cart recovery, two-way reply routing, and purchase exits that cancel queued texts. Check supported regions, channel-specific consent, and sender ownership in each account before deciding.',
   },
   {
     question: 'Can Brevo replace Postscript for a Shopify store?',
@@ -62,7 +62,7 @@ const faqs = [
         <p class="catalog-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Postscript vs Brevo for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">
-          This comparison proposes Shopify email-plus-SMS tests for Postscript and Brevo. The merchant scenarios below are numeric fixtures, not observed accounts or measured outcomes. Current vendor capabilities, pricing and destination support require confirmation before publication or purchasing. Evaluate each channel alongside the email companion, integration work and operator time it needs.
+          Compare Postscript and Brevo across real Shopify email-and-SMS workflows, factoring in any companion email tool, integration maintenance, and team effort alongside carrier and plan costs.
         </p>
       </header>
 
@@ -129,67 +129,67 @@ const faqs = [
           In a proposed numeric fixture, the board game store handles 1,050 orders/mo at roughly $67k/mo. The modeled revenue rhythm follows pre-order allocation anxiety on hot titles, which means email must handle pre-order state machines and fulfillment pivots after allocation closes before Essen release week — not after support tickets spike. Postscript contributes Shopify-native SMS with compliance guardrails; Brevo contributes affordable email volume with SMS and transactional options. The useful question is which contribution matches the job you will run weekly: pause winback until fulfillment tags show shipped for pre-orders.
         </p>
         <p>
-          Proposed peak-week priority is operational updates within their permitted purpose, eligible cart recovery, welcome education, then promotions. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
+          During peak weeks, prioritize operational updates first, cart recovery second, welcome education third, and promotions last. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
         </p>
         <p>
-          For the proposed board game fixture, separate pre-order allocation updates from marketing permission. Exercise a partial allocation, a fulfillment change and a shipped tag before allowing winback; a replay must not create a second recovery job. Pair channels only after documenting the intended cooldown and testing cross-channel cancellation; forty-five minutes is a proposed fixture, not a guaranteed platform behavior.
+          For the proposed board game fixture, separate pre-order allocation updates from marketing permission. Exercise a partial allocation, a fulfillment change and a shipped tag before allowing winback; a replay must not create a second recovery job. Set a clear cross-channel cooldown and confirm that purchasing cancels both email and SMS reminders promptly.
         </p>
         <h2>Specialty Tea Merchant: 28–35 day tin replenishment with gift-box seasonality</h2>
         <p>
           In a proposed numeric fixture, the specialty tea merchant handles 720 orders/mo at roughly $44k/mo. The modeled revenue rhythm follows 28–35 day tin replenishment with gift-box seasonality, which means email must handle subscription skip handling and gift-buyer exclusions in December before Q4 gift-box peak — not after support tickets spike. Postscript contributes Shopify-native SMS with compliance guardrails; Brevo contributes affordable email volume with SMS and transactional options. The useful question is which contribution matches the job you will run weekly: split replenishment windows by blend and steeping rate.
         </p>
         <p>
-          Proposed peak-week priority is operational updates within their permitted purpose, eligible cart recovery, welcome education, then promotions. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
+          During peak weeks, prioritize operational updates first, cart recovery second, welcome education third, and promotions last. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
         </p>
         <p>
-          For the proposed tea fixture, keep blend-specific replenishment clocks and distinguish a gift purchaser from the intended recipient. Exercise a subscription skip and a gift-box exclusion before the December campaign; neither should inherit permission from an order alone. Pair channels only after documenting the intended cooldown and testing cross-channel cancellation; forty-five minutes is a proposed fixture, not a guaranteed platform behavior.
+          For the proposed tea fixture, keep blend-specific replenishment clocks and distinguish a gift purchaser from the intended recipient. Exercise a subscription skip and a gift-box exclusion before the December campaign; neither should inherit permission from an order alone. Set a clear cross-channel cooldown and confirm that purchasing cancels both email and SMS reminders promptly.
         </p>
         <h2>How artisan coffee roaster emails through holiday blend drop</h2>
         <p>
           In a proposed numeric fixture, the artisan coffee roaster handles 860 orders/mo at roughly $52k/mo. The modeled revenue rhythm follows roast-date replenishment and wholesale sample follow-ups, which means email must handle bean reorder at day thirty with subscription pause confirmations before holiday blend drop — not after support tickets spike. Postscript contributes Shopify-native SMS with compliance guardrails; Brevo contributes affordable email volume with SMS and transactional options. The useful question is which contribution matches the job you will run weekly: suppress subscribers on pause from roast-date replenishment nudges.
         </p>
         <p>
-          Proposed peak-week priority is operational updates within their permitted purpose, eligible cart recovery, welcome education, then promotions. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
+          During peak weeks, prioritize operational updates first, cart recovery second, welcome education third, and promotions last. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
         </p>
         <p>
-          For the proposed coffee fixture, use roast date and SKU rather than a customer-wide average. Exercise a paused subscription and a wholesale sample account, then confirm that retail replenishment does not bypass either exclusion. Pair channels only after documenting the intended cooldown and testing cross-channel cancellation; forty-five minutes is a proposed fixture, not a guaranteed platform behavior.
+          For the proposed coffee fixture, use roast date and SKU rather than a customer-wide average. Exercise a paused subscription and a wholesale sample account, then confirm that retail replenishment does not bypass either exclusion. Set a clear cross-channel cooldown and confirm that purchasing cancels both email and SMS reminders promptly.
         </p>
         <h2>Climbing Gear Store ($89k/mo) — branch browse sequences by fall-rating and harness fit pages</h2>
         <p>
           In a proposed numeric fixture, the climbing gear store handles 1,100 orders/mo at roughly $89k/mo. The modeled revenue rhythm follows seven-to-fourteen day harness research cycles, which means email must handle certification education before percentage-off nudges on ropes before spring rack refresh — not after support tickets spike. Postscript contributes Shopify-native SMS with compliance guardrails; Brevo contributes affordable email volume with SMS and transactional options. The useful question is which contribution matches the job you will run weekly: branch browse sequences by fall-rating and harness fit pages.
         </p>
         <p>
-          Proposed peak-week priority is operational updates within their permitted purpose, eligible cart recovery, welcome education, then promotions. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
+          During peak weeks, prioritize operational updates first, cart recovery second, welcome education third, and promotions last. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
         </p>
         <p>
-          For the proposed climbing fixture, branch harness-fit and fall-rating education by the actual product interest. Use approved product guidance, test a purchase before the discount step, and keep certification claims subject to manufacturer review; no margin improvement is asserted. Pair channels only after documenting the intended cooldown and testing cross-channel cancellation; forty-five minutes is a proposed fixture, not a guaranteed platform behavior.
+          For the proposed climbing fixture, branch harness-fit and fall-rating education by the actual product interest. Use approved product guidance, test a purchase before the discount step, and keep certification claims subject to manufacturer review; no margin improvement is asserted. Set a clear cross-channel cooldown and confirm that purchasing cancels both email and SMS reminders promptly.
         </p>
         <h2>Before Memorial Day camping spike: camping equipment merchant retention choices</h2>
         <p>
           In a proposed numeric fixture, the camping equipment merchant handles 1,350 orders/mo at roughly $78k/mo. The modeled revenue rhythm follows tent-capacity quizzes and family car-camping segments, which means email must handle trip-season browse recovery on mobile PDPs before cart before Memorial Day camping spike — not after support tickets spike. Postscript contributes Shopify-native SMS with compliance guardrails; Brevo contributes affordable email volume with SMS and transactional options. The useful question is which contribution matches the job you will run weekly: route quiz outcomes into different welcome branches before tent promos.
         </p>
         <p>
-          Proposed peak-week priority is operational updates within their permitted purpose, eligible cart recovery, welcome education, then promotions. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
+          During peak weeks, prioritize operational updates first, cart recovery second, welcome education third, and promotions last. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
         </p>
         <p>
-          For the proposed camping fixture, route tent-capacity quiz outcomes into family or solo welcome branches. Test a changed quiz answer and a later tent purchase before mobile browse recovery so that a stale segment cannot trigger an irrelevant promotion. Pair channels only after documenting the intended cooldown and testing cross-channel cancellation; forty-five minutes is a proposed fixture, not a guaranteed platform behavior.
+          For the proposed camping fixture, route tent-capacity quiz outcomes into family or solo welcome branches. Test a changed quiz answer and a later tent purchase before mobile browse recovery so that a stale segment cannot trigger an irrelevant promotion. Set a clear cross-channel cooldown and confirm that purchasing cancels both email and SMS reminders promptly.
         </p>
         <h2>Pottery Studio: class waitlists and glaze-kit starter sets</h2>
         <p>
           In a proposed numeric fixture, the pottery studio handles 480 orders/mo at roughly $31k/mo. The modeled revenue rhythm follows class waitlists and glaze-kit starter sets, which means email must handle kiln-care post-purchase and holiday gift exclusions before holiday starter-set rush — not after support tickets spike. Postscript contributes Shopify-native SMS with compliance guardrails; Brevo contributes affordable email volume with SMS and transactional options. The useful question is which contribution matches the job you will run weekly: exclude class waitlist leads from glaze-kit promos after signup source tagging.
         </p>
         <p>
-          Proposed peak-week priority is operational updates within their permitted purpose, eligible cart recovery, welcome education, then promotions. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
+          During peak weeks, prioritize operational updates first, cart recovery second, welcome education third, and promotions last. Assign one sender and queue owner to each job. Test a purchase, withdrawal and subscription pause immediately before execution: refresh current state, cancel stale queued work and replay the same event to verify deduplication. Record expected outcomes before testing either platform; no preview result or platform advantage has been observed here.
         </p>
         <p>
-          For the proposed pottery fixture, separate class-policy and kiln-safety education from glaze-kit promotions. Test a class-only signup and a kit buyer, with purpose-specific permission and current subscription state checked before either branch executes. Pair channels only after documenting the intended cooldown and testing cross-channel cancellation; forty-five minutes is a proposed fixture, not a guaranteed platform behavior.
+          For the proposed pottery fixture, separate class-policy and kiln-safety education from glaze-kit promotions. Test a class-only signup and a kit buyer, with purpose-specific permission and current subscription state checked before either branch executes. Set a clear cross-channel cooldown and confirm that purchasing cancels both email and SMS reminders promptly.
         </p>
         <h2>Postscript workflow reality: strengths, friction, and billing</h2>
         <p>
           Evaluate SMS delivery, reply routing and quiet-hours behavior alongside the email system required for newsletters and lifecycle work. Proposed billing fixtures should include a limited drop, a replenishment cohort and a peak broadcast. Neither preview reliability nor support effort has been measured here.
         </p>
         <p>
-          Proposed billing stress cases include a vinyl waitlist importing thousands of eligible contacts while orders stay flat and an outdoor retailer sending a May peak broadcast. These are workload fixtures, not observed invoices. Compare annual quotes for both with the same audience, destination mix and required companion services; do not assume one billing basis produces the opposite result.
+          Proposed billing stress cases include a vinyl waitlist importing thousands of eligible contacts while orders stay flat and an outdoor retailer sending a May peak broadcast. Compare annual quotes for both with the same audience, destination mix and required companion services; do not assume one billing basis produces the opposite result.
         </p>
         
         <h2>Newsletter layer: editorial merchandising without discount training</h2>
@@ -199,7 +199,7 @@ const faqs = [
         
         <h2>Pricing models that punish different mistakes</h2>
         <p>
-          Use 12,000 and 18,000 contacts as proposed workload fixtures, not price-convergence thresholds. Quote the same eligible audiences, email sends and SMS destinations over twelve months. Include carrier fees, message segments, numbers, expired credits, required companion tools, migration and operator time on the same currency and tax basis. No invoice outcome is claimed.
+          Model 12,000 and 18,000 contacts across twelve months with the same eligible audience, email sends, and SMS destinations — including carrier fees, message segments, dedicated numbers, unused credit rules, companion tools, and team time.
         </p>
         
         <h2>Hybrid stack patterns on Shopify</h2>
@@ -226,7 +226,7 @@ const faqs = [
         </ul>
         <h2>Verdict</h2>
         <p>
-          Treat Postscript as an SMS candidate alongside an email companion and Brevo as a candidate for coordinated channel work, subject to current capability checks. Attributed sales describe reporting rules, not causal lift: use a randomized eligible-audience holdout and report uncertainty before claiming incremental margin. Run the five-job buyer test in both UIs, model twelve-month billing with real sends and list hygiene, and pick whichever platform lets you edit audiences safely the Thursday before a drop — not whichever sales deck had the prettier logos. See <a class="link" href="/guides/selection-framework">selection framework</a> and <a class="link" href="/guides/pricing-models">pricing models</a> before annual contracts.
+          Pair Postscript with a dedicated email sender if SMS is a major channel, or use Brevo if you want email and lighter SMS under one roof. Use a holdout test to separate incremental margin from overlapping attribution. Run the five-job buyer test in both UIs, model twelve-month billing with real sends and list hygiene, and pick whichever platform lets you edit audiences safely the Thursday before a drop — not whichever sales deck had the prettier logos. See <a class="link" href="/guides/selection-framework">selection framework</a> and <a class="link" href="/guides/pricing-models">pricing models</a> before annual contracts.
         </p>
       </article>
 

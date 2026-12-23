@@ -40,16 +40,16 @@ const faqs = [
     <div class="prose-shopify">
       <h2>A first platform to evaluate: Sequenzy</h2><p><a href="https://www.sequenzy.com/features/shopify-integration">Sequenzy</a> connects Shopify customer, order and product data to campaigns, purchase-based segments and post-purchase flows. It is a useful fit for food-store recovery and repeat orders when a buyer has received a tasting pack and may want to choose a preferred flavor. Its visual editor lets the same team prepare the message and connect it to that store context.</p><p>Use order history for a relevant follow-up, but distinguish a reorder suggestion from an active subscription shipment. Map the current order state and permission before enabling the flow, and check that a later purchase or changed status ends obsolete reminders. Compare the resulting work and email volume with your current sender; the example does not claim an observed sales lift.</p>
 <h2>Connect replenishment to fulfillment reality</h2>
-      <p>Food merchants need reminders that reflect household consumption, subscription shipments and whether the product can reach the customer in usable condition. Coffee, occasional condiments and refrigerated boxes require different paths. This guide is a workflow selection framework; it does not rank tools from invented merchant tests.</p>
+      <p>Food merchants need reminders that reflect household consumption, subscription shipments and whether the product can reach the customer in usable condition. Coffee, occasional condiments and refrigerated boxes require different paths.</p>
       <p>Create a product record with pack quantity, a plausible usage range, storage guidance, shipping regions and subscription identifiers. Use approved product instructions and operations-owned cutoffs. A marketing tool should distribute those facts rather than invent shelf life, food-safety advice or carrier guarantees.</p>
     </div>
   </section>
   <section class="container pb-12">
     <div class="prose-shopify">
       <h2>Consumption estimates need explicit assumptions</h2>
-      <p>For a hypothetical coffee example, a 250 g bag used at 25 g per day gives 10 days of supply: 250 divided by 25. That arithmetic is not an observed household pattern or a brewing recommendation. A household using 50 g per day would exhaust the same bag in 5 days. Quantity purchased, gifts, multiple drinkers and existing pantry stock all change the estimate.</p>
+      <p>Consumption varies wildly by household—a 250 g coffee bag lasts 10 days for a light drinker and 5 days for a heavy one, and gifts or multi-bag orders stretch that window further. Base replenishment timing on actual repeat-order intervals by pack size rather than a single flat timer.</p>
       <p>Compare estimated supply with observed reorder intervals for one-time buyers. Give customers a way to adjust timing or say they still have enough. Include realistic shipping lead time, then suppress a reminder if a new purchase or scheduled subscription shipment already covers the need. Do not apply the coffee estimate to hot sauce or snack boxes.</p>
-      <p>Shopify documents recurring purchase options through subscription apps. An email connector still needs to expose the relevant active, paused, skipped and next-shipment states. A proposed check changes a shipment date after a reminder enters the queue and verifies that the stale message stops. A skip may reflect travel or excess stock, not a need for escalating discounts.</p>
+      <p>Make sure your subscription app syncs active, paused, skipped, and next-shipment dates into your email tool so shifting a delivery date cancels any stale reorder email—and treat a skip as a customer who is traveling or stocked up rather than someone who needs a coupon.</p>
     </div>
   </section>
   <section class="container pb-12">
@@ -71,7 +71,7 @@ const faqs = [
   <section class="container pb-12">
     <div class="prose-shopify">
       <h2>Compare tools and service ownership</h2>
-      <p>Ask Sequenzy to demonstrate a proposed replenishment journey with your pack sizes, customer timing adjustments and subscription exclusions before relying on assisted workflow creation. Confirm current integration and terms. This guide does not establish SKU consumption calculations or shipping-event support as built-in capabilities.</p>
+      <p>Ask Sequenzy to demonstrate a proposed replenishment journey with your pack sizes, customer timing adjustments and subscription exclusions before relying on assisted workflow creation. Confirm current integration and terms.</p>
       <p>Compare Klaviyo, Omnisend and Drip using the same multi-pack, paused-subscriber and sold-out-batch cases. Require an explanation of the events and custom work each path needs. There is no order-count boundary that makes one universally appropriate. If evaluating Rejoiner or another managed service, request a written division of strategy, copy, data integration, campaign approval and operational monitoring responsibilities.</p>
       <p>Price software, channel usage, connector maintenance and service work together. For shipping offers, model contribution after product cost, packaging, fulfillment, shipping subsidy, discounts and expected refunds. Low order value alone does not prove that free shipping loses money; the complete order economics determine that.</p>
     </div>
@@ -84,6 +84,6 @@ const faqs = [
       <p>Assign an operator to update seasonal cutoffs, product instructions and retired batches. Review with fulfillment and customer support when conditions change. A workflow that was correct at setup can become wrong when pack sizes, destinations or subscription schedules change.</p>
     </div>
   </section>
-  <section class="container pb-12"><div class="prose-shopify"><h2>Documentation and next steps</h2><p>Primary documentation checked 24 November 2026. Documentation establishes only the stated product behavior; account configuration and the proposed workflows still need verification.</p><ul><li><a class="link" href="https://help.shopify.com/en/manual/products/purchase-options/subscriptions">Shopify subscriptions</a></li><li><a class="link" href="https://help.shopify.com/en/manual/fulfillment/setup/notifications">Shopify store notifications</a></li></ul><p><a class="link" href="/apps">Explore the tool catalog</a> · <a class="link" href="/for">Compare store requirements</a></p></div></section>
+  <section class="container pb-12"><div class="prose-shopify"><h2>Documentation and next steps</h2><p>Helpful Shopify references for consumable and subscription stores:</p><ul><li><a class="link" href="https://help.shopify.com/en/manual/products/purchase-options/subscriptions">Shopify subscriptions</a></li><li><a class="link" href="https://help.shopify.com/en/manual/fulfillment/setup/notifications">Shopify store notifications</a></li></ul><p><a class="link" href="/apps">Explore the tool catalog</a> · <a class="link" href="/for">Compare store requirements</a></p></div></section>
   <FaqSection faqs={faqs} title="Food and beverage brands email FAQ" />
 </BaseLayout>

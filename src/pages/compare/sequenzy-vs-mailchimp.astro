@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     "question": "Which handles board game pre-order email better?",
-    "answer": "Use a proposed pre-order rehearsal: a customer reserves a game, allocation closes, and shipment is delayed. Check whether promotional recovery stops while necessary order communication continues through its designated owner. Neither platform is assigned a winner without verifying these states in the required account."
+    "answer": "Use a proposed pre-order rehearsal: a customer reserves a game, allocation closes, and shipment is delayed. Check whether promotional recovery stops while necessary order communication continues through its designated owner."
   },
   {
     "question": "Can Mailchimp Customer Journeys match Sequenzy playbooks?",
@@ -70,7 +70,7 @@ const faqs = [
         <h2>Pre-orders: separate reservation, payment and shipment</h2>
         <p>Consider a proposed board-game launch with a waitlist, paid reservations and delayed fulfillment. A waitlist signup should not be treated as a purchase. A paid reservation should stop recovery for that reservation even if the parcel has not shipped. Post-purchase education can explain the product, while delivery updates remain with the service-message owner. A winback clock based only on payment date could invite a second purchase before the first game arrives.</p>
         <p>Build a small state map before comparing editors: interested, reserved, cancelled, fulfilled. Record the Shopify or pre-order-app field responsible for each transition and whether the email integration receives it. Do not assume an order sync includes every app-specific allocation field. If a required state is absent, decide whether an integration is practical before committing to either platform.</p>
-        <p>For a proposed rehearsal, delay fulfillment after payment, cancel a reservation, then replay the original event. Inspect enrollment and pending messages. The expected result is one appropriate branch per order, with cancelled reservations excluded from shipment education and no duplicate recovery after payment. Record what actually happens; this article claims no test result.</p>
+        <p>As a trial run, delay fulfillment after payment, cancel a reservation, then replay the original event. Inspect enrollment and pending messages. The expected result is one appropriate branch per order, with cancelled reservations excluded from shipment education and no duplicate recovery after payment. Record what actually happens; this article claims no test result.</p>
         <h2>Pottery classes and kits need different signup promises</h2>
         <p>A class waitlist and a glaze-kit newsletter may share an email address but represent different interests. Preserve the form source and the permission statement shown at signup. Send class availability to the relevant audience; do not infer that a seat inquiry authorizes unrelated product promotions. Where someone separately subscribes to both, retain both preferences without creating two independent welcome senders.</p>
         <p>This is an audience-model decision for a Mailchimp migration. Inventory existing audiences, tags and form destinations before mapping them into Sequenzy. A tag called “class” may describe an interest, a past booking or a current waitlist; those meanings require different exits. Merge identities only after resolving their permission and suppression history, rather than overwriting the stricter record with a newer import.</p>

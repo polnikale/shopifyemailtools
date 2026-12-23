@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     "question": "How long does migration take?",
-    "answer": "Set a cutover date from the actual journey inventory and failed acceptance cases. Preserve consent and suppression history, assign one live sender per journey and keep a rollback owner. No fixed migration time is established."
+    "answer": "Set your cutover date based on how many live flows and segments you are moving. Preserve consent and suppression history, keep one live sender per journey during the transition, and assign a rollback owner before turning off the old tool."
   },
   {
     "question": "How should a 12,000-contact store compare costs?",
@@ -56,7 +56,7 @@ const faqs = [
       <p class="catalog-kicker mt-6">Agent-assisted lifecycle evaluation</p>
       <h1 class="hero-title mt-5 max-w-5xl">{app.name} review for Shopify stores</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Sequenzy offers AI drafting and agent access for teams that want to turn a lifecycle brief into editable campaigns and flows. For a Shopify store, evaluate that authoring workflow separately from the connector that supplies orders, carts and product data. A convincing draft is useful, but production readiness also requires correct events, purchase exits and an operator who can pause the journey.</p>
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">The tea, mechanical-keyboard, climbing-gear and vinyl examples below are proposed acceptance exercises. No merchant implementation, launch time, revenue lift or supplier ranking is established by them.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Below are practical ways a tea shop, mechanical-keyboard store, climbing-gear brand, or vinyl label can evaluate Sequenzy on real store workflows before switching.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/sequenzy-vs-klaviyo">Sequenzy vs Klaviyo</a>
         <a class="btn btn-secondary" href="/use-cases/replenishment">Replenishment timing</a>
@@ -100,19 +100,19 @@ const faqs = [
 
       <h3 class="font-serif text-2xl font-black text-[#24170f]">1. Welcome — branch by collection from footer signup</h3>
       <p><strong>Proposed tea welcome:</strong> Ask the agent to draft oolong brewing education for a footer signup with verified collection interest, with a general introduction when that field is absent. Inspect whether the deployed branch actually receives the field and excludes purchasers before follow-up. The 48-hour window is a proposed rule to test, not a product default.</p>
-      <p><strong>Acceptance record:</strong> Save the original prompt, draft, reviewer edits and final branch specification. Exercise an unknown interest, changed preference and purchase during delay. Measure editing time separately from connector work; compare eligible randomized groups if estimating first-purchase lift. No click or purchase uplift is documented.</p>
+      <p><strong>What to test:</strong> Save the original prompt, draft, reviewer edits, and final branch logic. Test an unknown interest, a changed preference, and a purchase during a wait step. Track editing time separately from integration setup, and compare randomized holdout groups when measuring first-purchase impact.</p>
 
       <h3 class="font-serif text-2xl font-black text-[#24170f]">2. Abandoned cart — $189 keyboard kit, repeat buyer, no discount email one</h3>
       <p><strong>Proposed keyboard cart:</strong> Use a $189 kit as an illustrative basket. Ask for repeat-buyer compatibility help without an initial discount and a first-buyer offer capped at 8%. Verify the actual customer and cart fields before creating conditions, then test a completed purchase and an expired checkout link while a follow-up is queued.</p>
       <p><strong>Acceptance record:</strong> A passing copy draft must not conceal a missing repeat-purchase flag. Inspect the fallback branch, offer exclusions and purchase exit. Track incentive cost and net contribution in a controlled pilot; there is no established recovery percentage or margin result.</p>
 
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Post-purchase — fit education before cross-sell (climbing gear)</h3>
-      <p><strong>Proposed climbing post-purchase:</strong> Draft a harness fit check before complementary-product content. Treat day 3 education and day 10 cross-sell as pilot schedules. Verify fulfillment and return signals with the actual connected systems, and stop recommendations when a return or cancellation arrives. Product safety instructions need qualified review before publication.</p>
+      <p><strong>Climbing post-purchase workflow:</strong> Start with a harness fit check at day 3 before sending complementary gear recommendations at day 10, stopping cross-sells immediately if a return or cancellation arrives. Have a specialist review any safety instructions before sending.</p>
       <p><strong>Acceptance record:</strong> Exercise partial fulfillment, a late return event and missing size data. Assign the sender and cancellation owner for each queued step. Measure support requests per eligible order alongside returns and contribution, without claiming the draft itself reduced support work.</p>
 
       <h3 class="font-serif text-2xl font-black text-[#24170f]">4. Replenishment — loose-leaf versus sachet timing</h3>
       <p><strong>Proposed tea replenishment:</strong> Use 38 days for loose-leaf and 52 days for sachets as explicit test assumptions. Ask the agent to explain the source field, fallback and recent-purchase exclusion for each branch. Verify that product types survive the connection, and exclude skipped subscriptions where the subscription system provides that state.</p>
-      <p><strong>Acceptance record:</strong> Compare timing hypotheses against a simple baseline while holding offer and eligibility comparable. Record branch counts and missing-field rates before sending. A plausible consumption window is not observed customer depletion, and no replenishment conversion or saving is established.</p>
+      <p><strong>What to test:</strong> Compare your reorder timing against a simple baseline while keeping the offer and audience identical. Check branch counts and missing-field rates before going live, since an assumed consumption window may not match how quickly customers actually run out.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -159,10 +159,10 @@ const faqs = [
     </div>
 
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-[#24170f]">Proposed merchant stack patterns with Sequenzy</h2>
+      <h2 class="font-serif text-4xl font-black text-[#24170f]">Example store setups with Sequenzy</h2>
       <p><strong>Proposed tea stack:</strong> Evaluate Sequenzy for lifecycle drafting, your capture tool for interest collection and your review tool for review timing. Verify each field handoff and message owner; a review-app installation does not establish that its delivery or review status reaches Sequenzy.</p>
       <p><strong>Proposed keyboard stack:</strong> Map quiz answers to compatible switches and board layouts before asking for copy. Test changed preferences and retired variants. The value of agent assistance is an editable specification and content draft; field delivery and compatibility accuracy require separate acceptance.</p>
-      <p><strong>Proposed vinyl migration:</strong> Preserve preorder and in-stock distinctions, consent history and active queue ownership. Rebuild one journey in test mode and compare eligibility against the existing sender. No nine-day Mailchimp replacement or merchant outcome is documented.</p>
+      <p><strong>Vinyl store migration example:</strong> Preserve preorder and in-stock tags, consent history, and active queue ownership. Rebuild one journey in test mode and verify that recipient eligibility matches your existing sender before cutting over.</p>
     </div>
 
     <div class="card mb-12">
@@ -206,7 +206,7 @@ const faqs = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Sequenzy migration and co-existence</h2>
-      <p>A stay-or-switch decision should use a matched bill and a concrete revision drill. Ask one operator to change a replenishment window, one to review the change and one to pause it after a test purchase. Record errors and elapsed work. No board-game migration, forty-percent labor saving or predictive-profile billing benefit is established here.</p>
+      <p>Base a stay-or-switch decision on a matched bill and a hands-on editing test. Have one teammate update a replenishment delay, another review the change, and a third pause the flow after a test purchase, tracking errors and elapsed time.</p>
       <p>Use one authorized live sender per journey while the replacement is in test mode. Reconcile audience membership, order IDs, timezone and attribution windows; similar attributed totals do not prove equivalent incremental performance. Cut over only when exits and cancellation pass, with an explicit rollback owner.</p>
       <p>If Sequenzy shares the stack with SMS, capture or shipping services, maintain a message register and test cross-system changes. An opt-out or purchase must reach the system that owns the queued message. Document verified delivery paths rather than assuming that a customer tag coordinates every channel.</p>
     </div>

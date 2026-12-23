@@ -120,7 +120,7 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>What this comparison is actually about</h2>
         <p>
-          This comparison uses hypothetical Shopify planning cases, not observed merchant tests. Evaluate Drip and Brevo against the same required events, permission records and workflow jobs in the quoted plans. Maintain a field map and a named owner for each integration. Order notices, marketing campaigns and recovery messages have different purposes; a purchase or imported tag alone does not authorize every channel.
+           Evaluate Drip and Brevo against the same required events, permission records and workflow jobs in the quoted plans. Maintain a field map and a named owner for each integration. Order notices, marketing campaigns and recovery messages have different purposes; a purchase or imported tag alone does not authorize every channel.
         </p>
         
         <h2>Vinyl Record Shop: limited pressings with 200–400 unit runs</h2>
@@ -128,7 +128,7 @@ const faqs = [
           For this illustrative scenario, assume the vinyl record shop processes 1,800 orders/mo at roughly $72k/mo. Revenue rhythm follows limited pressings with 200–400 unit runs, which means email must handle VIP drop allocation and grading education before promos before Record Store Day — not after support tickets spike. Verify the required event fields and branch behavior in both quoted plans. The useful question is which contribution matches the job you will run weekly: suppress recent full-price buyers from instant discount blasts on scarce pressings.
         </p>
         <p>
-          Proposed peak-week priority: necessary order notices, eligible recovery, welcome and education, then promotions. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
+          During peak weeks, prioritize transactional order notices first, cart recovery second, welcome and education third, and promotional broadcasts last. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
         </p>
         <p>
           Model a 200–400-unit pressing selling out while a campaign is queued. Recheck variant availability and allocation before dispatch, suppress recent full-price buyers from an immediate discount and provide a safe sold-out destination. Treat clicks and attributed orders as observations to measure, not a promised lift.
@@ -138,7 +138,7 @@ const faqs = [
           For this illustrative scenario, assume the outdoor gear retailer processes 2,400 orders/mo at roughly $112k/mo. Revenue rhythm follows layering guides and ultralight segment tags, which means email must handle Memorial Day tent promos only after education sends before Memorial Day sale week — not after support tickets spike. Verify the required event fields and branch behavior in both quoted plans. The useful question is which contribution matches the job you will run weekly: merchandise ultralight versus family car-camping with different hero tents.
         </p>
         <p>
-          Proposed peak-week priority: necessary order notices, eligible recovery, welcome and education, then promotions. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
+          During peak weeks, prioritize transactional order notices first, cart recovery second, welcome and education third, and promotional broadcasts last. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
         </p>
         <p>
           Use the tent-capacity quiz to distinguish family car camping from lightweight trips. Test consent separately from quiz completion, then verify that the selected segment reaches the correct welcome and browse branch. Stock and current purchase state must be checked again before a tent promotion is dispatched.
@@ -148,7 +148,7 @@ const faqs = [
           For this illustrative scenario, assume the mechanical keyboard vendor processes 940 orders/mo at roughly $58k/mo. Revenue rhythm follows six-week group-buy cycles on $180–$420 kits, which means email must handle GB close suppression and switch-type education across five PDPs before GB close deadlines — not after support tickets spike. Verify the required event fields and branch behavior in both quoted plans. The useful question is which contribution matches the job you will run weekly: halt cart recovery when preorder tags flip to closed.
         </p>
         <p>
-          Proposed peak-week priority: necessary order notices, eligible recovery, welcome and education, then promotions. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
+          During peak weeks, prioritize transactional order notices first, cart recovery second, welcome and education third, and promotional broadcasts last. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
         </p>
         <p>
           Close a six-week group buy on a $180–$420 kit while recovery is queued. Verify that preorder state cancels the job, including delayed or replayed tag updates. Keep switch education mapped to the relevant product pages, and require an explicit safe fallback if the connector cannot resolve current status.
@@ -158,7 +158,7 @@ const faqs = [
           For this illustrative scenario, assume the board game store processes 1,050 orders/mo at roughly $67k/mo. Revenue rhythm follows pre-order allocation anxiety on hot titles, which means email must handle pre-order state machines and fulfillment pivots after allocation closes before Essen release week — not after support tickets spike. Verify the required event fields and branch behavior in both quoted plans. The useful question is which contribution matches the job you will run weekly: pause winback until fulfillment tags show shipped for pre-orders.
         </p>
         <p>
-          Proposed peak-week priority: necessary order notices, eligible recovery, welcome and education, then promotions. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
+          During peak weeks, prioritize transactional order notices first, cart recovery second, welcome and education third, and promotional broadcasts last. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
         </p>
         <p>
           Keep allocation, preorder and shipped states distinct. An order awaiting fulfillment should not be treated as a lapsed buyer simply because a timer expired. Test a state change during queue processing, cancel obsolete winback and recovery jobs and keep necessary allocation notices with the designated order-message owner.
@@ -168,7 +168,7 @@ const faqs = [
           For this illustrative scenario, assume the specialty tea merchant processes 720 orders/mo at roughly $44k/mo. Revenue rhythm follows 28–35 day tin replenishment with gift-box seasonality, which means email must handle subscription skip handling and gift-buyer exclusions in December before Q4 gift-box peak — not after support tickets spike. Verify the required event fields and branch behavior in both quoted plans. The useful question is which contribution matches the job you will run weekly: split replenishment windows by blend and steeping rate.
         </p>
         <p>
-          Proposed peak-week priority: necessary order notices, eligible recovery, welcome and education, then promotions. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
+          During peak weeks, prioritize transactional order notices first, cart recovery second, welcome and education third, and promotional broadcasts last. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
         </p>
         <p>
           Use blend, quantity and gift status to test the proposed 28–35-day replenishment window. Exclude gift recipients and paused subscribers where appropriate, and recheck December gift-box purchases before dispatch. Treat consumption timing as an assumption to validate rather than an observed replenishment result.
@@ -178,14 +178,14 @@ const faqs = [
           For this illustrative scenario, assume the artisan coffee roaster processes 860 orders/mo at roughly $52k/mo. Revenue rhythm follows roast-date replenishment and wholesale sample follow-ups, which means email must handle bean reorder at day thirty with subscription pause confirmations before holiday blend drop — not after support tickets spike. Verify the required event fields and branch behavior in both quoted plans. The useful question is which contribution matches the job you will run weekly: suppress subscribers on pause from roast-date replenishment nudges.
         </p>
         <p>
-          Proposed peak-week priority: necessary order notices, eligible recovery, welcome and education, then promotions. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
+          During peak weeks, prioritize transactional order notices first, cart recovery second, welcome and education third, and promotional broadcasts last. Assign one sender per job across Drip and Brevo; service-message priority must not confer marketing permission. Recheck purpose-specific consent, current withdrawals, suppression and purchase state at dispatch. Cancel stale queued jobs in every connected sender and deduplicate replayed events. Test this behavior before a peak week rather than assuming either platform handles it automatically.
         </p>
         <p>
-          Use distinct clocks for retail bean replenishment and wholesale samples. A proposed day-thirty reminder must be reset after a new purchase and cancelled while a subscription is paused. Check product quantity and roast-date inputs rather than assuming every buyer consumes at the same rate.
+          Use distinct clocks for retail bean replenishment and wholesale samples. Any 30-day reorder reminder should reset automatically after a new purchase and pause whenever a subscription is paused. Check product quantity and roast-date inputs rather than assuming every buyer consumes at the same rate.
         </p>
         <h2>Drip workflow reality: strengths, friction, and billing</h2>
         <p>
-          Assign an operator to maintain each proposed workflow and its data mapping. In Drip and Brevo, demonstrate branch inspection, recovery exits and error handling with the same fixtures. Record any feature or integration gap in the actual quoted plan. Team familiarity can reduce maintenance effort, but neither monthly orders nor an assumed product ceiling decides the fit.
+          Assign one team member to maintain each workflow and its Shopify field mappings. In Drip and Brevo, demonstrate branch inspection, recovery exits and error handling with the same fixtures. Record any feature or integration gap in the actual quoted plan. Team familiarity can reduce maintenance effort, but neither monthly orders nor an assumed product ceiling decides the fit.
         </p>
         <p>
           Separate billable profiles, sends and feature tiers in the cost model. A contact-priced plan does not automatically charge more for every broadcast, and a usage-priced plan may still have minimums or contact limits. Request dated terms for ordinary and peak months, including overages, integrations, onboarding and operator time; do not infer a merchant result from a billing label.
@@ -193,7 +193,7 @@ const faqs = [
         
         <h2>Newsletter layer: editorial merchandising without discount training</h2>
         <p>
-          Use coffee origin stories, vinyl staff picks, keyboard switch explainers and climbing trip reports as proposed editorial tests. Verify the email sender and required plan before assigning this job. Test how product blocks behave when a hero SKU changes or sells out mid-queue; a cached campaign preview is not proof of current inventory at dispatch.
+          Strong editorial campaigns—like origin stories, staff picks, switch guides, or trip reports—build repeat readership without leaning on discounts. Verify the email sender and required plan before assigning this job. Test how product blocks behave when a hero SKU changes or sells out mid-queue; a cached campaign preview is not proof of current inventory at dispatch.
         </p>
         
         <h2>Pricing models that punish different mistakes</h2>
@@ -213,7 +213,7 @@ const faqs = [
           <li>Required Shopify events and recovery exits pass the same fixtures</li>
           <li>The dated quote includes required contacts, peak sends, integrations, support and operator time</li>
           <li>Cutover ownership includes stale-job cancellation, replay deduplication and rollback</li>
-          <li>The migration case states cost uncertainty and does not equate attributed sales with causal lift</li>
+          <li>Model migration costs carefully and check incremental margin rather than relying on platform attribution alone</li>
         </ul>
         <p><strong>Choose Brevo if:</strong></p>
         <ul>
@@ -221,11 +221,11 @@ const faqs = [
           <li>Required marketing and service-message workflows have separate ownership and permission checks</li>
           <li>The dated quote includes required contacts, peak sends, integrations, support and operator time</li>
           <li>Cutover ownership includes stale-job cancellation, replay deduplication and rollback</li>
-          <li>The migration case states cost uncertainty and does not equate attributed sales with causal lift</li>
+          <li>Model migration costs carefully and check incremental margin rather than relying on platform attribution alone</li>
         </ul>
         <h2>Verdict</h2>
         <p>
-          Choose from demonstrated requirements, operator effort and matched annual costs in Drip and Brevo. Test five jobs: source-based welcome, cart recovery, post-purchase exclusions, education-led winback and a permission-aware peak campaign. Set the migration schedule from actual data mapping and queue ownership work. Compare incremental contribution margin with a suitable holdout; attributed lifecycle GMV alone cannot establish causal lift. See <a class="link" href="/guides/selection-framework">selection framework</a> and <a class="link" href="/guides/pricing-models">pricing models</a> before annual contracts.
+          Choose from demonstrated requirements, operator effort and matched annual costs in Drip and Brevo. Test five jobs: source-based welcome, cart recovery, post-purchase exclusions, education-led winback and a permission-aware peak campaign. Set the migration schedule from actual data mapping and queue ownership work. Check incremental contribution margin with a holdout group where volume allows rather than relying on attributed GMV alone. See <a class="link" href="/guides/selection-framework">selection framework</a> and <a class="link" href="/guides/pricing-models">pricing models</a> before annual contracts.
         </p>
       </article>
 

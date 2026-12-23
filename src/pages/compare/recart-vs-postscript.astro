@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     "question": "What buyer test settles Recart vs Postscript?",
-    "answer": "Have the people who would run the account demonstrate one cart recovery, one sale campaign and one shopper reply using a proposed test audience. Include a purchase before send, a withdrawn permission and an unavailable product. Compare the resulting queue decisions and approval responsibilities; no timed pilot result is claimed."
+    "answer": "Have the teammates who will run the account build one cart recovery flow, one promo campaign, and one two-way shopper reply using internal test contacts — including a purchase before send, an opt-out, and an out-of-stock product — to compare queue handling and day-to-day workflow ergonomics."
   }
 ];
 ---
@@ -55,13 +55,13 @@ const faqs = [
         <span class="text-[#5d3a1d]">Recart vs Postscript</span>
       </nav>
 
-      <header class="max-w-4xl"><p class="catalog-kicker">Head-to-head</p><h1 class="hero-title mt-5">Recart vs Postscript for Shopify</h1><p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Choose an SMS operating model as well as a sending tool. Recart markets fully managed SMS; Postscript offers Shopify SMS campaigns, automation and reply-based workflows. This comparison focuses on who approves campaigns, handles shopper replies and stops recovery after a purchase. The examples below are proposed buyer exercises, not merchant results.</p></header>
+      <header class="max-w-4xl"><p class="catalog-kicker">Head-to-head</p><h1 class="hero-title mt-5">Recart vs Postscript for Shopify</h1><p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Choose an SMS operating model as well as a sending tool. Recart markets fully managed SMS; Postscript offers Shopify SMS campaigns, automation and reply-based workflows. This comparison focuses on who approves campaigns, handles shopper replies and stops recovery after a purchase.</p></header>
       <SequenzyComparisonJob slug="recart-vs-postscript" />
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>A managed SMS program versus operating the tools</h2>
         <p>Recart’s managed-service positioning changes the procurement question: specify the work being bought. Ask whether copy, campaign scheduling, automation maintenance and reporting are included in your agreement, and identify the merchant approver. Postscript’s SMS feature page describes campaigns, automations and reply-based follow-ups. That establishes product scope, not a promise that your team needs no implementation work. Neither description proves faster recovery or better compliance for your store.</p>
         <h2>A cart becomes an order while recovery is waiting</h2>
-        <p>Proposed scenario: a shopper abandons a tent cart, then buys through a different visit before the reminder is due. Trace how that order becomes visible to the recovery owner and whether eligibility is evaluated again near send time. Repeat with a delayed or repeated cart event. Use a stable event or cart key to avoid enrolling the same opportunity twice; do not use order ID as the only key for a cart that has not yet converted. Record the remaining integration limitations.</p>
+        <p>Example: a shopper abandons a tent cart, then buys through a different visit before the reminder is due. Trace how that order becomes visible to the recovery owner and whether eligibility is evaluated again near send time. Repeat with a delayed or repeated cart event. Use a stable event or cart key to avoid enrolling the same opportunity twice; do not use order ID as the only key for a cart that has not yet converted. Record the remaining integration limitations.</p>
         <h2>A limited pressing sells out after campaign approval</h2>
         <p>For a proposed vinyl release, prepare the SMS destination and fallback before scheduling. A page that changes to sold out may still be useful if it clearly explains availability; a stale promise of stock is not. Have the operator show whether a queued message can be cancelled or edited and which preview reflects the final link. Do not assume that a product block refreshes inventory at send time merely because Shopify is connected.</p>
         <h2>Replies need a staffed destination</h2>

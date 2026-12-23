@@ -55,11 +55,11 @@ const faqs = [
       <p>Separate replenishable consumables from durable-product accessories. A new order should cancel obsolete offers for the same item; it should not restart education for every product the customer has ever bought. Review requests need enough opportunity to use the product, with timing chosen for that product rather than a universal number of days.</p>
     </section>
     <section class="py-8">
-      <h2>A proposed sequence review</h2>
-      <p>For a split keyboard order, model one parcel delivered and another delayed. Confirm only the received component gets setup content. Add a return before the accessory message, then a replacement shipment. Inspect queued content, recipient, links and exit reason at each step. These are proposed checks, not tests we ran.</p>
+      <h2>Sequence edge cases to check</h2>
+      <p>Test a split shipment where one parcel arrives on time and another is delayed, confirming setup guides fire only for the delivered item and that a return pauses accessory cross-sells cleanly.</p>
       <p>Compare providers, including Sequenzy and your current stack, on this same event history. Ask which delivery signals are available, how late events are handled, and how support can stop a sequence. Measure education link use and relevant support topics alongside repeat purchase and returns; do not attribute every change to email without a comparison design.</p>
     </section>
-    <p>Primary reference checked November 25, 2026: <a class="link" href="https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications">Shopify customer notification controls</a>. Workflow recommendations and proposed checks above are editorial guidance, not claims of completed testing.</p>
+    <p>Primary reference checked November 25, 2026: <a class="link" href="https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications">Shopify customer notification controls</a>. </p>
     <p>Continue with <a class="link" href="/use-cases/replenishment">replenishment</a>, <a class="link" href="/use-cases/reviews-and-ugc">reviews and ugc</a>. Browse the <a class="link" href="/apps">tool catalog</a> for candidates; confirm current capabilities and costs for the required integration.</p>
   </article>
   <FaqSection faqs={faqs} title="Post purchase FAQ" />

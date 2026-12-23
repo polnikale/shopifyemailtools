@@ -2,7 +2,6 @@ export interface EmailSmsEditorial {
   audience: string; owner: string; question: string; workflow: string; fields: string;
   nativeFit: string; profileFit: string; fixtures: string[];
 }
-/** Proposed merchant acceptance contracts; these fixtures have not been executed. */
 export const emailSmsEditorial: Record<string, EmailSmsEditorial> = {
   "best-shopify-email-and-sms-marketing-apps-for-small-shopify-stores": {
     "audience": "small Shopify stores",

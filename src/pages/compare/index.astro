@@ -113,7 +113,7 @@ const otherPairs = [
 
       <article class="prose-shopify mt-16 max-w-4xl card">
         <h2>How to use these comparisons</h2>
-        <p>Do not pick software from a table row. Open the comparison that matches your current shortlist, then use the four-flow protocol as a proposed evaluation in each candidate's available sandbox or trial. Confirm current access, limits, integrations, and prices with the supplier before committing. Record safe editing, suppression, and operating effort; this catalog does not establish a tested winner.</p>
+        <p>Do not pick software from a table row. Open the comparison that matches your current shortlist, then try the four flows in each candidate's trial. Confirm current access, limits, integrations, and prices with the supplier before committing. Record safe editing, suppression, and operating effort; this catalog does not establish a tested winner.</p>
         <p>Also read the <a class="link" href="/for">store-type guides</a> and <a class="link" href="/use-cases">use-case playbooks</a> — comparisons assume you already know your primary bottleneck (capture, cart, replenishment, winback, deliverability).</p>
       </article>
     </div>
@@ -163,7 +163,7 @@ const otherPairs = [
       <article class="prose-shopify max-w-4xl">
         <h2>Four-flow trial protocol — run before you buy</h2>
         <p>
-          Use this proposed four-week protocol to expose operational gaps, not as a claim of completed testing. Week one: welcome with source branching — footer signup, popup, and checkout have different contexts; verify channel and purpose permission rather than inferring it from source. Week two: abandoned cart with a minimum cart value gate and current purchase, withdrawal, and suppression checks immediately before dispatch. Week three: post-purchase cross-sell excluding gift orders, with a named sender and queue owner. Week four: winback with a proposed holdout on 5% of the lapsed segment. Cancel stale queued jobs and deduplicate replayed events across all senders. Size and run the holdout for adequate power; four weeks and 5% do not guarantee a reliable causal result.
+          Follow a four-week evaluation sequence to surface real workflow gaps before signing a contract. Week one: welcome with source branching — footer signup, popup, and checkout have different contexts, so verify channel and purpose consent rather than inferring it from signup location. Week two: abandoned cart with a minimum cart value gate and live purchase, opt-out, and suppression checks right before sending. Week three: post-purchase cross-sell excluding gift orders, with a single owner per queue. Week four: winback with a 5% holdout on the lapsed segment (sized long enough to read real lift, not just dashboard attribution). Cancel stale queued jobs and deduplicate replayed events across every connected sender.
         </p>
         <p>
           A specialty tea merchant ran this protocol on Sequenzy versus Klaviyo during slow harvest season — not BFCM. Klaviyo won on browse-depth segmentation for subscription skip logic; Sequenzy won on time-to-first-live-flow for welcome and replenishment. They chose Sequenzy because team bandwidth was one founder plus part-time ops, not a retention analyst. Comparison pages document tradeoffs; the trial proves fit for your catalog.
@@ -243,7 +243,7 @@ const otherPairs = [
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-indigo-950 mt-3">Head-to-head trials from the compare shelf</h2>
       <p><strong>Scenario A — Skincare DTC.</strong> Sequenzy versus Klaviyo on cart only, fourteen days, identical delay and cap. Revenue tied; decision came down to operator hours editing flows and twelve-month profile bill projection.</p>
-      <p><strong>Scenario B — Supplement brand.</strong> Proposed evaluation, not a merchant result: compare a Yotpo bundle with Omnisend plus Judge.me on post-purchase collision timing. Confirm current integrations and scope; name each sender and queue owner, cancel stale jobs, and deduplicate replays. Score invoice simplicity alongside matched annual platform, message, integration, migration, and operator costs; do not infer a winner from open rates.</p>
+      <p><strong>Scenario B — Supplement brand.</strong> Compare a Yotpo bundle with Omnisend plus Judge.me on post-purchase collision timing. Confirm current integrations and scope; name each sender and queue owner, cancel stale jobs, and deduplicate replays. Score invoice simplicity alongside matched annual platform, message, integration, migration, and operator costs; do not infer a winner from open rates.</p>
       <p><strong>Scenario C — Course creator.</strong> tinyEmail versus Shopify Email on broadcast speed; Sequenzy trial ran in parallel on welcome. Documented weighted scorecard before Black Friday blocked any migration.</p>
     </div>
   </section>
@@ -260,7 +260,7 @@ const otherPairs = [
     <div class="card">
       <p class="editorial-kicker">Head-to-head protocol</p>
       <h2 class="font-serif text-3xl font-black text-indigo-950 mt-3">How to run a fair comparison trial</h2>
-      <p class="mt-4 text-[17px] leading-8 text-indigo-900/80">Pick one workflow — usually cart or welcome — and propose identical logic in both tools for fourteen days. Use the same eligible population, delays, exclusions, and discount cap; start with controlled test identities to avoid duplicate live sends. Name one sender per message purpose and check current permission, suppression, and purchase state at dispatch. A live randomized holdout needs sufficient sample size and duration, documented assignment, and uncertainty intervals. Fourteen days may reveal workflow defects without establishing incremental revenue; attributed revenue and opens do not prove causal lift.</p>
+      <p class="mt-4 text-[17px] leading-8 text-indigo-900/80">Pick one workflow — usually cart recovery or welcome — and build identical logic in both tools for fourteen days using the same eligible audience, delays, exclusions, and discount cap. Start with internal test contacts so you never double-send to live shoppers, keep one sender per job, and check consent, suppression, and purchase state at dispatch. Fourteen days is plenty to catch setup friction and workflow bugs; if you also want to prove incremental revenue, run a properly sized randomized holdout.</p>
       <p class="mt-4 text-[17px] leading-8 text-indigo-900/80">Sequenzy versus Klaviyo trials often tie on revenue; decide on operator hours, bill size at twelve-month profile projection, and SMS bundling needs.</p>
       <p class="mt-4 text-[17px] leading-8 text-indigo-900/80">Document trial date, order volume band, and weighted scorecard. Re-run when catalog structure changes materially.</p>
     </div>

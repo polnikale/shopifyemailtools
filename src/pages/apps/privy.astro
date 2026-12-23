@@ -60,7 +60,7 @@ const faqs = [
 <SequenzyStoreCandidate job={"the original signup promise after an offer edit"} test={"A bookstore signup requests a reading guide, the promotion changes, and the reader buys before the second message. Preserve the promised material and remove the obsolete discount."} boundary={"Verify current form/account availability and field handoff; choosing a sender does not prove a higher capture rate."} />
 
       <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">
-        The vintage vinyl, specialty tea and climbing gear examples below are proposed evaluation scenarios, not documented merchant tests or measured outcomes.
+        Privy focuses on turning Shopify storefront traffic into subscribers with popups, spin wheels, and simple welcome or cart recovery flows.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/omnisend-vs-privy">Omnisend vs Privy</a>
@@ -113,13 +113,13 @@ const faqs = [
     <div class="prose-shopify mb-12">
       <h3 class="font-serif text-2xl font-black text-[#24170f]">1. Exit intent — vinyl PDP</h3>
       <p><strong>Scenario:</strong> Collector browsing rare pressing, cursor exits viewport. <strong>Privy setup:</strong> 10% off first order, email required, tagged source exit-vinyl.</p>
-      <p><strong>Proposed acceptance:</strong> Complete the vinyl offer as a new visitor and an existing subscriber. Verify one usable coupon arrives, the pressing exclusion is honored, and a completed purchase prevents an inappropriate reminder. A randomized comparison can measure contribution; no merchant conversion or lift result is asserted.</p>
+      <p><strong>What to test:</strong> Submit the popup as both a new visitor and an existing customer to confirm one coupon arrives, excluded SKUs stay blocked, and purchasing cancels follow-up reminders.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">2. Cart saver bar — tea free shipping</h3>
       <p><strong>Scenario:</strong> $42 cart, threshold $50. <strong>Privy setup:</strong> Dynamic bar showing dollars to free shipping.</p>
       <p><strong>Evaluation:</strong> Compare a shipping-bar variant with a suitable control. Measure completed orders, shipping subsidy, returns and contribution margin; a higher cart value alone does not prove incremental profit.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Spin-to-win — keyboard launch</h3>
       <p><strong>Scenario:</strong> YouTube traffic spike on launch day. <strong>Privy setup:</strong> Spin wheel 5–15% off, SMS optional second step.</p>
-      <p><strong>Proposed acceptance:</strong> For an illustrative 72-hour wheel campaign, document the offered discount range and expiry. Verify email and optional SMS permission separately, including a visitor who declines SMS. Measure purchases, margin and later opt-outs; an unopened message alone is not a reliable quality classification.</p>
+      <p><strong>What to test:</strong> On a timed spin-to-win campaign, keep email and SMS opt-ins separate and track buyer conversion and unsubscribes rather than raw signups alone.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">4. Welcome branching — demonstrate fit</h3>
       <p><strong>Scenario:</strong> A climbing gear store wants a harness-size branch and appropriate post-purchase safety content. <strong>Requirement:</strong> Demonstrate field availability and event-driven branching rather than assuming either feature is absent.</p>
       <p><strong>Evaluation:</strong> Compare maintaining the workflow in the existing setup with a separately owned welcome sender. Before switching, test current purchase exits and suppression, cancel or drain old queues and prevent duplicate processing of replayed events.</p>
@@ -157,12 +157,12 @@ const faqs = [
     </div>
 
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-[#24170f]">Proposed merchant stack patterns with Privy</h2>
+      <h2 class="font-serif text-4xl font-black text-[#24170f]">Example store setups with Privy</h2>
       <p>
         <strong>Vintage vinyl:</strong> Exit intent on PDP plus Discogs referral landing pages; Sequenzy welcome branches jazz versus electronic from referrer tag when available.
       </p>
       <p>
-        <strong>Specialty tea influencer codes:</strong> Proposed test: preserve the offer source through the form and follow-up mapping, if supported. A code or referral attribution can describe a reported path, but does not establish that the influencer caused an incremental purchase.
+        <strong>Influencer referral codes:</strong> Pass signup source tags cleanly from Privy into your welcome flow so shoppers from creator landing pages see matching messaging.
       </p>
       <p><strong>Proposed keyboard launch:</strong> End the campaign at its advertised time and check cached landing pages and embedded forms. Retain the source and offer version in the follow-up record so late arrivals receive an accurate explanation rather than an expired incentive.</p>
     </div>
@@ -211,7 +211,7 @@ const faqs = [
       <p>For a proposed tea handoff, submit the same address through a waitlist and a discount form. Check whether the second submission updates preferences, restarts welcome or creates a duplicate. Preserve the original permission evidence and the new offer context; source tags must not overwrite revocations.</p>
 
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Three capture scenarios</h2>
-      <p><strong>Board game pre-order waitlist.</strong> Proposed test: map waitlist source and permission to the intended follow-up system. Before a retail blast, reconcile current preorder and backer status; a historical capture tag alone cannot prevent a conflicting message.</p>
+      <p><strong>Pre-order waitlists.</strong> Sync waitlist signup sources cleanly and check current order status before retail blasts so existing preorder buyers are never pitched like cold prospects.</p>
       <p><strong>Camping gear exit intent.</strong> Test a form coupon against a cart-recovery discount for the same basket. Define whether offers can combine and who cancels the recovery message after purchase. This is a proposed collision test, not a recovered-sales result.</p>
       <p><strong>Artisan coffee footer only.</strong> Compare a native footer and Shopify Messaging (formerly Shopify Email) with the required capture and automation workflow. Decide from demonstrated requirements and operating cost rather than a fixed monthly-order cutoff.</p>
 

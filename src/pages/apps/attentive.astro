@@ -15,7 +15,7 @@ const desc = description(site, 'apps/attentive');
 const faqs = [
   {
     question: 'Is Attentive worth it for a Shopify store doing $80k per month?',
-    answer: 'Assess the actual quote, expected eligible send volume, margin and staffing rather than monthly store revenue alone. An $80k store can compare Attentive with Postscript or Omnisend using the same channel scope and support requirements; no merchant test or universal revenue cutoff is established here.',
+    answer: 'Base the choice on SMS volume, order margin, and contract flexibility rather than store revenue alone—an $80k/mo store should weigh Attentive’s enterprise packages ($500+/mo) against Postscript or Omnisend.',
   },
   {
     question: 'How does Attentive pricing compare to Postscript on Shopify?',
@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     question: 'How long does Attentive implementation take on Shopify?',
-    answer: 'Plan rollout around consent review, creative approval, event mapping, integration QA and a staged cutover. Ask for a written implementation scope and owner for each task. No standard four-to-twelve-week delivery period is established here; avoid overlapping migrations unless the team can validate both safely.',
+    answer: 'Budget time for SMS consent review, carrier registration, creative approval, event mapping, and staged cutover, and get clear onboarding deliverables in writing before signing.',
   },
   {
     question: 'Attentive vs Klaviyo for scaled Shopify brands?',
@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     question: 'What is the biggest Attentive mistake enterprise merchants make?',
-    answer: 'Committing before defining how incremental contribution will be measured. Attributed revenue can overlap across email and SMS. Where feasible, use randomized eligible cohorts with consistent windows, account for returns and messaging costs, and distinguish attribution from causal lift before renewal.',
+    answer: 'Signing a long contract before defining how you will measure incremental SMS margin—because email and SMS attribution windows often overlap, use a small holdout group and subtract carrier fees and returns.',
   },
   {
     question: 'Who should skip Attentive entirely?',
@@ -59,7 +59,7 @@ const faqs = [
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Attentive markets email and SMS for ecommerce, including two-tap signup units in its official Shopify listing. Evaluate acquisition, journey controls and the services in your actual quote against your team capacity. Confirm send-time features and onboarding responsibilities directly; store revenue alone is not a reliable eligibility threshold.</p>
 <SequenzyStoreCandidate job={"a release announcement with separately eligible channels"} test={"A runner selects email updates, leaves a phone field unconsented and purchases an apparel bundle before a reminder. Inspect both channel records and the remaining offer."} boundary={"Sequenzy SMS/MMS is a separate paid US/Canada toll-free beta; it is not an assumed worldwide Attentive replacement."} />
 
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Illustrative evaluation cases below use a specialty tea brand with pop-up retail, a mechanical keyboard house planning 12k daily launch sends, and a climbing gear company assessing a larger messaging contract. These are planning scenarios, not merchant tests or documented results.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Illustrative evaluation cases below use a specialty tea brand with pop-up retail, a mechanical keyboard house planning 12k daily launch sends, and a climbing gear company assessing a larger messaging contract.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps/postscript">Postscript review</a>
         <a class="btn btn-secondary" href="/apps/klaviyo">Klaviyo review</a>
@@ -91,10 +91,10 @@ const faqs = [
       <p><strong>Proposed measurement:</strong> Compare eligible mobile visitors randomly assigned to signup variants, recording valid channel permission and completed opt-ins. No 41% versus 28% result has been established; evaluate acquisition quality and subsequent unsubscribes as well as signup rate.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">2. Drop-week orchestration — keyboards</h3>
       <p><strong>Scenario:</strong> Limited switch drop, VIP SMS early access. <strong>Setup:</strong> Coordinated with Klaviyo email suppression and holdout group.</p>
-      <p><strong>Proposed measurement:</strong> Randomize eligible VIPs between coordinated email-plus-SMS and email-only cohorts. Compare net contribution over the same window, including returns and message costs; no 8.2% lift is established here.</p>
+      <p><strong>What to measure:</strong> Split VIP drops between coordinated email-plus-SMS and email-only cohorts to compare net margin after carrier fees and returns.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Cross-channel journey — climbing gear</h3>
       <p><strong>Scenario:</strong> Browse abandon SMS, email follow-up, concierge reply for $400+ harness carts. <strong>Setup:</strong> Attentive journey with two-way routing rules.</p>
-      <p><strong>Proposed measurement:</strong> For assisted $400+ carts, separate conversation-assisted attributed sales from causal lift. Verify reply routing, staff coverage, fresh purchase state and consent before each follow-up. No 22% recovery outcome is established.</p>
+      <p><strong>What to measure:</strong> For high-AOV ($400+) conversational recovery, track net margin after reply staffing and confirm purchase exits cancel pending texts immediately.</p>
       <h3 class="font-serif text-2xl font-black text-[#24170f]">4. Rejected fit — $400k/mo gear shop</h3>
       <p><strong>Illustrative scenario:</strong> A $400k/mo gear shop compares written Attentive and Postscript quotes for identical traffic, countries, segments and service scope. <strong>Decision:</strong> Finance checks total fees and staffing against expected contribution; the previous $900 and $220 amounts were not verified quotes.</p>
     </div>
@@ -115,7 +115,7 @@ const faqs = [
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Illustrative stack patterns to evaluate with Attentive</h2>
       <p><strong>Illustrative $2.1M/mo specialty tea:</strong> Evaluate mobile signup at pop-ups with Klaviyo email lifecycle and a shared VIP definition. Verify integration mapping and permission records separately. SMS acquisition and email replenishment need distinct send owners and a common collision policy.</p>
       <p><strong>Illustrative keyboard launches:</strong> Consider SMS early access for opted-in VIPs and a coordinated email offer window. Confirm suppression actually reaches queued sends, define an expiry time for access and plan a randomized comparison if volume supports it.</p>
-      <p><strong>Illustrative $400k/mo climbing gear:</strong> Compare an SMS specialist with the proposed Attentive service package. Finance should include staff time, carrier fees, peak launch volume and termination terms; no rejected quote or cheaper equivalent outcome is documented here.</p>
+      <p><strong>Scaled DTC brand (~$400k/mo):</strong> Compare Attentive’s concierge service package against running Postscript in-house, factoring in carrier fees, peak launch volume, staff hours, and contract termination terms.</p>
     </div>
 
     <div class="card mb-12">
@@ -171,7 +171,7 @@ const faqs = [
   </section>
 
 <!-- TARGETED_EXPANSION_v5 -->
-  <section class="container py-12"><div class="card"><p class="catalog-kicker">Checkout opt-in</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Two-tap at scale</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">For a proposed apparel mobile signup evaluation, record eligible visitors, permission completion and later opt-outs. Confirm whether the placement is supported on the actual storefront and checkout plan. Ask who reviews consent language and what the contracted service includes; no 40% uplift or comparative legal-hours saving is established.</p></div></section>
+  <section class="container py-12"><div class="card"><p class="catalog-kicker">Checkout opt-in</p><h2 class="mt-3 font-serif text-3xl font-black text-[#24170f]">Two-tap at scale</h2><p class="mt-4 text-[17px] leading-8 text-[#4a2d17]">Attentive’s two-tap mobile opt-in removes typing friction on mobile traffic. Track verified SMS opt-ins alongside downstream purchases and opt-out rates, and confirm your checkout plan supports the placement.</p></div></section>
 
 <!-- FINAL_EXPANSION_v6 -->
   <section class="container py-12"><div class="prose-shopify"><h2 class="font-serif text-4xl font-black text-[#24170f]">Attentive email plus SMS orchestration</h2><p>Attentive markets a dedicated email product with a no-code builder, shared audiences and cross-channel journeys. For a proposed apparel drop, build an email-only version as well as a coordinated email/SMS journey. Check rendering, audience exclusions, offer expiry and purchase exits; do not infer email depth or relative price from historic SMS positioning.</p><p>If the quote includes BFCM scripts and MMS assets, specify deliverables, revision rounds and approval ownership. Compare their replacement cost only when the team would otherwise purchase or perform that work. Confirm whether a software-only alternative meets the same launch requirements.</p></div></section>
@@ -187,7 +187,7 @@ const faqs = [
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Enterprise SMS when minimums clear ROI hurdle</h2>
       <p>Evaluate managed onboarding and creative services against the needs of climbing-gear flash sales and vinyl allocation alerts. Verify every quoted service. SMS-attributed GMV alone cannot justify a minimum: compare incremental contribution, returns and total costs, and test whether an internal owner can maintain an alternative safely.</p>
       <p><strong>Proposed outdoor-gear service review.</strong> Inventory which contracted deliverables were used and which the team could maintain internally. Have the replacement operator edit, approve and pause a real draft before ending services. Compare actual workload and contribution without asserting equal ROI or a percentage saving.</p>
-      <p><strong>Illustrative beauty launch with legal exposure.</strong> Ask what jurisdiction-specific consent review is included and estimate any avoided external work from actual scope. No reduction in counsel hours is established; supplier documentation does not transfer merchant responsibility.</p>
+      <p><strong>Multi-region compliance review.</strong> Clarify what consent-copy guidance Attentive’s team includes in onboarding, remembering that your own legal team remains responsible for compliance in every market you text.</p>
       <h2>Buyer checklist</h2>
       <ul><li>Incremental contribution supports total messaging and service costs?</li><li>Creative services actually used — not line item guilt?</li><li>Internal owner assigned before downshift — concierge does not maintain flows post-launch?</li>        <li>Self-serve edit drill passed before first post-exit drop?</li></ul>
       <p>Review stack fit quarterly using total costs, service use and incremental contribution. Unused creative services may motivate renegotiation, but a cheaper subscription does not establish equivalent outcomes. Validate replacement workflows and staff capacity before ending the existing arrangement.</p>

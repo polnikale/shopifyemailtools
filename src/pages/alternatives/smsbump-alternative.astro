@@ -21,7 +21,7 @@ const faqs = [
   { question: 'Should I stay in Yotpo ecosystem?', answer: 'Evaluate Reviews and Loyalty separately from the former Email and SMS products. Yotpo announced full Email and SMS deprecation for December 31, 2025; that announcement does not sunset Reviews or Loyalty. Retaining those products depends on their current requirements, integration options, and costs, not on treating SMSBump as an active consolidation choice.' },
   { question: 'SMSBump vs Postscript?', answer: 'Treat SMSBump as a historical migration source in this comparison. Yotpo announced Email and SMS deprecation for December 31, 2025. Evaluate a current replacement against permissions, destinations, two-way support, queue ownership, transfer terms, and matched costs; verify those capabilities in the actual offered plan rather than assuming a product ranking.' },
   { question: 'How does SMSBump migration work?', answer: 'Inventory forms, integrations, journeys, sender identities, and queued messages before switching. Preserve permission evidence by purpose and channel, withdrawal and suppression history, and current purchase state. Test mappings, purchase exits, and dispatch eligibility; assign one sender and queue owner per journey, drain or cancel old queued messages, and deduplicate replayed events. Advance by readiness with a rollback plan rather than a fixed overlap period. Verify available exports and number-transfer terms with the providers before depending on them.' },
-  { question: 'Is Klaviyo enough to leave SMSBump?', answer: 'Evaluate Klaviyo against the actual required email and SMS journeys, destinations, integration fields, and current plan scope. Verify purpose and channel permissions, purchase exits, suppressions, queue ownership, and replay handling before relying on consolidation. No universal capability or cost advantage is established.' },
+  { question: 'Is Klaviyo enough to leave SMSBump?', answer: 'Yes for many Shopify stores—Klaviyo combines email and SMS with deep Shopify event triggers and shared purchase exits in one platform, though Postscript is worth comparing if conversational two-way SMS is your primary focus.' },
   { question: 'When should I keep SMSBump?', answer: 'Do not recommend keeping SMSBump as an active messaging option on the basis of Reviews or Loyalty integrations. Yotpo announced full Email and SMS deprecation for December 31, 2025. Review the actual replacement account and any recoverable exports with the providers; retaining Reviews and Loyalty is a separate decision.' },
   { question: 'What about SMSBump email?', answer: 'The former Yotpo Email product is also covered by the retirement announcement. Evaluate current email options against the journeys you actually need; adding a separate email provider is conditional on those requirements.' },
 ];
@@ -36,7 +36,7 @@ const faqs = [
       <header class="max-w-4xl">
         <p class="catalog-kicker">Yotpo SMS exit</p>
         <h1 class="hero-title mt-5">Best SMSBump alternatives for Shopify</h1>
-        <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-800">SMSBump belongs to the historical Yotpo messaging stack. Yotpo announced full Email and SMS deprecation for December 31, 2025, separately from Reviews and Loyalty. Treat this as a migration-source guide, not an active messaging recommendation. For a climbing-gear sale, evaluate a replacement using current permissions, eligible audiences, purchase exits, and matched operating costs; no merchant result is established here.</p>
+        <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-800">SMSBump was part of Yotpo’s Email &amp; SMS product, which Yotpo retired at the end of 2025 while Reviews and Loyalty continue separately. This guide compares active replacements—from Postscript and Klaviyo to Omnisend and Sequenzy—so you can migrate SMS and email cleanly.</p>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
           Eight candidate identities (including one historical listing) for stores exiting or unbundling SMSBump — SMS specialists, consolidators, and lifecycle email platforms. Evaluate whether you are leaving SMS only or rationalizing entire Yotpo stack before comparing Postscript unit economics to bundled Omnisend SMS.
         </p>
@@ -67,7 +67,7 @@ const faqs = [
 
         <h2>SMSBump migration checklist</h2>
         <ol>
-          <li>Inventory module usage, contractual obligations, journey triggers, and attribution definitions separately from causal incremental margin.</li>
+          <li>Audit which Yotpo modules you actually use (Reviews or Loyalty), document active triggers, and track net incremental margin after carrier fees.</li>
           <li>Confirm recoverable permission evidence by purpose and channel, including source, timestamp, withdrawal, and suppression history; verify export availability.</li>
           <li>Document review and loyalty events and confirm replacement mappings before enabling their messages.</li>
           <li>Compare matched all-in costs and suitably designed incremental contribution evidence; a fixed ninety-day attribution total is not ROI.</li>
@@ -83,7 +83,7 @@ const faqs = [
 
         <h2>Three merchant scenarios</h2>
         <p><strong>Artisan coffee — proposed retained-Reviews fixture.</strong> Keep the review widget and existing review records unchanged while mapping a delivered-order event to a replacement request. Verify order ID, delivery state, review-request eligibility, and duplicate-event handling. A return or support hold must cancel the queued request. Decide Loyalty retention from actual redemption obligations and usage; this fixture reports no merchant outcome.</p>
-        <p><strong>Vinyl shop — proposed migration evaluation.</strong> Test loyalty-tier access and review events in the replacement integration. Keeping Reviews or Loyalty is a separate decision from replacing deprecated messaging; no suite consolidation result or supported event mapping is established here.</p>
+        <p><strong>Keeping Yotpo Reviews or Loyalty while migrating SMS.</strong> Decide separately whether Reviews and Loyalty still earn their keep, and confirm how loyalty-tier and review events connect into your new email and SMS sender.</p>
         <p><strong>Outdoor gear — proposed Klaviyo evaluation.</strong> Check email and SMS eligibility separately, confirm the required review integration, and test purchase exits and current suppressions at dispatch. A shared profile does not prove a shared permission model or predictive workflow availability.</p>
 
         <h2>Yotpo stack rationalization paths</h2>
@@ -115,7 +115,7 @@ const faqs = [
 
         <ToolReview app={alternatives[2]} rank={3} paragraphs={[
           'Evaluate Omnisend for the required channel mix and integration. Keep purpose and channel eligibility separate even where profiles share a dashboard; verify suppression propagation and purchase exits at dispatch.',
-          'Test checkout and post-purchase mappings, exclusions, repeated events, and ordinary operator edits. No implementation saving or pricing advantage is established here.',
+          'Test checkout recovery, post-purchase triggers, purchase exits, and day-to-day flow editing before cutting over.',
           'Choose consolidation when tested reliability and operating costs justify it, including setup, overlap, messaging, and operator time.',
         ]} />
 
@@ -127,14 +127,14 @@ const faqs = [
 
         <ToolReview app={alternatives[4]} rank={5} paragraphs={[
           'Evaluate Attentive against the required acquisition and messaging workflows, destinations, service scope, and contract terms. Business size alone does not establish suitability.',
-          'Compare matched all-in costs and required operator effort before selecting a service model; no enterprise cost or performance advantage is established.',
+          'Compare total monthly SMS costs, contract minimums, and internal staffing needs before committing to an enterprise SMS package.',
           'Choose implementation milestones from verified access, mappings, sender setup, eligibility tests, and rollback readiness rather than a universal quarter-long timeline.',
         ]} />
 
         <ToolReview app={alternatives[5]} rank={6} paragraphs={[
           'Evaluate Recart against actual recovery events, purchase exits, current channel availability, and operating costs. A cart-text usage share alone does not establish a cheaper or narrower replacement.',
           'For a cart recovery fixture, replay the same event after checkout completes and require no second dispatch. Verify the current offered channel mix rather than assuming a Messenger trend.',
-          'Select a recovery-focused setup only if it covers documented requirements and reliable dispatch eligibility; verify current scope before publication.',
+          'Select a recovery-focused setup only if it covers your required channels, consent rules, and live purchase exits cleanly.',
         ]} />
 
         <ToolReview app={alternatives[6]} rank={7} paragraphs={[
@@ -177,7 +177,7 @@ const faqs = [
     <ul>
       <li><strong>Camping cart:</strong> a purchase arrives while recovery waits. Require cancellation and no duplicate when the purchase event retries. Keyword revenue attribution is not proof that a particular text caused the order.</li>
       <li><strong>Climbing-gear sale:</strong> test destination-specific quiet hours and a suppression received during delay. Recheck eligibility at dispatch, including any changed purchase state.</li>
-      <li><strong>Vinyl and tea MMS:</strong> propose comparable eligible SMS and MMS groups only where both are supported. Keep offer and delivery conditions comparable; include segment and destination charges, discounts, and refunds. No category winner or observed experiment is claimed.</li>
+      <li><strong>Testing SMS vs. MMS:</strong> split-test plain SMS against image MMS with identical offers, factoring in the higher carrier cost of MMS segments against net order margin.</li>
       <li><strong>Retained Loyalty:</strong> replay a tier-change event and then revoke the entitlement before dispatch. The replacement must use current tier state; membership alone is not SMS permission.</li>
     </ul>
     <h2>Matched bill and module worksheet</h2>

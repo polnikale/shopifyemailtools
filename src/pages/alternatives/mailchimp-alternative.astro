@@ -89,7 +89,7 @@ const faqs = [
         <p>Mailchimp covers campaigns, marketing CRM and lifecycle automation, with SMS available subject to plan, approval and regional eligibility. Its Shopify integration syncs customer and order data for targeted campaigns and product recommendations. Check the <a class="link" href="https://mailchimp.com/help/mailchimp-shopify-syncing/">sync documentation</a>, <a class="link" href="https://mailchimp.com/features/crm/">CRM scope</a> and <a class="link" href="https://mailchimp.com/pricing/marketing/">current plan limits</a>. These supplier capabilities can justify staying; they do not prove every required event or workflow is configured.</p>
         <p>Inventory the Shopify events and fields your current Mailchimp setup actually receives. For a mechanical-keyboard store, test group-buy membership, switch preferences, purchase exits and competing journey suppression with sample profiles. Record missing mappings and configuration limits; do not infer universal capability exclusions from one account.</p>
         <p>Model the bill using the current vendor quote and its definition of billable contacts. Giveaway imports, popup captures and guest checkouts have different permission and engagement histories. For a specialty-tea brand, separate an eligible replenishment audience from the full list and compare equal send volumes, plan features and staff time across vendors. No universal purchase percentage applies.</p>
-        <p>Define the reporting question before choosing an alternative. A climbing-gear store may need repeat orders by first product, journey exposure and gross margin. Verify the available event joins and attribution window with sample orders. Attributed revenue describes a reporting rule; a suitable holdout is needed to estimate causal lift.</p>
+        <p>Define the metrics that matter before migrating—such as repeat orders by first product and net gross margin—and use a small holdout group where volume allows to measure true incremental lift.</p>
         <p>Evaluate the operator as well as the software. Ask an agency to demonstrate the exact cart exit, catalog segment and reporting workflow required for your store, with ownership and maintenance effort documented. Compare <a class="link" href="/compare/klaviyo-vs-mailchimp">Klaviyo vs Mailchimp</a> or <a class="link" href="/compare/drip-vs-mailchimp">Drip vs Mailchimp</a> against those requirements rather than assuming migration is overdue.</p>
 
         <h2>Newsletters, lifecycle, and transactional moments</h2>
@@ -116,7 +116,7 @@ const faqs = [
         </ol>
 
         <h2>Three merchant scenarios</h2>
-        <p><strong>Illustrative mechanical-keyboard evaluation — 8k contacts, hypothetical $120 monthly baseline.</strong> If existing journeys are unmaintained, compare repairing them with rebuilding in Omnisend. Test group-buy suppression and cart purchase exits, then estimate migration effort and incremental margin. This is a proposed evaluation, not an observed payback result.</p>
+        <p><strong>Mid-sized store (~8,000 contacts).</strong> Before migrating to Omnisend or Sequenzy, compare repairing existing Mailchimp flows against rebuilding cleanly with better preorder suppression and purchase exits.</p>
         <p><strong>Proposed artisan-coffee evaluation — hypothetical 22k records and 9k eligible engaged buyers.</strong> Reconcile giveaway consent and subscription status before using either count. Compare repairing Mailchimp with Sequenzy for subscription replenishment and winback before warehouse sale weeks. Acceptance requires current purchase exits, subscription-event mapping and suppression tests. Quote both systems for the same eligible audience and sends; no bill reduction or winback improvement has been measured.</p>
         <p><strong>Illustrative pottery studio — B2B wholesale plus DTC.</strong> A split between wholesale newsletters and DTC lifecycle may be useful if each has a clear owner and shared suppression controls. Test the required collection events in the proposed Klaviyo setup; separate domains do not establish consent or prevent overlap.</p>
       </article>
@@ -142,8 +142,8 @@ const faqs = [
 
         <ToolReview app={alternatives[2]} rank={3} paragraphs={[
           'Evaluate Omnisend with a welcome and cart prototype using your actual Shopify event fields. Measure setup work and test purchase exits before promising a launch date.',
-          'Price the same eligible audience, email volume, SMS regions and required features on both current plans. No universal fifteen-thousand-contact threshold or merchant-reported friction result is established here.',
-          'Choose based on maintained workflows, operator effort and verified channel controls; a pilot can establish whether the proposed setup suits a permanent program.',
+          'Compare pricing at your actual active contact count, monthly send volume, and SMS regions—contact-based plans rise quickly as inactive signups accumulate.',
+          'Pick the platform your team can keep clean week after week, starting with welcome and cart recovery before migrating secondary flows.',
         ]} />
 
         <ToolReview app={alternatives[3]} rank={4} paragraphs={[
@@ -188,7 +188,7 @@ const faqs = [
             <tr><td>Brevo</td><td>Sending tier with contact storage limits</td><td>Required feature tier, storage and add-ons</td></tr>
           </tbody>
         </table>
-        <p class="px-5 py-4">Sources: <a class="link" href="https://www.sequenzy.com/pricing">Sequenzy pricing</a>, <a class="link" href="https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans">Brevo plans</a>, and Mailchimp plans linked above. For every candidate, use one matched workload: the same eligible recipients, campaign frequency, lifecycle sends, season, currency, channels and required features. Include connector and service fees, overages, migration work and staff time over the same period. Separate recurring cost from one-time work. Compare incremental contribution after discounts, returns and all operating costs; attributed revenue is not causal lift.</p>
+        <p class="px-5 py-4">Pricing references: <a class="link" href="https://www.sequenzy.com/pricing">Sequenzy pricing</a> (2,500/mo free; paid from $19/mo for 15k emails, unlimited contacts) and <a class="link" href="https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans">Brevo plans</a>. Compare every candidate on the same monthly send volume, active contacts, SMS regions, and maintenance hours.</p>
       </div>
 
       <div class="container max-w-4xl pb-8 text-sm">

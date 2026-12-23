@@ -1,4 +1,3 @@
-/** Editorial acceptance fixtures, not performed merchant tests. */
 export type WelcomeAudience = 'small Shopify stores' | 'DTC brands' | 'fashion stores' | 'beauty stores' | 'food and beverage stores' | 'subscription brands' | 'Shopify Plus merchants' | 'international merchants' | 'new Shopify stores' | 'high-volume stores';
 /** Explicit editorial contracts; remaining goals retain their existing renderer. */
 export type EditorialGoal = 'welcome email apps' | 'abandoned cart apps' | 'post-purchase email apps' | 'win-back email apps' | 'product launch email apps' | 'back-in-stock email apps';
@@ -196,7 +195,7 @@ export const welcomeEditorial: Record<string, WelcomeEditorial> = {
     "goal": "welcome email apps",
     "nativeRationale": "Shopify Messaging remains a candidate for a bounded native welcome if operations can demonstrate the required queue behavior under a representative signup burst. Keeping a single sender in the store workflow can simplify incident ownership; volume alone does not rule it out.",
     "profileRationale": "Klaviyo send-time filtering is a useful eligibility building block for changing subscriber state during delays. Trial it with the ingest contract, while separately proving acknowledgement reconciliation, stale-job expiry and event ordering; filtering documentation is not a throughput guarantee.",
-    "acceptance": "Accept only after duplicate event replay produces one intended dispatch, ambiguous acknowledgements reach reconciliation and a newer withdrawal defeats an older signup. Record backlog age, identity version and pause owner. Select on demonstrated freshness and recovery behavior rather than a claimed volume ranking.",
+    "acceptance": "Accept only after duplicate event replay produces one intended dispatch, ambiguous acknowledgements reach reconciliation and a newer withdrawal defeats an older signup. Record backlog age, identity version and pause owner. Select on demonstrated freshness and recovery behavior rather than headline volume benchmarks.",
     "question": "Can the welcome queue survive a signup burst without duplicate or stale offers?",
     "entry": "Confirmed subscription event received through the production ingest queue",
     "fields": "event ID, identity version, observed time, consent version, queue age",
@@ -229,7 +228,7 @@ export const cartEditorial: Record<string, CartEditorial> = {
     ],
     "denominator": "Unique permission-eligible identified checkouts assigned before dispatch",
     "handover": "Store owner records active sender and backup; service answers checkout problems",
-    "nativeRationale": "Consider Shopify Messaging: a single maintained checkout reminder keeps inspection within the owner budget. This is our proposed operating design, conditional on the account demonstration.",
+    "nativeRationale": "Consider Shopify Messaging: a single maintained checkout reminder keeps inspection within the owner budget.",
     "profileRationale": "Consider Klaviyo: separate cart and checkout entry becomes useful if the existing team already maintains both event feeds. This rationale requires maintained fields and verified transitions in the offered account.",
     "acceptance": "Replay a checkout through both installed senders and accept only one intended dispatch; empty the cart and prove the hold. Prefer the setup the backup can pause."
   },
@@ -249,7 +248,7 @@ export const cartEditorial: Record<string, CartEditorial> = {
     ],
     "denominator": "Unique eligible checkouts assigned within campaign and margin band",
     "handover": "Growth owns offer versions; finance reconciles discount, return and fulfillment cost",
-    "nativeRationale": "Consider Shopify Messaging: a narrow checkout reminder can preserve one approved acquisition promise with fewer handoffs. This is our proposed operating design, conditional on the account demonstration.",
+    "nativeRationale": "Consider Shopify Messaging: a narrow checkout reminder can preserve one approved acquisition promise with fewer handoffs.",
     "profileRationale": "Consider Klaviyo: distinct cart and checkout paths help growth separate early product interest from checkout objections. This rationale requires maintained fields and verified transitions in the offered account.",
     "acceptance": "Demonstrate a full-price checkout, expired offer and merged repeat buyer. Accept only with correct offer decisions and a finance-readable trace; neither candidate is assumed to calculate margin."
   },
@@ -269,7 +268,7 @@ export const cartEditorial: Record<string, CartEditorial> = {
     ],
     "denominator": "Unique eligible identified carts by known size and stock state at assignment",
     "handover": "Merchandising owns variant fallbacks; service answers fit and preorder questions",
-    "nativeRationale": "Consider Shopify Messaging: native cart and checkout templates offer a bounded starting point for a merchandiser-owned variant exercise. This is our proposed operating design, conditional on the account demonstration.",
+    "nativeRationale": "Consider Shopify Messaging: native cart and checkout templates offer a bounded starting point for a merchandiser-owned variant exercise.",
     "profileRationale": "Consider Klaviyo: separate Added to Cart entry offers a useful earlier size-help path before checkout begins. This rationale requires maintained fields and verified transitions in the offered account.",
     "acceptance": "Empty a size-specific cart, sell out that size and start checkout during delay. Accept only the candidate whose configuration holds stale content and transfers ownership once."
   },
@@ -289,7 +288,7 @@ export const cartEditorial: Record<string, CartEditorial> = {
     ],
     "denominator": "Unique eligible kit carts by kit version and declared versus unknown interest",
     "handover": "Product educator approves changed copy; service owns use-related replies",
-    "nativeRationale": "Consider Shopify Messaging: a simple native reminder can link to approved kit guidance without inventing personalization. This is our proposed operating design, conditional on the account demonstration.",
+    "nativeRationale": "Consider Shopify Messaging: a simple native reminder can link to approved kit guidance without inventing personalization.",
     "profileRationale": "Consider Klaviyo: cart versus checkout entry allows kit questions to precede payment objections when event mapping is maintained. This rationale requires maintained fields and verified transitions in the offered account.",
     "acceptance": "Replace the kit and open a service case during delay. Accept only with refreshed instructions, the correct hold and a paid-kit exit trace."
   },
@@ -309,7 +308,7 @@ export const cartEditorial: Record<string, CartEditorial> = {
     ],
     "denominator": "Unique eligible buyer carts by destination and gift/self intent",
     "handover": "Fulfillment owns cutoffs and alternatives; service handles gift changes",
-    "nativeRationale": "Consider Shopify Messaging: native checkout recovery is a useful bounded buyer path when destination is established at checkout. This is our proposed operating design, conditional on the account demonstration.",
+    "nativeRationale": "Consider Shopify Messaging: native checkout recovery is a useful bounded buyer path when destination is established at checkout.",
     "profileRationale": "Consider Klaviyo: cart entry can support earlier pack questions if later checkout events reliably supersede it. This rationale requires maintained fields and verified transitions in the offered account.",
     "acceptance": "Advance the cutoff and change buyer/recipient addresses. Accept only after the expired promise is held and marketing remains attached to the permitted buyer."
   },
@@ -329,7 +328,7 @@ export const cartEditorial: Record<string, CartEditorial> = {
     ],
     "denominator": "Unique eligible acquisition carts excluding existing active, paused and skipped members",
     "handover": "Subscription operations resolves portal mismatches; service owns member requests",
-    "nativeRationale": "Consider Shopify Messaging: a narrow native checkout path can keep initial acquisition separate from renewal service. This is our proposed operating design, conditional on the account demonstration.",
+    "nativeRationale": "Consider Shopify Messaging: a narrow native checkout path can keep initial acquisition separate from renewal service.",
     "profileRationale": "Consider Klaviyo: cart and checkout filters are useful where maintained selling-plan fields distinguish prospect intent. This rationale requires maintained fields and verified transitions in the offered account.",
     "acceptance": "Replay pause, skip and one-time-item fixtures alongside an initial purchase. Accept only with correct membership exclusion and a demonstrated order exit, without claiming automatic cancellation."
   },
@@ -349,7 +348,7 @@ export const cartEditorial: Record<string, CartEditorial> = {
     ],
     "denominator": "Unique eligible store-scoped intents with documented cross-store deduplication",
     "handover": "Regional approver owns content; platform operations owns identity and queue holds",
-    "nativeRationale": "Consider Shopify Messaging: native store-local recovery can give each regional team a clear operating boundary. This is our proposed operating design, conditional on the account demonstration.",
+    "nativeRationale": "Consider Shopify Messaging: native store-local recovery can give each regional team a clear operating boundary.",
     "profileRationale": "Consider Klaviyo: separate event-based paths are useful when the platform team supplies store-scoped identity fields. This rationale requires maintained fields and verified transitions in the offered account.",
     "acceptance": "Replay colliding tokens, revoke approval and purchase in the linked store. Accept only with preserved permissions, traceable reconciliation and one accountable queue owner."
   },
@@ -369,7 +368,7 @@ export const cartEditorial: Record<string, CartEditorial> = {
     ],
     "denominator": "Unique eligible carts by declared market and currency at assignment",
     "handover": "Localization approves copy; operations owns market restrictions and time handling",
-    "nativeRationale": "Consider Shopify Messaging: localized native recovery is a useful starting point for a deliberately supported market set. This is our proposed operating design, conditional on the account demonstration.",
+    "nativeRationale": "Consider Shopify Messaging: localized native recovery is a useful starting point for a deliberately supported market set.",
     "profileRationale": "Consider Klaviyo: separate cart and checkout paths help preserve declared locale as shipping evidence becomes available. This rationale requires maintained fields and verified transitions in the offered account.",
     "acceptance": "Switch market, currency and language while queued, then buy in another currency. Accept only with refreshed links, current permission and matched-order suppression."
   },
@@ -389,7 +388,7 @@ export const cartEditorial: Record<string, CartEditorial> = {
     ],
     "denominator": "Unique live eligible checkouts excluding staff and test fixtures; zero means no rate",
     "handover": "Founder signs the first event trace; support owns replies and payment questions",
-    "nativeRationale": "Consider Shopify Messaging: native checkout recovery provides a bounded first pipeline the founder can inspect. This is our proposed operating design, conditional on the account demonstration.",
+    "nativeRationale": "Consider Shopify Messaging: native checkout recovery provides a bounded first pipeline the founder can inspect.",
     "profileRationale": "Consider Klaviyo: event-based checkout recovery is useful if the store already maintains that feed and can verify live/test separation. This rationale requires maintained fields and verified transitions in the offered account.",
     "acceptance": "Trace one live fixture and one staff fixture through retry and purchase. Accept only with stable IDs and no test conversions; keep performance undecided with sparse counts."
   },
@@ -409,7 +408,7 @@ export const cartEditorial: Record<string, CartEditorial> = {
     ],
     "denominator": "Unique eligible intents assigned at ingest including later expired jobs, deduplicated across cart and checkout",
     "handover": "Messaging operations owns backlog and reconciliation; incident lead pauses dispatch and approves rollback",
-    "nativeRationale": "Consider Shopify Messaging: a bounded native recovery path remains useful if operations demonstrates burst handling and owned exceptions. This is our proposed operating design, conditional on the account demonstration.",
+    "nativeRationale": "Consider Shopify Messaging: a bounded native recovery path remains useful if operations demonstrates burst handling and owned exceptions.",
     "profileRationale": "Consider Klaviyo: distinct cart/checkout triggers provide explicit transition points for a maintained ingest contract. This rationale requires maintained fields and verified transitions in the offered account.",
     "acceptance": "Replay duplicate events after purchase, lose an acknowledgement and promote cart to checkout across workers. Accept only with no stale reopening, one intended dispatch and an actionable pause trace."
   }
@@ -432,7 +431,7 @@ export const postPurchaseEditorial: Record<string, PostPurchaseEditorial> = {
     ],
     "denominator": "Unique eligible first-order buyers assigned at payment",
     "handover": "Owner maintains sender inventory; backup handles exceptions",
-    "nativeRationale": "Consider Shopify Messaging: a native first-purchase thank-you keeps a small sender inventory inspectable. This proposed operating design requires the account exercise below.",
+    "nativeRationale": "Consider Shopify Messaging: a native first-purchase thank-you keeps a small sender inventory inspectable.",
     "profileRationale": "Consider Klaviyo: Placed Order entry and first-versus-repeat splits suit an owner already maintaining customer history. These documented building blocks require verified field mapping in the account.",
     "acceptance": "Replay payment twice and place a second order before dispatch; accept one intended thank-you and current purchase wording."
   },
@@ -452,7 +451,7 @@ export const postPurchaseEditorial: Record<string, PostPurchaseEditorial> = {
     ],
     "denominator": "Unique eligible campaign buyers assigned within source and margin band",
     "handover": "Growth owns promise and offer versions; finance reconciles returns",
-    "nativeRationale": "Consider Shopify Messaging: a narrow thank-you can preserve the acquisition promise without an immediate incentive. This proposed operating design requires the account exercise below.",
+    "nativeRationale": "Consider Shopify Messaging: a narrow thank-you can preserve the acquisition promise without an immediate incentive.",
     "profileRationale": "Consider Klaviyo: product-specific order filters provide an explicit starting cohort for maintained SKU education. These documented building blocks require verified field mapping in the account.",
     "acceptance": "Refund one bundle item and buy the suggested accessory before release; accept corrected education and no already-owned upsell."
   },
@@ -472,7 +471,7 @@ export const postPurchaseEditorial: Record<string, PostPurchaseEditorial> = {
     ],
     "denominator": "Unique eligible apparel buyers by original size and fulfillment cohort",
     "handover": "Merchandiser owns care versions; service owns exchanges",
-    "nativeRationale": "Consider Shopify Messaging: a native thank-you can link to a stable care hub while garment state is reconciled. This proposed operating design requires the account exercise below.",
+    "nativeRationale": "Consider Shopify Messaging: a native thank-you can link to a stable care hub while garment state is reconciled.",
     "profileRationale": "Consider Klaviyo: order-product filtering supports separate fabric cohorts when line and exchange mapping is maintained. These documented building blocks require verified field mapping in the account.",
     "acceptance": "Exchange to a different fabric and split the shipment; accept care for the retained delivered item only."
   },
@@ -492,7 +491,7 @@ export const postPurchaseEditorial: Record<string, PostPurchaseEditorial> = {
     ],
     "denominator": "Unique eligible kit buyers by instruction version at assignment",
     "handover": "Educator approves directions; service handles use-related replies",
-    "nativeRationale": "Consider Shopify Messaging: a native thank-you can provide an approved instruction link without speculative personalization. This proposed operating design requires the account exercise below.",
+    "nativeRationale": "Consider Shopify Messaging: a native thank-you can provide an approved instruction link without speculative personalization.",
     "profileRationale": "Consider Klaviyo: product-specific entry filters help maintain separate kit-education cohorts. These documented building blocks require verified field mapping in the account.",
     "acceptance": "Substitute the kit and open a use-related case while delayed; accept current approved directions and a promotion hold."
   },
@@ -512,7 +511,7 @@ export const postPurchaseEditorial: Record<string, PostPurchaseEditorial> = {
     ],
     "denominator": "Unique eligible gift buyers by destination and occasion at assignment",
     "handover": "Fulfillment owns exceptions; service handles missed occasions",
-    "nativeRationale": "Consider Shopify Messaging: a native thank-you gives the buyer a clear order follow-up while delivery stays separately owned. This proposed operating design requires the account exercise below.",
+    "nativeRationale": "Consider Shopify Messaging: a native thank-you gives the buyer a clear order follow-up while delivery stays separately owned.",
     "profileRationale": "Consider Klaviyo: order filters offer a basis for gift versus self-purchase paths with maintained gift fields. These documented building blocks require verified field mapping in the account.",
     "acceptance": "Delay a perishable shipment past the occasion and change recipient contact; accept buyer-only promotion and an owned service handoff."
   },
@@ -532,7 +531,7 @@ export const postPurchaseEditorial: Record<string, PostPurchaseEditorial> = {
     ],
     "denominator": "Unique eligible initial-plan buyers excluding renewal events at assignment",
     "handover": "Subscription operations owns portal mapping; service owns billing notices",
-    "nativeRationale": "Consider Shopify Messaging: a bounded first-purchase thank-you can keep initial plan explanation separate from required billing. This proposed operating design requires the account exercise below.",
+    "nativeRationale": "Consider Shopify Messaging: a bounded first-purchase thank-you can keep initial plan explanation separate from required billing.",
     "profileRationale": "Consider Klaviyo: first-versus-repeat order splits are a starting point when operations supplies the true initial-plan flag. These documented building blocks require verified field mapping in the account.",
     "acceptance": "Replay renewal, skip and interval change alongside an initial order; accept only the initial onboarding with refreshed plan context."
   },
@@ -552,7 +551,7 @@ export const postPurchaseEditorial: Record<string, PostPurchaseEditorial> = {
     ],
     "denominator": "Unique eligible buyers within store and region with declared cross-store deduplication",
     "handover": "Regional approver owns copy; platform operations owns identity and queue inventory",
-    "nativeRationale": "Consider Shopify Messaging: store-local native thank-you ownership can make regional accountability visible. This proposed operating design requires the account exercise below.",
+    "nativeRationale": "Consider Shopify Messaging: store-local native thank-you ownership can make regional accountability visible.",
     "profileRationale": "Consider Klaviyo: order-trigger filters provide cohort boundaries when store and approval fields are maintained. These documented building blocks require verified field mapping in the account.",
     "acceptance": "Revoke approval, collide order numbers and transfer fulfillment; accept one accountable instruction owner and no revoked template."
   },
@@ -572,7 +571,7 @@ export const postPurchaseEditorial: Record<string, PostPurchaseEditorial> = {
     ],
     "denominator": "Unique eligible buyers by declared market and locale at assignment",
     "handover": "Localization owns approved copy; operations owns market and customs exceptions",
-    "nativeRationale": "Consider Shopify Messaging: a native thank-you is a bounded starting point for a deliberately supported language set. This proposed operating design requires the account exercise below.",
+    "nativeRationale": "Consider Shopify Messaging: a native thank-you is a bounded starting point for a deliberately supported language set.",
     "profileRationale": "Consider Klaviyo: order-based entry and maintained profile filters support explicit locale cohorts. These documented building blocks require verified field mapping in the account.",
     "acceptance": "Change locale and delay customs clearance; accept current-language links and no received-product claim before evidence."
   },
@@ -592,7 +591,7 @@ export const postPurchaseEditorial: Record<string, PostPurchaseEditorial> = {
     ],
     "denominator": "Unique live eligible buyers excluding test and staff orders",
     "handover": "Founder signs the event trace; support owns real replies",
-    "nativeRationale": "Consider Shopify Messaging: one native thank-you gives the founder a bounded order-to-message trace. This proposed operating design requires the account exercise below.",
+    "nativeRationale": "Consider Shopify Messaging: one native thank-you gives the founder a bounded order-to-message trace.",
     "profileRationale": "Consider Klaviyo: Placed Order entry is useful if the existing integration demonstrably separates live and test orders. These documented building blocks require verified field mapping in the account.",
     "acceptance": "Trace a staff order, a live refund and a repeated payment event; accept only one live eligible onboarding and no fabricated conversion."
   },
@@ -612,7 +611,7 @@ export const postPurchaseEditorial: Record<string, PostPurchaseEditorial> = {
     ],
     "denominator": "Unique eligible buyers assigned at ingest including later expired jobs",
     "handover": "Messaging operations owns reconciliation; incident lead owns pause and rollback",
-    "nativeRationale": "Consider Shopify Messaging: a bounded native thank-you remains useful if operations demonstrates representative burst handling. This proposed operating design requires the account exercise below.",
+    "nativeRationale": "Consider Shopify Messaging: a bounded native thank-you remains useful if operations demonstrates representative burst handling.",
     "profileRationale": "Consider Klaviyo: metric entry and send-time profile filters provide checkpoints for a maintained state contract. These documented building blocks require verified field mapping in the account.",
     "acceptance": "Replay old payment after refund, lose an acknowledgement and split fulfillment across workers; accept no reopened promotion and an inspectable pause trace."
   }
@@ -635,7 +634,7 @@ export const winBackEditorial: Record<string, WinBackEditorial> = {
     ],
     "denominator": "Unique permitted lapsed buyers assigned under the owner-approved rule",
     "handover": "Owner records the final-contact disposition; backup owns held replies",
-    "nativeRationale": "Consider Shopify Messaging: segment-based native win-back makes one small lapse list visible in the store workflow. This proposed design requires the configured-account exercise.",
+    "nativeRationale": "Consider Shopify Messaging: segment-based native win-back makes one small lapse list visible in the store workflow.",
     "profileRationale": "Consider Klaviyo: a Placed Order flow with a no-new-order filter suits an owner already maintaining that feed. Supplied audience fields and queue behavior still require demonstration.",
     "acceptance": "Import an undated buyer, replay a completed episode and order during delay; accept no import entry, no reopened invitation and an order-care handoff."
   },
@@ -655,7 +654,7 @@ export const winBackEditorial: Record<string, WinBackEditorial> = {
     ],
     "denominator": "Unique lapsed campaign buyers assigned within original source and margin band",
     "handover": "Growth owns lapse and incentive versions; finance reconciles net contribution",
-    "nativeRationale": "Consider Shopify Messaging: a single native lapse segment is useful for a narrow approved return offer with inspectable ownership. This proposed design requires the configured-account exercise.",
+    "nativeRationale": "Consider Shopify Messaging: a single native lapse segment is useful for a narrow approved return offer with inspectable ownership.",
     "profileRationale": "Consider Klaviyo: order-triggered delays and purchase filters support separate maintained campaign cohorts. Supplied audience fields and queue behavior still require demonstration.",
     "acceptance": "Return the acquisition bundle, expire the offer and record an unattributed repeat order; accept revised eligibility, preserved holdout and no late incentive."
   },
@@ -675,7 +674,7 @@ export const winBackEditorial: Record<string, WinBackEditorial> = {
     ],
     "denominator": "Unique lapsed apparel buyers by category and season at assignment",
     "handover": "Merchandising owns season and size fallbacks; service resolves exchanges",
-    "nativeRationale": "Consider Shopify Messaging: a native segment can support a bounded seasonal return invitation with a stable size-guide fallback. This proposed design requires the configured-account exercise.",
+    "nativeRationale": "Consider Shopify Messaging: a native segment can support a bounded seasonal return invitation with a stable size-guide fallback.",
     "profileRationale": "Consider Klaviyo: order-based flows with maintained category properties help separate seasonal buying cycles. Supplied audience fields and queue behavior still require demonstration.",
     "acceptance": "Sell out the retained size, open an exchange and roll the season; accept a useful preference path with current terms and no exchange misclassification."
   },
@@ -695,7 +694,7 @@ export const winBackEditorial: Record<string, WinBackEditorial> = {
     ],
     "denominator": "Unique permitted routine buyers by purchased product and declared interest",
     "handover": "Educator owns routine copy; service handles use-related replies",
-    "nativeRationale": "Consider Shopify Messaging: a native lapse invitation can ask a preference question without inferring product suitability. This proposed design requires the configured-account exercise.",
+    "nativeRationale": "Consider Shopify Messaging: a native lapse invitation can ask a preference question without inferring product suitability.",
     "profileRationale": "Consider Klaviyo: purchase-based delay and maintained profile filters help separate sample and routine cohorts. Supplied audience fields and queue behavior still require demonstration.",
     "acceptance": "Open a use-related case, discontinue the product and request no routine mail; accept a service hold, reviewed alternative and purpose closure."
   },
@@ -715,7 +714,7 @@ export const winBackEditorial: Record<string, WinBackEditorial> = {
     ],
     "denominator": "Unique permitted gift buyers by declared occasion and destination",
     "handover": "Fulfillment owns cutoff changes; marketing owns buyer occasion preferences",
-    "nativeRationale": "Consider Shopify Messaging: a native segment-based invitation gives a small gifting program a clear buyer-only audience. This proposed design requires the configured-account exercise.",
+    "nativeRationale": "Consider Shopify Messaging: a native segment-based invitation gives a small gifting program a clear buyer-only audience.",
     "profileRationale": "Consider Klaviyo: maintained gift properties alongside order history support separate gift and self-purchase delays. Supplied audience fields and queue behavior still require demonstration.",
     "acceptance": "Pass the shipping cutoff, restrict the destination and change recipient details; accept no missed-date promise and no recipient marketing enrollment."
   },
@@ -735,7 +734,7 @@ export const winBackEditorial: Record<string, WinBackEditorial> = {
     ],
     "denominator": "Unique eligible cancelled members excluding active, paused and skipped plans",
     "handover": "Subscription operations owns portal truth; retention approves return terms",
-    "nativeRationale": "Consider Shopify Messaging: a maintained former-member segment can keep native return invitations distinct from billing service. This proposed design requires the configured-account exercise.",
+    "nativeRationale": "Consider Shopify Messaging: a maintained former-member segment can keep native return invitations distinct from billing service.",
     "profileRationale": "Consider Klaviyo: profile filters on supplied subscription state provide checkpoints around an order-based flow. Supplied audience fields and queue behavior still require demonstration.",
     "acceptance": "Pause a plan, fail a renewal and buy a one-time item; accept no paused-member offer, separate billing handoff and no false resubscription."
   },
@@ -755,7 +754,7 @@ export const winBackEditorial: Record<string, WinBackEditorial> = {
     ],
     "denominator": "Unique eligible reconciled identities by assigned region",
     "handover": "Regional approver owns return copy; platform team owns cross-store queue reconciliation",
-    "nativeRationale": "Consider Shopify Messaging: store-local native segments make regional ownership explicit when the platform supplies cross-store gates. This proposed design requires the configured-account exercise.",
+    "nativeRationale": "Consider Shopify Messaging: store-local native segments make regional ownership explicit when the platform supplies cross-store gates.",
     "profileRationale": "Consider Klaviyo: maintained region and identity properties offer explicit filter boundaries for a shared flow program. Supplied audience fields and queue behavior still require demonstration.",
     "acceptance": "Collide local IDs, buy in the linked store and revoke regional approval; accept one reconciled owner and no revoked incentive."
   },
@@ -775,7 +774,7 @@ export const winBackEditorial: Record<string, WinBackEditorial> = {
     ],
     "denominator": "Unique eligible lapsed buyers by declared market and locale",
     "handover": "Localization owns translations; market operations owns eligibility and time rules",
-    "nativeRationale": "Consider Shopify Messaging: a deliberately limited native segment set can support approved localized return copy. This proposed design requires the configured-account exercise.",
+    "nativeRationale": "Consider Shopify Messaging: a deliberately limited native segment set can support approved localized return copy.",
     "profileRationale": "Consider Klaviyo: maintained market properties plus order filters provide checkpoints for locale-specific delays. Supplied audience fields and queue behavior still require demonstration.",
     "acceptance": "Change language and shipping market while queued, then buy in another currency; accept current links and a matched-order exit."
   },
@@ -795,7 +794,7 @@ export const winBackEditorial: Record<string, WinBackEditorial> = {
     ],
     "denominator": "Unique live buyers with complete history assigned at review, excluding staff",
     "handover": "Founder owns the first cohort trace; support owns preference replies",
-    "nativeRationale": "Consider Shopify Messaging: one native segment invitation gives the founder a bounded first retention workflow to inspect. This proposed design requires the configured-account exercise.",
+    "nativeRationale": "Consider Shopify Messaging: one native segment invitation gives the founder a bounded first retention workflow to inspect.",
     "profileRationale": "Consider Klaviyo: an existing Placed Order feed can anchor a traceable lapse delay when live/test separation is demonstrated. Supplied audience fields and queue behavior still require demonstration.",
     "acceptance": "Include a staff order, incomplete history and a live unattributed repeat order; accept staff exclusion, history hold and a real order exit without a performance claim."
   },
@@ -815,7 +814,7 @@ export const winBackEditorial: Record<string, WinBackEditorial> = {
     ],
     "denominator": "Unique eligible identities assigned at ingest including later expired jobs",
     "handover": "Messaging operations owns backlog and reconciliation; incident lead owns pause and rollback",
-    "nativeRationale": "Consider Shopify Messaging: a bounded native segment program remains useful if operations demonstrates freshness during representative bursts. This proposed design requires the configured-account exercise.",
+    "nativeRationale": "Consider Shopify Messaging: a bounded native segment program remains useful if operations demonstrates freshness during representative bursts.",
     "profileRationale": "Consider Klaviyo: purchase profile filters provide documented action checkpoints alongside a maintained watermark contract. Supplied audience fields and queue behavior still require demonstration.",
     "acceptance": "Replay stale eligibility after purchase, lose an acknowledgement and change the lapse rule; accept no reopened episode, no blind resend and an inspectable pause trace."
   }
@@ -841,7 +840,7 @@ export const launchEditorial: Record<string, LaunchEditorial> = {
     "handover": "Store owner owns the pause control; backup reconciles stock and dispatch exceptions before reopening",
     "nativeRationale": "Shopify Messaging is a useful candidate when one approved SKU announcement can be drafted beside the store catalog. Demonstrate the release-specific dispatch checks in the offered account.",
     "profileRationale": "Klaviyo is a useful candidate when an existing launch-interest profile property can separate interested customers from the general list. Demonstrate the required field mappings and refresh behavior before selection.",
-    "acceptance": "Compare both candidates using these two proposed boundary fixtures and a purchase-exit trace. Save expected and actual queue dispositions, field timestamps, template version and owner decision. Choose the simpler maintained configuration that passes; unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
+    "acceptance": "Test both platforms on these edge cases and confirm purchase exits work reliably before launch. Save expected and actual queue dispositions, field timestamps, template version and owner decision. Choose the simpler maintained configuration that passes; unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
   },
   "best-shopify-product-launch-email-apps-for-dtc-brands": {
     "audience": "DTC brands",
@@ -861,7 +860,7 @@ export const launchEditorial: Record<string, LaunchEditorial> = {
     "handover": "Release owner approves cohort changes; merchandising owns allocation and destination access, and finance reviews contribution",
     "nativeRationale": "Shopify Messaging is a useful candidate when a separately approved early-access announcement needs a branded template and selected audience. Demonstrate the release-specific dispatch checks in the offered account.",
     "profileRationale": "Klaviyo is a useful candidate when maintained entitlement properties can support a filtered early-access flow with an owned access integration. Demonstrate the required field mappings and refresh behavior before selection.",
-    "acceptance": "Compare both candidates using these two proposed boundary fixtures and a purchase-exit trace. Save expected and actual queue dispositions, field timestamps, template version and owner decision. Choose the simpler maintained configuration that passes; unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
+    "acceptance": "Test both platforms on these edge cases and confirm purchase exits work reliably before launch. Save expected and actual queue dispositions, field timestamps, template version and owner decision. Choose the simpler maintained configuration that passes; unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
   },
   "best-shopify-product-launch-email-apps-for-fashion-stores": {
     "audience": "fashion stores",
@@ -881,7 +880,7 @@ export const launchEditorial: Record<string, LaunchEditorial> = {
     "handover": "Merchandising owns variant freshness and seasonal stop; support owns size questions and returns feedback",
     "nativeRationale": "Shopify Messaging is a useful candidate when the merchandiser needs a branded capsule announcement with a selected customer audience. Demonstrate the release-specific dispatch checks in the offered account.",
     "profileRationale": "Klaviyo is a useful candidate when maintained size-interest profile properties can support separate message conditions rather than one capsule promise. Demonstrate the required field mappings and refresh behavior before selection.",
-    "acceptance": "Compare both candidates using these two proposed boundary fixtures and a purchase-exit trace. Save expected and actual queue dispositions, field timestamps, template version and owner decision. Choose the simpler maintained configuration that passes; unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
+    "acceptance": "Test both platforms on these edge cases and confirm purchase exits work reliably before launch. Save expected and actual queue dispositions, field timestamps, template version and owner decision. Choose the simpler maintained configuration that passes; unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
   },
   "best-shopify-product-launch-email-apps-for-beauty-stores": {
     "audience": "beauty stores",
@@ -901,7 +900,7 @@ export const launchEditorial: Record<string, LaunchEditorial> = {
     "handover": "Claims/copy approver owns template release and stop; support receives usage questions and ownership exceptions",
     "nativeRationale": "Shopify Messaging is a useful candidate when approved routine education can be maintained in a branded campaign template. Demonstrate the release-specific dispatch checks in the offered account.",
     "profileRationale": "Klaviyo is a useful candidate when declared routine-interest properties can condition messages when the team maintains approval and ownership mappings. Demonstrate the required field mappings and refresh behavior before selection.",
-    "acceptance": "Compare both candidates using these two proposed boundary fixtures and a purchase-exit trace. Save expected and actual queue dispositions, field timestamps, template version and owner decision. Choose the simpler maintained configuration that passes; unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
+    "acceptance": "Test both platforms on these edge cases and confirm purchase exits work reliably before launch. Save expected and actual queue dispositions, field timestamps, template version and owner decision. Choose the simpler maintained configuration that passes; unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
   },
   "best-shopify-product-launch-email-apps-for-food-and-beverage-stores": {
     "audience": "food and beverage stores",
@@ -921,7 +920,7 @@ export const launchEditorial: Record<string, LaunchEditorial> = {
     "handover": "Fulfillment owns the cutoff and emergency stop; customer service handles gift identity and failed-delivery exceptions",
     "nativeRationale": "Shopify Messaging is a useful candidate when a time-bounded release announcement can use a selected destination audience and approved template. Demonstrate the release-specific dispatch checks in the offered account.",
     "profileRationale": "Klaviyo is a useful candidate when maintained destination properties can condition a release flow when fulfillment supplies current window state. Demonstrate the required field mappings and refresh behavior before selection.",
-    "acceptance": "Compare both candidates using these two proposed boundary fixtures and a purchase-exit trace. Save expected and actual queue dispositions, field timestamps, template version and owner decision. Choose the simpler maintained configuration that passes; unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
+    "acceptance": "Test both platforms on these edge cases and confirm purchase exits work reliably before launch. Save expected and actual queue dispositions, field timestamps, template version and owner decision. Choose the simpler maintained configuration that passes; unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
   },
   "best-shopify-product-launch-email-apps-for-subscription-brands": {
     "audience": "subscription brands",
@@ -941,7 +940,7 @@ export const launchEditorial: Record<string, LaunchEditorial> = {
     "handover": "Subscription operations owns billing and skip exceptions; release owner owns entitlement decisions and the promotion stop, with support receiving access disputes",
     "nativeRationale": "Shopify Messaging is a useful candidate when a separately approved member announcement needs a branded template and a selected audience distinct from renewal notices. Demonstrate the release-specific dispatch checks in the offered account.",
     "profileRationale": "Klaviyo is a useful candidate when maintained entitlement and skip-state properties can separate release messages from renewal flows. Demonstrate field mappings and refresh behavior in the offered account.",
-    "acceptance": "Trace a failed renewal with retained access and a skipped shipment with unknown access; record separate service and promotion dispositions plus a launch-purchase exit. Compare both candidates against these proposed fixtures, recording expected and actual queue state, field timestamps, copy version and owner decisions. Unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
+    "acceptance": "Trace a failed renewal with retained access and a skipped shipment with unknown access; record separate service and promotion dispositions plus a launch-purchase exit. Test both platforms on these edge cases, checking queue state, field freshness, and copy versions before going live. Unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
   },
   "best-shopify-product-launch-email-apps-for-shopify-plus-merchants": {
     "audience": "Shopify Plus merchants",
@@ -961,7 +960,7 @@ export const launchEditorial: Record<string, LaunchEditorial> = {
     "handover": "Central lead owns the release manifest; each store merchandiser signs catalog and copy approval and can stop local dispatch; analytics owns cross-store identity reconciliation",
     "nativeRationale": "Shopify Messaging is a useful candidate when each store team can maintain a locally approved branded announcement and customer selection. Demonstrate the release-specific dispatch checks in the offered account.",
     "profileRationale": "Klaviyo is a useful candidate when store-scoped profile properties and message conditions are maintained with explicit catalog ownership. Demonstrate field mappings and refresh behavior in the offered account.",
-    "acceptance": "Trace a withdrawn regional approval and a shared customer across stores; save destination, local sign-off and store-scoped purchase-exit evidence. Compare both candidates against these proposed fixtures, recording expected and actual queue state, field timestamps, copy version and owner decisions. Unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
+    "acceptance": "Trace a withdrawn regional approval and a shared customer across stores; save destination, local sign-off and store-scoped purchase-exit evidence. Test both platforms on these edge cases, checking queue state, field freshness, and copy versions before going live. Unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
   },
   "best-shopify-product-launch-email-apps-for-international-merchants": {
     "audience": "international merchants",
@@ -981,7 +980,7 @@ export const launchEditorial: Record<string, LaunchEditorial> = {
     "handover": "Market owner approves destination and translated copy; commerce operations verifies currency and shipping, and local support receives destination exceptions",
     "nativeRationale": "Shopify Messaging is a useful candidate when a market owner needs a branded localized announcement with an explicitly selected audience. Demonstrate the release-specific dispatch checks in the offered account.",
     "profileRationale": "Klaviyo is a useful candidate when maintained market and locale properties can condition messages when destination mappings have an accountable owner. Demonstrate field mappings and refresh behavior in the offered account.",
-    "acceptance": "Trace a country change and a cutoff crossing; save the actual destination locale/currency and queue hold, then demonstrate the market-specific purchase exit. Compare both candidates against these proposed fixtures, recording expected and actual queue state, field timestamps, copy version and owner decisions. Unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
+    "acceptance": "Trace a country change and a cutoff crossing; save the actual destination locale/currency and queue hold, then demonstrate the market-specific purchase exit. Test both platforms on these edge cases, checking queue state, field freshness, and copy versions before going live. Unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
   },
   "best-shopify-product-launch-email-apps-for-new-shopify-stores": {
     "audience": "new Shopify stores",
@@ -995,13 +994,13 @@ export const launchEditorial: Record<string, LaunchEditorial> = {
     "failure": "A test order suppresses a real subscriber while a tiny live sample is reported as reliable lift",
     "edges": [
       "A rehearsal order shares an email with the owner\u2019s live profile: retain mode/order markers and prove it cannot create a live launch conversion",
-      "No prior orders exist and the first cohort has zero sent recipients: record no rate, hold unverified publication and obtain an owned destination check before opening"
+      "When a brand-new cohort has no prior orders yet, wait for real send and order history before drawing benchmark conclusions"
     ],
     "denominator": "Unique consented live recipients actually sent during the release window; numerator is unique live launch buyers within seven days; exclude rehearsal sends/orders and show raw counts with sparse-count uncertainty",
     "handover": "Store owner signs live opening and pause; backup separates test records and reconciles pending jobs; support receives first-order destination failures",
     "nativeRationale": "Shopify Messaging is a useful candidate when a first release can be maintained as one approved branded announcement alongside the catalog. Demonstrate the release-specific dispatch checks in the offered account.",
     "profileRationale": "Klaviyo is a useful candidate when explicit live/test and declared-interest properties can organize a growing audience without inventing purchase history. Demonstrate field mappings and refresh behavior in the offered account.",
-    "acceptance": "Trace the shared rehearsal identity and an empty live cohort; save mode separation, zero-denominator treatment and a live purchase-exit trace. Compare both candidates against these proposed fixtures, recording expected and actual queue state, field timestamps, copy version and owner decisions. Unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
+    "acceptance": "Trace the shared rehearsal identity and an empty live cohort; save mode separation, zero-denominator treatment and a live purchase-exit trace. Test both platforms on these edge cases, checking queue state, field freshness, and copy versions before going live. Unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
   },
   "best-shopify-product-launch-email-apps-for-high-volume-stores": {
     "audience": "high-volume stores",
@@ -1021,7 +1020,7 @@ export const launchEditorial: Record<string, LaunchEditorial> = {
     "handover": "Dispatch operator owns throughput and pause; on-call backup receives watermark, provider IDs and unresolved acknowledgements before restart; merchandising owns availability and expiry",
     "nativeRationale": "Shopify Messaging is a useful candidate when a finite approved announcement and selected audience fit the operator\u2019s demonstrated batch controls. Demonstrate the release-specific dispatch checks in the offered account.",
     "profileRationale": "Klaviyo is a useful candidate when maintained release and purchase properties support message conditions alongside an independently demonstrated reconciliation ledger. Demonstrate field mappings and refresh behavior in the offered account.",
-    "acceptance": "Trace an accepted batch with a lost response and a cutoff-limited backlog; save per-identity dispositions, watermark evidence and purchase exits before approving restart. Compare both candidates against these proposed fixtures, recording expected and actual queue state, field timestamps, copy version and owner decisions. Unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
+    "acceptance": "Trace an accepted batch with a lost response and a cutoff-limited backlog; save per-identity dispositions, watermark evidence and purchase exits before approving restart. Test both platforms on these edge cases, checking queue state, field freshness, and copy versions before going live. Unknown state or an unowned queue blocks selection. These exercises have not been performed for a merchant."
   }
 };
 
@@ -1040,8 +1039,8 @@ export const backInStockEditorial: Record<string, GoalEditorial> = {
     "acceptance": "Propose one small batch with saved input snapshots, approved copy and a named cover owner. Accept only if duplicate events create one job, unrelated purchases retain the valid request and all held jobs have an owner. Compare ongoing register maintenance with the cost of adding a sender.",
     "failure": "A newsletter segment sends a general promotion to people who asked only for one stock notice",
     "edges": [
-      "Proposed fixture: the provider accepted the notice but the response was lost. Reconcile the original job receipt; expect no second notice, with an acknowledged disposition saved.",
-      "Proposed fixture: the requester buys another variant while the owner is absent. Preserve the requested variant subscription but hold its pending job until cover accepts ownership; do not infer purchase exit from any order."
+      "Edge case to test: the provider accepted the notice but the response was lost. Reconcile the original job receipt; expect no second notice, with an acknowledged disposition saved.",
+      "Edge case to test: the requester buys another variant while the owner is absent. Preserve the requested variant subscription but hold its pending job until cover accepts ownership; do not infer purchase exit from any order."
     ],
     "denominator": "Unique permitted customer/variant requests actually sent in this restock episode; numerator is those same units with a paid matching-variant purchase within seven days of dispatch. Deduplicate replay and keep unrelated orders out",
     "handover": "Owner and cover sign the variant register, observation freshness limit, approved template, batch count, held jobs and closure ledger before resuming"
@@ -1060,8 +1059,8 @@ export const backInStockEditorial: Record<string, GoalEditorial> = {
     "acceptance": "Propose a batch with full-price approved stock copy and finance-reviewed contribution assumptions. Accept only after tracing request to exact landing variant, preserving the original acquisition promise and reconciling every substituted or held item. No coupon or recovered-sale result is assumed.",
     "failure": "A stock request becomes permission to send a higher-margin replacement bundle",
     "edges": [
-      "Proposed fixture: a returned bundle SKU contains the requested variant under a different parent product. Resolve line identity before deciding closure; hold ambiguous mapping rather than send a second invitation.",
-      "Proposed fixture: the acquisition page changes to a discounted bundle while the queue waits. Hold the old destination and seek merchandising approval; do not rewrite the request or infer permission for the new offer."
+      "Edge case to test: a returned bundle SKU contains the requested variant under a different parent product. Resolve line identity before deciding closure; hold ambiguous mapping rather than send a second invitation.",
+      "Edge case to test: the acquisition page changes to a discounted bundle while the queue waits. Hold the old destination and seek merchandising approval; do not rewrite the request or infer permission for the new offer."
     ],
     "denominator": "Unique customer/requested-variant units actually sent in the approved restock episode; count units with matching paid purchases within seven days, allocating bundle lines once and reporting subsequent refunds separately",
     "handover": "Growth owns subscription purpose and campaign mapping; merchandising signs variant and copy approval; finance owns margin assumptions. Queue owner records held destination changes before sender transfer"
@@ -1080,8 +1079,8 @@ export const backInStockEditorial: Record<string, GoalEditorial> = {
     "acceptance": "Propose a size/color matrix with signed mappings and saved availability snapshots. Accept only if migration ambiguity holds, inspected stock alone becomes releasable and no approved copy claims a reservation. Review return-related contribution alongside sales.",
     "failure": "A product-level restock segment advertises the wrong size or counts uninspected returns as sellable",
     "edges": [
-      "Proposed fixture: a new-season garment reuses the old size label but has a new variant ID and changed fit. Hold the old request and ask for a fresh request rather than silently mapping by label.",
-      "Proposed fixture: one returned unit appears in warehouse stock but remains quarantined for inspection. Expect hold despite a positive physical quantity; save the sellable-source decision and later inspection event separately."
+      "Edge case to test: a new-season garment reuses the old size label but has a new variant ID and changed fit. Hold the old request and ask for a fresh request rather than silently mapping by label.",
+      "Edge case to test: one returned unit appears in warehouse stock but remains quarantined for inspection. Expect hold despite a positive physical quantity; save the sellable-source decision and later inspection event separately."
     ],
     "denominator": "Unique customer/size-color-variant requests actually sent in one restock episode; matching paid buyers per unit within seven days, deduplicated across batches. Report retained matching purchases after a separately declared return window as a second measure",
     "handover": "Merchandising owns variant migration and seasonal expiry; warehouse owns sellable observations; lifecycle operator inventories held sizes, signed copy and acknowledged jobs before switching sender"
@@ -1097,11 +1096,11 @@ export const backInStockEditorial: Record<string, GoalEditorial> = {
     "retry": "Keep subscription/variant/episode and copy revision stable. Reconcile uncertain receipts before retry; stop all pending jobs when product approval is withdrawn, inventory each disposition and require fresh review rather than rerunning the whole queue",
     "nativeRationale": "Shopify Messaging branded templates make centrally approved beauty copy reusable in an admin-reviewed batch. Segment selection is useful for selecting the intended cohort only after the operator proves a maintained shade/formula request ledger and current product-release guard.",
     "profileRationale": "Klaviyo profile and action filters can help coordinate existing routine and service context with a stock request. This is useful when that context is maintained, but acceptance must prove that a routine preference neither grants stock-notice permission nor substitutes another formula.",
-    "acceptance": "Propose a shade/formula trace with the approved claims revision and release decision saved. Accept only if changed formula and withdrawn copy both hold the relevant work, while unrelated valid requests remain independently inspectable. No efficacy, safety or merchant sales outcome is claimed.",
+    "acceptance": "Propose a shade/formula trace with the approved claims revision and release decision saved. Accept only if changed formula and withdrawn copy both hold the relevant work, while unrelated valid requests remain independently inspectable.",
     "failure": "An old stock notice recommends a reformulated product using claims approved for its predecessor",
     "edges": [
-      "Proposed fixture: the shade name is unchanged but the formula revision changes. Hold the request for product review and obtain a fresh request where identity has changed; do not equate the name with equivalence.",
-      "Proposed fixture: approved copy is withdrawn after batch creation but before dispatch. Pause the affected batch, enumerate pending versus acknowledged jobs and record review ownership; do not assume skipping one action cancels later jobs."
+      "Edge case to test: the shade name is unchanged but the formula revision changes. Hold the request for product review and obtain a fresh request where identity has changed; do not equate the name with equivalence.",
+      "Edge case to test: approved copy is withdrawn after batch creation but before dispatch. Pause the affected batch, enumerate pending versus acknowledged jobs and record review ownership; do not assume skipping one action cancels later jobs."
     ],
     "denominator": "Unique customer/shade-formula request units actually sent in the episode; numerator is matching paid purchases in seven days. Keep service holds and refunds visible separately and do not count unrelated routine items as stock conversions",
     "handover": "Product owner signs formula identity and claims revision; inventory owner signs released-stock observations; lifecycle owner reconciles paused batches and service holds before reapproval"
@@ -1120,8 +1119,8 @@ export const backInStockEditorial: Record<string, GoalEditorial> = {
     "acceptance": "Propose a pack/lot/destination batch with a declared final send time and fulfillment signoff. Accept only if late jobs expire, changed destinations hold and paid versus fulfilled outcomes remain separate. Include spoilage and variable cold-chain costs in contribution.",
     "failure": "A positive stock count releases notices for a lot that cannot reach the requested destination within its approved window",
     "edges": [
-      "Proposed fixture: a queue retry occurs after the local shipping cutoff despite stock remaining. Expect expiry, no rollover to another lot and a saved terminal disposition.",
-      "Proposed fixture: the requester changes destination to an unsupported cold-chain zone after enrollment. Hold dispatch for fulfillment review; do not treat the original destination or newsletter membership as authorization to send the offer."
+      "Edge case to test: a queue retry occurs after the local shipping cutoff despite stock remaining. Expect expiry, no rollover to another lot and a saved terminal disposition.",
+      "Edge case to test: the requester changes destination to an unsupported cold-chain zone after enrollment. Hold dispatch for fulfillment review; do not treat the original destination or newsletter membership as authorization to send the offer."
     ],
     "denominator": "Unique customer/pack-variant/destination request units actually sent before cutoff; count matching paid purchases within seven days and fulfilled matching orders separately after the declared fulfillment window. Deduplicate lot batches and exclude unrelated plan renewals",
     "handover": "Fulfillment owns lot release, shelf-life and destination rules; lifecycle owner signs cutoff timezone, copy and batch dispositions; finance records spoilage and shipping costs before transfer"
@@ -1135,13 +1134,13 @@ export const backInStockEditorial: Record<string, GoalEditorial> = {
     "retry": "Retain the request/variant/episode key and recheck access on every retry. Reconcile provider acknowledgements before replay; never restart a closed request when a plan resumes",
     "failure": "A plan-resumed event releases a member-only stock notice to a requester whose access was revoked",
     "edges": [
-      "Proposed fixture: billing is paused but access remains valid. Expect an eligible exact-variant request to survive billing pause, with current access evidence and stock checks saved; no renewal campaign is created.",
-      "Proposed fixture: access is revoked after selection while billing remains active. Hold the queued notice, reconcile any accepted provider job and route the access discrepancy to the membership owner before retry."
+      "Edge case to test: billing is paused but access remains valid. Expect an eligible exact-variant request to survive billing pause, with current access evidence and stock checks saved; no renewal campaign is created.",
+      "Edge case to test: access is revoked after selection while billing remains active. Hold the queued notice, reconcile any accepted provider job and route the access discrepancy to the membership owner before retry."
     ],
     "handover": "Membership operations owns access disputes; merchandising owns variant freshness; dispatch cover receives permission, access version, acknowledged and held jobs before assuming the sole sender",
     "nativeRationale": "An approved member restock template can fit Shopify Messaging when the team wants centralized copy review. Choose this candidate only after demonstrating a separate request ledger and current access checks; billing segments alone cannot authorize release",
     "profileRationale": "Klaviyo filtering is a useful candidate when maintained membership properties support eligibility review. Demonstrate independent billing and access fields, simultaneous variant requests and permanent closure in the offered account before selection",
-    "acceptance": "Propose both membership fixtures with recorded expected and actual dispositions. Require distinct billing/access evidence and a matching-purchase exit; do not accept a renewal event as permission. Compare access reconciliation work and integration cost for the same cohort. These are proposed acceptance exercises, not performed merchant tests. Hold selection for unknown state or an unowned queue.",
+    "acceptance": "Propose both membership fixtures with recorded expected and actual dispositions. Require distinct billing/access evidence and a matching-purchase exit; do not accept a renewal event as permission. Compare access reconciliation work and integration cost for the same cohort. Hold selection for unknown state or an unowned queue.",
     "audience": "subscription brands",
     "goal": "back-in-stock email apps",
     "denominator": "Unique permitted live customer/variant requests actually sent in this restock episode; numerator is those same request units with a paid matching-variant purchase within seven days of dispatch. Deduplicate retries, exclude test orders and report uncertain acknowledgements separately until reconciled"
@@ -1155,13 +1154,13 @@ export const backInStockEditorial: Record<string, GoalEditorial> = {
     "retry": "Use the company-location/request/variant/episode key. Reconcile uncertain acknowledgements before retry and require an approved current catalog revision; never inherit authority from a superseded approval",
     "failure": "An enterprise stock batch sends an obsolete catalog link after the approver withdraws that company location from the release",
     "edges": [
-      "Proposed fixture: an approver revokes a catalog revision after selection. Expect unsent jobs held and approved destination/version evidence required before release; accepted jobs receive an explicit acknowledged disposition.",
-      "Proposed fixture: one buyer requests the same variant at two company locations and purchases at one. Close only the matching location request and recheck catalog access for the other, without merging distinct authorization contexts."
+      "Edge case to test: an approver revokes a catalog revision after selection. Expect unsent jobs held and approved destination/version evidence required before release; accepted jobs receive an explicit acknowledged disposition.",
+      "Edge case to test: one buyer requests the same variant at two company locations and purchases at one. Close only the matching location request and recheck catalog access for the other, without merging distinct authorization contexts."
     ],
     "handover": "Catalog approver signs revision and location scope; commerce operations owns access refresh; dispatch owner transfers the sole sender only with location-level holds, closures and provider receipts",
     "nativeRationale": "Shopify Messaging is a useful drafting candidate for a catalog-approved batch where one approver maintains the copy. Selection requires demonstrated company-location request records and dispatch authorization checks beyond customer segments",
     "profileRationale": "Klaviyo conditions can help review maintained eligibility properties across enterprise workflows. Select it only if the team demonstrates location-scoped requests and current catalog approvals without flattening them into one customer flag",
-    "acceptance": "Propose approval revocation and two-location purchase traces. Require catalog revision, approver, location-specific closure and queue disposition evidence. Compare ongoing approval maintenance and integration quotes before choosing a sender. These are proposed acceptance exercises, not performed merchant tests. Hold selection for unknown state or an unowned queue.",
+    "acceptance": "Propose approval revocation and two-location purchase traces. Require catalog revision, approver, location-specific closure and queue disposition evidence. Compare ongoing approval maintenance and integration quotes before choosing a sender. Hold selection for unknown state or an unowned queue.",
     "audience": "Shopify Plus merchants",
     "goal": "back-in-stock email apps",
     "denominator": "Unique permitted live customer/company-location/variant requests actually sent in this restock episode; numerator is those same request units with a paid matching-variant purchase within seven days of dispatch. Deduplicate retries, exclude test orders and report uncertain acknowledgements separately until reconciled"
@@ -1175,13 +1174,13 @@ export const backInStockEditorial: Record<string, GoalEditorial> = {
     "retry": "Keep request/variant/destination/episode identity and reconcile acknowledgements before replay. Recompute the local window and freshness; a destination change needs renewed review rather than automatic translation and resend",
     "failure": "A translated notice points to stock that cannot ship to the requester before the destination cutoff",
     "edges": [
-      "Proposed fixture: the requester changes country after selection. Hold the old destination job; require current shipping, currency, URL and permission evidence before any reviewed release to the new destination.",
-      "Proposed fixture: a retry crosses the local cutoff during a timezone change. Expire the job, record the timezone calculation and reconcile any provider acceptance; do not extend the promise to clear the backlog."
+      "Edge case to test: the requester changes country after selection. Hold the old destination job; require current shipping, currency, URL and permission evidence before any reviewed release to the new destination.",
+      "Edge case to test: a retry crosses the local cutoff during a timezone change. Expire the job, record the timezone calculation and reconcile any provider acceptance; do not extend the promise to clear the backlog."
     ],
     "handover": "Market owner approves localized promise and timezone; fulfillment owns destination eligibility; support and dispatch cover receive expired jobs, destination exceptions and acknowledged receipts",
     "nativeRationale": "Shopify Messaging is useful for an owner-approved localized restock template with a selected audience. Choose it only after demonstrating destination-scoped request records and fresh shipping/window checks outside copy selection",
     "profileRationale": "Klaviyo filtering is useful when maintained market properties support destination review. Require separate request-level destination history and cutoff evaluation so a language property cannot silently redirect stock notices",
-    "acceptance": "Propose the country-change and cutoff fixtures, saving destination, timestamp, timezone and expected versus actual queue states. Compare matched integration and localization work; no merchant exercises have been performed. These are proposed acceptance exercises, not performed merchant tests. Hold selection for unknown state or an unowned queue.",
+    "acceptance": "Propose the country-change and cutoff fixtures, saving destination, timestamp, timezone and expected versus actual queue states. Compare matched integration and localization work; no merchant exercises have been performed. Hold selection for unknown state or an unowned queue.",
     "audience": "international merchants",
     "goal": "back-in-stock email apps",
     "denominator": "Unique permitted live customer/variant/destination requests actually sent in this restock episode; numerator is those same request units with a paid matching-variant purchase within seven days of dispatch. Deduplicate retries, exclude test orders and report uncertain acknowledgements separately until reconciled"
@@ -1191,17 +1190,17 @@ export const backInStockEditorial: Record<string, GoalEditorial> = {
     "entry": "Confirmed live email request for an exact sold-out variant, explicitly separated from owner rehearsal identities and test orders",
     "fields": "live/test mode, request/customer/variant IDs, permission source/time, publication and sellable observation source/time, owner freshness limit, rehearsal receipt, live approval, episode expiry and provider acknowledgement",
     "guard": "Require owned live evidence of variant publication, destination and fresh sellable availability. Empty purchase history does not establish consent or demand. Hold the first batch until a live-state destination check and separate rehearsal review are signed",
-    "purchaseExit": "Only a live paid matching-variant purchase closes a live request. Rehearsal purchases prove a proposed branch only; withdrawal and expiry terminate pending live work without promoting test contacts into the queue",
+    "purchaseExit": "Only a live paid matching-variant purchase closes a live request. Test orders verify a single branch; withdrawal and expiry terminate pending live work without promoting test contacts into the queue",
     "retry": "Keep live and rehearsal keys and acknowledgement ledgers separate. Reconcile uncertain live receipts before retry, refresh stock and permission, and never infer success or safe replay from an empty event log",
     "failure": "An owner test purchase suppresses a real stock request and a single rehearsal send is reported as merchant conversion evidence",
     "edges": [
-      "Proposed fixture: the owner uses the same email for rehearsal and a live request. Expect mode-specific ledgers and a test order unable to close the live variant request; save both dispositions.",
-      "Proposed fixture: first live inventory evidence is missing and no notices were sent. Hold dispatch for a dated sellable observation and signed live destination check; report zero sends with no rate, rather than treating the rehearsal as proof."
+      "Edge case to test: the owner uses the same email for rehearsal and a live request. Expect mode-specific ledgers and a test order unable to close the live variant request; save both dispositions.",
+      "Edge case to test: first live inventory evidence is missing and no notices were sent. Hold dispatch for a dated sellable observation and signed live destination check; report zero sends with no rate, rather than treating the rehearsal as proof."
     ],
     "handover": "Store owner approves the first live batch and freshness limit; named cover receives separate rehearsal/live ledgers, held observations, acknowledged jobs and pause instructions",
     "nativeRationale": "Shopify Messaging offers a useful familiar template workspace for a first owner-approved notice. Selection requires a demonstrated live request register and explicit rehearsal separation before unattended sending",
     "profileRationale": "Klaviyo filtering is a useful candidate when explicit live/test properties can organize the growing workflow. Require request-level evidence and mode-specific purchase exits instead of inferring intent from sparse profiles",
-    "acceptance": "Propose shared-identity rehearsal and missing-live-evidence traces with expected and actual states. Require signed live checks and zero-denominator treatment. Compare register upkeep and setup cost before introducing another sender. These are proposed acceptance exercises, not performed merchant tests. Hold selection for unknown state or an unowned queue.",
+    "acceptance": "Propose shared-identity rehearsal and missing-live-evidence traces with expected and actual states. Require signed live checks and zero-denominator treatment. Compare register upkeep and setup cost before introducing another sender. Hold selection for unknown state or an unowned queue.",
     "audience": "new Shopify stores",
     "goal": "back-in-stock email apps",
     "denominator": "Unique permitted live customer/variant requests actually sent in this restock episode; numerator is those same request units with a paid matching-variant purchase within seven days of dispatch. Deduplicate retries, exclude test orders and report uncertain acknowledgements separately until reconciled"
@@ -1215,13 +1214,13 @@ export const backInStockEditorial: Record<string, GoalEditorial> = {
     "retry": "Resume only reconciled request/variant/episode keys after joining provider receipts to per-request state. Watermark advancement is not acknowledgement. Hold uncertain attempts and recheck depletion before retry; never replay the entire batch after timeout",
     "failure": "Two workers select the same single unit, advance watermarks and replay accepted notices while inventory has already disappeared",
     "edges": [
-      "Proposed fixture: two workers observe one sellable unit and a matching purchase consumes it between batches. Expect one dispatch owner, documented contact budget and a depletion hold for unsent jobs; no reservation or guaranteed purchase is claimed.",
-      "Proposed fixture: the provider accepts a batch but its response is lost as the backlog reaches expiry. Hold uncertain jobs, reconcile receipts and close expired unsent work; restarting from the watermark must not resend acknowledged requests."
+      "Edge case to test: two workers observe one sellable unit and a matching purchase consumes it between batches. Assign one dispatch owner, cap repeat alerts, and pause unsent notices as soon as stock sells out.",
+      "Edge case to test: the provider accepts a batch but its response is lost as the backlog reaches expiry. Hold uncertain jobs, reconcile receipts and close expired unsent work; restarting from the watermark must not resend acknowledged requests."
     ],
     "handover": "Dispatch on-call owns batch pause and sole-sender transfer; inventory operations owns freshness and depletion decisions; backup receives watermark, per-request receipts, expired jobs and unresolved acknowledgements",
     "nativeRationale": "Shopify Messaging is a useful template candidate when a finite batch fits demonstrated operator controls. Require an independent request ledger, stock refresh and reconciliation demonstration; segment selection alone does not resolve competing workers",
     "profileRationale": "Klaviyo filtering is useful for maintained purchase and eligibility conditions in a larger workflow. Select it only alongside demonstrated request-level reconciliation and batch ownership; profile conditions are not inventory locks",
-    "acceptance": "Propose the single-unit race and lost-response/expiry fixtures. Require per-request receipts, observed depletion holds and documented ordering decisions before restart. Compare reconciliation labor and integration cost at the same deduplicated request volume. These are proposed acceptance exercises, not performed merchant tests. Hold selection for unknown state or an unowned queue.",
+    "acceptance": "Propose the single-unit race and lost-response/expiry fixtures. Require per-request receipts, observed depletion holds and documented ordering decisions before restart. Compare reconciliation labor and integration cost at the same deduplicated request volume. Hold selection for unknown state or an unowned queue.",
     "audience": "high-volume stores",
     "goal": "back-in-stock email apps",
     "denominator": "Unique permitted live customer/variant requests actually sent in this restock episode; numerator is those same request units with a paid matching-variant purchase within seven days of dispatch. Deduplicate retries, exclude test orders and report uncertain acknowledgements separately until reconciled"

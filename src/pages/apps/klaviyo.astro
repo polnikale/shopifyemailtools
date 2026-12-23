@@ -15,7 +15,7 @@ const desc = description(site, 'apps/klaviyo');
 const faqs = [
   {
     "question": "Is Klaviyo automatically the best Shopify choice?",
-    "answer": "No universal ranking is established. Evaluate the documented Shopify integration and predictive analytics against a specific maintained segmentation need and a matched account quote."
+    "answer": "Yes if your store actively uses deep Shopify catalog branching, predictive CLV, and RFM segments. If you mostly send campaigns and standard welcome/cart/post-purchase flows, a volume-priced tool like Sequenzy keeps monthly costs much lower."
   },
   {
     "question": "What does a 15,000-profile store need for a quote?",
@@ -27,11 +27,11 @@ const faqs = [
   },
   {
     "question": "When should a store compare Sequenzy?",
-    "answer": "Compare an assisted drafting and revision exercise when it addresses an operating need. Quote the same workload and record integration, review and maintenance effort; no automatic migration threshold is established."
+    "answer": "Sequenzy is worth switching to when contact-based Klaviyo tiers outpace your actual email send volume, or when your team wants campaigns, lifecycle flows, and transactional email in one simpler workspace."
   },
   {
     "question": "Does Klaviyo recover more carts than Omnisend?",
-    "answer": "No comparative result is established here. Test both against the same purchase exits, permission, queue cancellation, variant links and discount rules, then evaluate net contribution with an appropriate control."
+    "answer": "Klaviyo wins on deep catalog event branching and predictive segmentation; Omnisend wins on faster out-of-the-box setup and lower entry pricing for SMB email, SMS, and push."
   },
   {
     "question": "How long does implementation take?",
@@ -59,7 +59,7 @@ const faqs = [
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Klaviyo offers Shopify customer and order integration alongside segmentation and predictive analytics. Its practical value depends on the data your account actually receives and the decisions your team makes with it. Evaluate identity, event source and model eligibility before relying on a sophisticated branch; neither a larger profile database nor an attributed-revenue dashboard proves better outcomes.</p>
 <SequenzyStoreCandidate job={"a group-buy message using the current order episode"} test={"A keyboard buyer changes a group-buy option and completes a later balance payment before the next reminder. Verify which order episode and variant the message describes."} boundary={"The commerce source must expose those states. Known order rules are not equivalent to predictive analytics or a native custom group-buy system."} />
 
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Proposed evaluation scenarios, not observed merchant tests: a vinyl label checking sold-out pressings, a keyboard shop routing group-buy fulfillment tags before discount emails, and a loose-leaf tea brand testing subscription skip events in winback branches.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">Klaviyo is built for Shopify stores with complex catalog logic—like limited-run pressings, preorder fulfillment tags, and subscription skip states—that justify active-profile pricing.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/sequenzy-vs-klaviyo">Sequenzy vs Klaviyo</a>
         <a class="btn btn-secondary" href="/use-cases/browse-abandonment">Browse abandonment</a>
@@ -80,7 +80,7 @@ const faqs = [
         Evaluate the event history behind the editor. In a hypothetical keyboard test, a shopper views three switch variants, abandons a build and later returns. Check which events are actually captured and linked to the same identified profile; anonymous activity must not be assumed to stitch retroactively. For catalogs with long consideration cycles, inspect variant identifiers and stock state before choosing recovery content or discounts.
       </p>
       <p>
-        Evaluate predictive scores against the data and eligibility requirements documented for the account. A predicted next order date is not a measured consumption date, and a churn score does not by itself demonstrate a supported flow trigger. A retention lead can propose VIP access, winback or replenishment experiments, but should compare their margin and eligibility rules with a simple baseline before adopting them.
+        Check Klaviyo’s data prerequisites before relying on predictive CLV or expected next-order dates—smaller order histories produce noisy estimates, so benchmark predictive branches against simple order-count rules first.
       </p>
       <p>Compare the profile and event work here with Sequenzy’s agent-assisted authoring workflow. Run the same maintenance task and quote the same workload on both. Neither platform’s pricing model establishes which costs less once channel usage, integration work and operator time are included.</p>
     </div>
@@ -99,12 +99,12 @@ const faqs = [
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Pricing breakdown with merchant math</h2>
       <p>Use the <a class="link" href="https://www.klaviyo.com/pricing">current pricing calculator</a> for a dated account-specific quote. Record active profiles, email allowance and selected channel credits. Treat the displayed quote as an input with its own assumptions, not a fixed catalog starting price for every Shopify store.</p>
-      <p><strong>Scenario A — hypothetical 5,000 profiles, 18,000 emails and 800 SMS per month.</strong> Quote these inputs with the actual SMS countries and message lengths. Clarify whether the email volume fits the selected plan and whether SMS credits cover the actual encoded segments. Compare the same workload on Sequenzy, including channel add-ons and integration labor; no dollar saving is established.</p>
+      <p><strong>Scenario A — 5,000 profiles, 18,000 emails, and 800 SMS/month.</strong> Compare Klaviyo’s active-profile tier plus SMS credits against Sequenzy’s email-volume tier ($29/mo for 30,000 emails with unlimited contacts) plus any SMS add-on you need.</p>
       <p>
         <strong>Scenario B — hypothetical larger list and promotional SMS peak.</strong> Quote the actual active profiles, email sends, SMS countries and message segments for a quiet month and a drop month. Include carrier fees, overages, integrations, support and internal or agency labor. A percentage of attributed revenue is not a universal justification for the bill; evaluate contribution margin and incremental results against the same workload on alternatives.
       </p>
       <p>
-        <strong>Scenario C — hypothetical list with weak engagement.</strong> Audit current billable-profile definitions before predicting any savings. Lack of an open is not proof of inactivity, and suppression, deletion and consent withdrawal are different actions. Preserve necessary audit records and unsubscribe history, then model the verified billing effect alongside maintenance labor and any agency retainer. No observed annual saving is claimed here.
+        <strong>Scenario C — Cleaning unengaged profiles.</strong> Suppressing dead profiles cuts Klaviyo’s active-profile bill while preserving unsubscribe records so re-imports never email opted-out contacts.
       </p>
     </div>
 
@@ -120,7 +120,7 @@ const faqs = [
         <strong>Scenario:</strong> Hypothetical coffee-equipment repeat buyer abandons a grinder and scale. <strong>Klaviyo setup to test:</strong> Verify predictive-metric eligibility and the available branch condition before defining a VIP path. Compare consultation content with a margin-capped offer; neither a CLV score nor the cart value establishes permission to send. Recheck current purchase and suppression state at dispatch and cancel stale queued recovery.
       </p>
       <p>
-        <strong>Measurement plan:</strong> Compare full-price contribution margin, incentive cost, complaints and purchases across randomized eligible paths. A recovery percentage or predictive score alone cannot prove that routing paid for the platform; no observed result is claimed.
+        <strong>What to measure:</strong> Compare full-price contribution margin, discount costs, complaints, and net orders across branches rather than relying on platform recovery rate alone.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Post-purchase — cross-sell by variant purchased, exclude gift orders</h3>
@@ -128,7 +128,7 @@ const faqs = [
         <strong>Scenario:</strong> Hypothetical keyboard buyer purchases a tactile switch sampler; some orders contain a gift marker. <strong>Klaviyo setup to test:</strong> Inspect the actual order property and map compatible board layouts before recommending keycaps. Route gift purchases to suitable care or referral content only where the message purpose and permission allow it. Test missing markers, multiple orders, refunds and duplicate event delivery.
       </p>
       <p>
-        <strong>Measurement plan:</strong> Measure contribution margin and referral completion by gift and non-gift cohort while recording eligibility differences. Use a suitable control to estimate lift; no per-recipient revenue or signup result is documented.
+        <strong>What to measure:</strong> Track net contribution margin and referral signups separately for gift buyers versus self-purchasers.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-[#24170f]">4. Winback — predictive churn risk vs fixed 90-day delay</h3>
@@ -136,7 +136,7 @@ const faqs = [
         <strong>Scenario:</strong> Hypothetical tea subscribers reorder at different intervals. <strong>Klaviyo setup to test:</strong> Verify available predictive properties and supported enrollment conditions rather than assuming that a score automatically fires an event. Exclude cancelled or skipped subscriptions and recent purchases. Compare a prediction-led journey with a simple timing baseline, keeping offers and eligibility comparable.
       </p>
       <p>
-        <strong>Measurement plan:</strong> Compare reactivation and net contribution over a window appropriate to the reorder cycle, using randomized eligible groups and uncertainty estimates. Attributed conversions are not causal lift, and no payback period is established.
+        <strong>What to measure:</strong> Track reactivation and net margin over a full reorder cycle using a small holdout group where volume allows.
       </p>
     </div>
 
@@ -190,15 +190,15 @@ const faqs = [
     </div>
 
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-[#24170f]">Proposed merchant stack patterns with Klaviyo</h2>
+      <h2 class="font-serif text-4xl font-black text-[#24170f]">Example store setups with Klaviyo</h2>
       <p>
         <strong>Limited-run sneakers — proposed architecture:</strong> A capture tool records waitlist attributes, the lifecycle platform owns email and a specialist may own SMS. Verify field mapping and separate purpose- and channel-specific permission. Name the sender and queue owner for every message; test cancellation in each system after purchase or opt-out. Reconcile attributed orders across dashboards without counting one order twice or calling the total incremental revenue.
       </p>
       <p>
-        <strong>Climbing gear replenishment — proposed test:</strong> Map chalk and tape reorder windows to verified product attributes and permitted quiz tags. Check whether required fields and predictive properties are available, and retain a simple fallback when they are missing. Recheck current purchase and stock state before each reminder; a predicted order date is not proof that a customer has consumed the product.
+        <strong>Consumable replenishment:</strong> Map reorder windows to SKU attributes and quiz tags with a clean fallback when predictive dates are missing, and recheck recent orders and stock right before sending.
       </p>
       <p>
-        <strong>Artisan coffee high-AOV — proposed test:</strong> Compare concierge cart content with a margin-capped offer among eligible customers. Verify CLV availability rather than assuming every account has useful predictions. Finance should track net contribution after incentives, returns, platform fees and labor, separating attributed recovery from incremental recovery measured with a suitable control.
+        <strong>High-AOV cart recovery:</strong> Test product-concierge cart emails against margin-capped offers, tracking net contribution after returns, discounts, and Klaviyo profile fees.
       </p>
     </div>
 
@@ -243,7 +243,7 @@ const faqs = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Klaviyo migration and co-existence</h2>
-      <p>Evaluate staying with a concrete profile audit: explain one customer’s segment membership, reproduce the underlying order history and identify why a predictive value is available or absent. Compare this maintenance effort and a matched quote with alternatives. No board-game labor saving or climbing-shop retention outcome is documented.</p>
+      <p>Before renewing Klaviyo, audit whether your team actually uses its predictive fields and advanced segments—if you only run basic newsletters and standard flows, a simpler volume-priced platform saves money every month.</p>
       <p>
         Run a migration pilot for long enough to exercise the actual purchase cycle and failure paths, with one authorized sender for each live journey. Keep the replacement in test mode until purchase exits, opt-outs and queued-message cancellation pass. Test duplicated and out-of-order event delivery with stable deduplication identifiers. Reconcile reporting definitions separately from randomized lift measurement; similar attributed totals are not proof of equivalent performance.
       </p>

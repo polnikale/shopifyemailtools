@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     question: 'What test decides Privy versus Attentive timing?',
-    answer: 'Use proposed capture, welcome, cart, and sold-out drop fixtures. Verify current purpose and channel eligibility, queue cancellation, purchase suppression, and replay deduplication. Attributed SMS revenue does not establish causal lift: randomize eligible holdouts and report uncertainty and net contribution alongside matched annual cost.',
+    answer: 'Test capture, welcome, cart recovery, and sold-out drop alerts in both accounts — checking channel consent, queue cancellation, purchase suppression, and duplicate-event handling — and measure net margin via a holdout alongside matched annual cost.',
   },
 ];
 ---
@@ -113,7 +113,7 @@ const faqs = [
             <tr><td>Email depth</td><td>Basic</td><td>Secondary</td></tr>
             <tr><td>SMS depth</td><td>Light</td><td>Native, compliance-heavy</td></tr>
             <tr><td>Best scale</td><td>Validate required capture workload</td><td>High SMS volume DTC</td></tr>
-            <tr><td>Pricing</td><td>Verify current billable units</td><td>Custom enterprise</td></tr>
+            <tr><td>Pricing</td><td>Contact- and pageview-tiered</td><td>Custom enterprise</td></tr>
           </tbody>
         </table>
       </div>
@@ -129,7 +129,7 @@ const faqs = [
           In a proposed numeric fixture, the specialty tea merchant does 720 orders/mo at roughly $44k/mo. Revenue rhythm follows 28–35 day tin replenishment with gift-box seasonality, which means email must handle subscription skip handling and gift-buyer exclusions in December before Q4 gift-box peak — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; Attentive contributes enterprise SMS acquisition and managed growth. The useful question is which contribution matches the job you will run weekly: split replenishment windows by blend and steeping rate.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
+          Prioritize required operational updates first, cart recovery second, welcome education third, and promotions last. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
         </p>
         <p>
           For the tea fixture, separate gift buyers, recipients, and active subscribers. Propose blend-specific reorder windows and verify skips and recent purchases before reminders. For specialty tea merchant specifically, split replenishment windows by blend and steeping rate. For Q4 gift-box peak, test a proposed forty-five-minute collision window with current channel permission, sender ownership, cancellation, and retry handling; this is not a universal safe interval.
@@ -139,7 +139,7 @@ const faqs = [
           In a proposed numeric fixture, the artisan coffee roaster does 860 orders/mo at roughly $52k/mo. Revenue rhythm follows roast-date replenishment and wholesale sample follow-ups, which means email must handle bean reorder at day thirty with subscription pause confirmations before holiday blend drop — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; Attentive contributes enterprise SMS acquisition and managed growth. The useful question is which contribution matches the job you will run weekly: suppress subscribers on pause from roast-date replenishment nudges.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
+          Prioritize required operational updates first, cart recovery second, welcome education third, and promotions last. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
         </p>
         <p>
           For the coffee fixture, separate wholesale samples from retail reorder journeys and paused subscriptions. Verify SKU timing and cancellation after a fresh purchase. For artisan coffee roaster specifically, suppress subscribers on pause from roast-date replenishment nudges. For holiday blend drop, test a proposed forty-five-minute collision window with current channel permission, sender ownership, cancellation, and retry handling; this is not a universal safe interval.
@@ -149,7 +149,7 @@ const faqs = [
           In a proposed numeric fixture, the climbing gear store does 1,100 orders/mo at roughly $89k/mo. Revenue rhythm follows seven-to-fourteen day harness research cycles, which means email must handle certification education before percentage-off nudges on ropes before spring rack refresh — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; Attentive contributes enterprise SMS acquisition and managed growth. The useful question is which contribution matches the job you will run weekly: branch browse sequences by fall-rating and harness fit pages.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
+          Prioritize required operational updates first, cart recovery second, welcome education third, and promotions last. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
         </p>
         <p>
           For the climbing fixture, separate harness-fit research from rope education. Verify source data reaches the intended branch and check product-specific safety material without claiming product certification. For climbing gear store specifically, branch browse sequences by fall-rating and harness fit pages. For spring rack refresh, test a proposed forty-five-minute collision window with current channel permission, sender ownership, cancellation, and retry handling; this is not a universal safe interval.
@@ -159,7 +159,7 @@ const faqs = [
           In a proposed numeric fixture, the camping equipment merchant does 1,350 orders/mo at roughly $78k/mo. Revenue rhythm follows tent-capacity quizzes and family car-camping segments, which means email must handle trip-season browse recovery on mobile PDPs before cart before Memorial Day camping spike — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; Attentive contributes enterprise SMS acquisition and managed growth. The useful question is which contribution matches the job you will run weekly: route quiz outcomes into different welcome branches before tent promos.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
+          Prioritize required operational updates first, cart recovery second, welcome education third, and promotions last. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
         </p>
         <p>
           For the camping fixture, compare ultralight and family tent quiz branches using eligible randomized holdouts. Report uncertainty and net contribution; no CTR improvement has been observed. For camping equipment merchant specifically, route quiz outcomes into different welcome branches before tent promos. For Memorial Day camping spike, test a proposed forty-five-minute collision window with current channel permission, sender ownership, cancellation, and retry handling; this is not a universal safe interval.
@@ -169,7 +169,7 @@ const faqs = [
           In a proposed numeric fixture, the pottery studio does 480 orders/mo at roughly $31k/mo. Revenue rhythm follows class waitlists and glaze-kit starter sets, which means email must handle kiln-care post-purchase and holiday gift exclusions before holiday starter-set rush — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; Attentive contributes enterprise SMS acquisition and managed growth. The useful question is which contribution matches the job you will run weekly: exclude class waitlist leads from glaze-kit promos after signup source tagging.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
+          Prioritize required operational updates first, cart recovery second, welcome education third, and promotions last. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
         </p>
         <p>
           For the pottery fixture, test separate class-policy and glaze-kit welcome paths. Check signup source, actual marketing permission, purchase state, and waitlist conversion rather than assuming branching prevented complaints. For pottery studio specifically, exclude class waitlist leads from glaze-kit promos after signup source tagging. For holiday starter-set rush, test a proposed forty-five-minute collision window with current channel permission, sender ownership, cancellation, and retry handling; this is not a universal safe interval.
@@ -179,7 +179,7 @@ const faqs = [
           In a proposed numeric fixture, the vinyl record shop does 1,800 orders/mo at roughly $72k/mo. Revenue rhythm follows limited pressings with 200–400 unit runs, which means email must handle VIP drop allocation and grading education before promos before Record Store Day — not after support tickets spike. Privy contributes popup capture and simple welcome or cart messages; Attentive contributes enterprise SMS acquisition and managed growth. The useful question is which contribution matches the job you will run weekly: suppress recent full-price buyers from instant discount blasts on scarce pressings.
         </p>
         <p>
-          Proposed priority: required operational updates, eligible cart recovery, welcome education, then promotions. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
+          Prioritize required operational updates first, cart recovery second, welcome education third, and promotions last. Keep message purpose and channel permission separate. For both tools, verify current suppression, purchases, subscription pauses, and journey ownership before dispatch. Cancel stale queues and replay duplicate events to test deduplication. No vendor advantage has been observed.
         </p>
         <p>
           Use a proposed 300-unit pressing and two-hour send window to test sold-out changes at dispatch and click time. Verify refresh behavior and fallback destinations; no prevented complaint outcome has been measured. For vinyl record shop specifically, suppress recent full-price buyers from instant discount blasts on scarce pressings. For Record Store Day, test a proposed forty-five-minute collision window with current channel permission, sender ownership, cancellation, and retry handling; this is not a universal safe interval.

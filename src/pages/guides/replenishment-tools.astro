@@ -41,11 +41,11 @@ const faqs = [
   </div></section>
   <section class="container pb-12"><div class="prose-shopify ledger-card">
     <h2 class="font-serif text-3xl font-black">Build the timing dataset</h2>
-    <p>Collect fulfilled purchase dates, quantities, family identifiers and subsequent orders for the same family. Separate subscriptions, cancellations, refunds, gifts where known and bundles that distort units. Inspect repeat intervals and the observation window: customers who have not yet reordered are not proof that the median repeat buyer represents everyone. A family with sparse repeat history needs a cautious proposed pilot, not a claimed optimal consumption interval. Document data gaps before choosing a timing feature.</p>
+    <p>Pull fulfilled order dates, quantities, SKU families, and repeat orders first, separating subscriptions, refunds, gifts, and multi-item bundles so sparse or skewed repeat history does not lock your reminders into the wrong interval.</p>
   </div></section>
   <section class="container pb-12"><div class="prose-shopify ledger-card">
     <h2 class="font-serif text-3xl font-black">Translate consumption into eligibility</h2>
-    <p>A proposed tea reminder can use pack size and prior quantity to distinguish a sample from a bulk purchase, while allowing the customer to say they still have stock. A skincare bundle needs a choice of which component is running out rather than a blanket rebuy prompt. These are proposed designs, not observed outcomes. Reset timing after a relevant family purchase; an unrelated accessory order should not automatically reset the consumable clock. Handle substitutions and partial refunds explicitly.</p>
+    <p>Adjust timing by pack size and quantity (for example, distinguishing a tea sample from a bulk tin) and let shoppers snooze reminders if they still have stock. Reset the timer only when the customer reorders that consumable family, not when they buy an unrelated accessory.</p>
   </div></section>
   <section class="container pb-12"><div class="prose-shopify ledger-card">
     <h2 class="font-serif text-3xl font-black">Require a workflow demonstration from each candidate</h2>
@@ -56,12 +56,12 @@ const faqs = [
     <p>Test active, paused, skipped and cancelled subscription states using the actual subscription connector. A skip is not automatically an invitation to send a separate buy-now offer. Route payment recovery to its existing owner. Decide what a late delivery or open product complaint does to the reminder and who resolves it. If the email tool cannot see a necessary state, choose a reliable upstream gate or defer that audience rather than promising native awareness.</p>
   </div></section>
   <section class="container pb-12"><div class="prose-shopify ledger-card">
-    <h2 class="font-serif text-3xl font-black">Design a proposed pilot around the purchase cycle</h2>
+    <h2 class="font-serif text-3xl font-black">Test replenishment timing around your purchase cycle</h2>
     <p>Choose one family and one timing question. Assign eligible customers to treatment and a persistent no-reminder control where feasible, using the same eligibility and observation window. Keep incentives and channel additions separate from the first timing test. Observe long enough to include the plausible reorder cycle and returns; thirty days is not universally sufficient. Track assignment, sends, family orders, net contribution, opt-outs and support issues. Record uncertainty if the sample is too small to distinguish a useful effect.</p>
   </div></section>
   <section class="container pb-12"><div class="prose-shopify ledger-card">
     <h2 class="font-serif text-3xl font-black">Measure profit without double counting natural reorders</h2>
-    <p>Compare repeat purchase and contribution per assigned eligible customer, including the control group. Deduct discounts, returns and relevant variable costs consistently. Report total sample sizes and the decision window. Platform attribution can describe interactions but is not the same as a causal lift estimate. A coupon variant may shift order timing or discount an order that would have happened anyway. Inspect later periods before claiming it created durable repeat demand.</p>
+    <p>Compare repeat orders and contribution margin per customer against a small holdout group after subtracting discounts, returns, and variable costs—watching later periods to make sure coupons are creating new demand rather than discounting orders that would have happened anyway.</p>
   </div></section>
   <section class="container pb-12"><div class="prose-shopify ledger-card">
     <h2 class="font-serif text-3xl font-black">Procurement evidence and operational handoff</h2>

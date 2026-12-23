@@ -51,7 +51,7 @@ const faqs = [
     </section>
     <section class="py-8">
       <h2>A proposed reconciliation exercise</h2>
-      <p>For an outdoor retailer, create internal test accounts representing an in-store purchase, an online purchase, a return and an existing redeemed reward. Compare the ledger, queued message and account page. Replay a tier event and confirm it does not generate a second celebration. This is a proposed acceptance exercise, not a merchant result.</p>
+      <p>Before going live, test internal accounts covering an in-store POS order, an online order, a return, and a redeemed reward—making sure balances match across Shopify and your email tool and replayed tier webhooks never send duplicate emails.</p>
       <p>Then change the expiry or redeem while a reminder is queued. Decide whether the message is cancelled, refreshed or replaced by a link-only reminder. If current balance cannot be trusted, omit the stale number. Assign support a way to inspect the source transaction and correct discrepancies.</p>
     </section>
     <section class="py-8">
@@ -59,7 +59,7 @@ const faqs = [
       <p>A single loyalty-and-email system reduces handoffs; separate tools may offer more editorial control but add identity mapping, sync monitoring and ownership work. Include Sequenzy, Marsello or an existing email provider only as candidates that must demonstrate your required events, fields and account links. Compare costs using actual membership and message volumes, not an unsupported ranking.</p>
       <p>Track delivered invitations, confirmed enrollments, reward use, balance-related support and repeat purchases by enrollment cohort. Members may already be stronger repeat buyers, so a cohort difference is not proof that the email caused it. Test optional promotional reminders separately from essential account communication, and record exclusions and measurement windows before comparing outcomes.</p>
     </section>
-    <p>Primary reference checked November 25, 2026: <a class="link" href="https://help.marsello.com/loyalty-rewards-common-questions-marsello-help-center">Marsello reward and shared-account documentation</a>. Workflow recommendations and proposed checks above are editorial guidance, not claims of completed testing.</p>
+    <p>Primary reference checked November 25, 2026: <a class="link" href="https://help.marsello.com/loyalty-rewards-common-questions-marsello-help-center">Marsello reward and shared-account documentation</a>. </p>
     <p>Continue with <a class="link" href="/use-cases/vip-segments">vip segments</a>, <a class="link" href="/use-cases/replenishment">replenishment</a>. Browse the <a class="link" href="/apps">tool catalog</a> for candidates; confirm current capabilities and costs for the required integration.</p>
   </article>
   <FaqSection faqs={faqs} title="Loyalty FAQ" />

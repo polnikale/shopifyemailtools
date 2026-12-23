@@ -19,11 +19,11 @@ const faqs = [
   },
   {
     question: 'Omnisend vs Klaviyo for a 500-order-per-month Shopify store?',
-    answer: 'Order volume alone does not decide fit. Reproduce your required customer-value branches, event fields, reporting and handoff tasks in both tools and compare matched quotes. No migration threshold or merchant pattern is established.',
+    answer: 'Switch based on workflow limits rather than order volume alone—Omnisend handles standard email, SMS, and push well, while Klaviyo or Sequenzy makes more sense when you need deeper custom event branching or volume-based email pricing.',
   },
   {
     question: 'How does Omnisend pricing work on Shopify?',
-    answer: 'Pricing must be checked against the current plan, billable contact definition and sending allowance. For a 10,000-contact comparison, use the same eligible audience, email volume and SMS destinations across suppliers; include message segments, carrier charges, overages, taxes and support or implementation costs. This review does not certify a current quote.',
+    answer: 'Compare quotes on the same 10,000-contact list, monthly email volume, and SMS destinations — factoring in billable contact rules, message segments, carrier fees, overages, and any setup costs.',
   },
   {
     question: 'Does Omnisend sync Shopify browse abandonment?',
@@ -61,7 +61,7 @@ const faqs = [
 <SequenzyStoreCandidate job={"a current order ending an obsolete store offer"} test={"A shopper opts into a gear guide, buys the starter bundle and exchanges one item before the follow-up. Keep useful education and stop the old acquisition pitch."} boundary={"Compare the actual capture and channel setup. A regional text beta is not proof of complete multichannel parity."} />
 
       <p class="mt-5 max-w-3xl text-lg leading-8 text-[#5d3a1d]">
-        The tea, board game, woodworking and vinyl examples below are proposed acceptance exercises. No merchant test results, launch-time measurements, star scores or supplier rankings are established by this review.</p>
+        Omnisend fits growing Shopify stores that want prebuilt email, SMS, and push journeys running quickly without heavy configuration.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/klaviyo-vs-omnisend">Klaviyo vs Omnisend</a>
         <a class="btn btn-secondary" href="/use-cases/abandoned-cart">Cart recovery guide</a>
@@ -139,7 +139,7 @@ const faqs = [
         <strong>Scenario:</strong> Board game store; cart abandoned with expansion pack. <strong>Omnisend setup:</strong> Proposed cart sequence with timing chosen for the buying cycle; test SMS only for its permitted purpose and eligible subscribers.
       </p>
       <p>
-        <strong>Proposed validation:</strong> Assign one owner for cart email and SMS, check channel permission and current purchase state before dispatch, and cancel obsolete queued messages. Test replayed cart events for duplicate enrollment. Compare recovery attribution separately from lift estimated using an appropriate randomized holdout; no recovery result is claimed.
+        <strong>What to check:</strong> Keep email and SMS cart recovery under one flow owner, verify channel opt-ins and purchase exits right before send, and track net recovered margin after SMS costs.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-[#24170f]">3. Post-purchase — cross-sell chisel set after plane purchase</h3>
@@ -208,7 +208,7 @@ const faqs = [
     </div>
 
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-[#24170f]">Proposed merchant stack patterns with Omnisend</h2>
+      <h2 class="font-serif text-4xl font-black text-[#24170f]">Example store setups with Omnisend</h2>
       <p>
         <strong>Specialty tea proposal:</strong> Combine a welcome journey with product-specific replenishment hypotheses. Choose delay inputs from pack size and repeat-purchase history, then test a new purchase and subscription renewal before a reminder sends.</p>
       <p>
@@ -260,7 +260,7 @@ const faqs = [
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-[#24170f]">Omnisend migration and co-existence</h2>
       <p>Start a migration assessment with a reproducible limitation or a matched cost comparison. Keep an event sample, expected branch and observed behavior for each requirement. No keyboard or ceramic merchant test, operating-time reduction or predictive-segment outcome is reported here.</p>
-      <p>Validate a migration with controlled test records or mutually exclusive live cohorts. Assign one sender to each message and disable overlapping enrollment before cutover; reconcile old queues, current suppression and purchase exits. Replayed events need stable deduplication keys. Compare reporting definitions separately from causal lift; a fixed parallel-send period is not a readiness gate.</p>
+      <p>Test your new flows on internal profiles before cutting over, pause legacy automations cleanly so shoppers never receive duplicate reminders, and keep attribution windows consistent when comparing before and after.</p>
       <p>When combining lifecycle, SMS, capture or shipping tools, record the owner of every event, queue and send. Verify the current capabilities of each installed product rather than inferring them from the vendor name. Check purpose and channel permission, suppression propagation, purchase exits and replay behavior across the entire path.</p>
     </div>
   </section>

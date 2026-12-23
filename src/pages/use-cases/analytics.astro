@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     "question": "Does higher attributed revenue prove a flow worked?",
-    "answer": "No. Credit allocation differs from causal lift. Investigate audience and data changes and use a suitable comparison when the decision needs incremental evidence."
+    "answer": "No. Platform attribution assigns credit based on open and click windows rather than proving incremental lift—check audience mix changes and use a holdout group when measuring true ROI."
   },
   {
     "question": "Do I need a new analytics platform?",
@@ -49,13 +49,13 @@ const faqs = [
 <li>Inspect delivery failures, opt-outs, complaints and customer replies. Avoid one universal alarm threshold; set escalation rules with the sender's current requirements and your own baseline.</li>
 <li>Choose an action with an owner, reason, expected observation and review date. Preserve the prior configuration so the change can be explained or reversed.</li>
 </ol>
-<p>A proposed investigation might start with a replenishment journey whose order rate fell. Check whether active subscribers were newly included, the source stopped sending product identifiers, or the item became unavailable before testing timing. Those explanations call for different fixes. This is an investigative example, not a measured merchant result.</p>
+<p>If a replenishment flow's order rate drops suddenly, check whether active subscribers accidentally entered the segment, product IDs stopped syncing, or the item went out of stock before rewriting copy or changing delays.</p>
 <h2>Join finance inputs without double counting</h2>
 <p>Agree with finance on a contribution definition. Use net sales and consistently allocated product, fulfillment, payment and messaging costs where available. If the starting sales figure already deducts discounts, do not subtract the same discount again. Mark estimated or missing costs and separate fixed platform fees from variable sends.</p>
 <p>Report attributed contribution as an accounting view of credited orders, not incremental profit. A profitable order may have happened without the message. When a decision requires causal evidence, plan a customer-level comparison with assignment, exposure and uncertainty documented. A fixed small holdout or short calendar window is not automatically adequate.</p>
 <h2>Cohorts should answer a specific question</h2>
 <p>Compare first-time and repeat customers, acquisition sources or enrollment periods when the distinction changes an action. Use equal follow-up windows and inspect refunds. Do not label a young cohort low value simply because older cohorts have had longer to reorder. Distinguish subscription renewals from discretionary repeat purchases.</p>
-<p>For a hypothetical launch newsletter, split reporting by existing customer status to understand audience mix. For an automation, inspect entry source and exit paths to discover whether a branch simply receives more qualified people. Branch conversion differences are descriptive until assignment and eligibility support a causal comparison.</p>
+<p>Split launch campaign reports by new vs. repeat buyers so you see real audience mix, and check flow entry rules before assuming one branch outperforms another—it may simply receive higher-intent shoppers.</p>
 <h2>Evaluate reporting tools with a reproducible task</h2>
 <p>Ask finalists from the <a href="/apps">app catalog</a>, including Sequenzy if it is on the shortlist, to reproduce one campaign and one flow report from the same permitted sample. Require metric definitions, export keys, timezone, refund handling, attribution controls and access roles. Demonstrate an operator correcting a report and handing it to finance. Do not infer warehouse export or holdout capability from a dashboard screenshot.</p>
 <p>Native reports plus a maintained spreadsheet may answer the current decision; another platform is justified when an identified gap warrants its cost and upkeep. Retain a report version, extraction date and change log. Review the <a href="/guides/segmentation">segmentation guide</a> when audience membership changes, and <a href="/use-cases/abandoned-cart">checkout recovery</a> when the metric problem comes from an actual journey exit.</p>

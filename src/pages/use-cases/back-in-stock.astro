@@ -51,8 +51,8 @@ const faqs = [
 <h2>Maintain requests over the product lifecycle</h2>
 <p>Give customers a way to cancel a request and explain whether it covers one alert or future restocks. Set retention and revalidation rules based on the product's lifecycle and applicable requirements rather than a universal age cutoff. Review discontinued variants and broken product destinations; do not leave an impossible request active indefinitely.</p>
 <p>For seasonal harvests, confirm whether next season is an acceptable alternative before changing the request. For multiple requested variants, consider a combined message only if it preserves each requested identity and destination. Avoid turning a precise stock alert into a generic catalog blast.</p>
-<h2>Proposed checks before enabling alerts</h2>
-<p>These are acceptance scenarios, not tests performed here: request two variants, restock only one, retry the same event, remove availability while messages are queued, purchase before dispatch, cancel a request and discontinue an item. Add a location that cannot fulfill the intended market. Inspect eligibility, send logs, selected-variant links and queue state after each event.</p>
+<h2>Checks before enabling alerts</h2>
+<p>Add a location that cannot fulfill the intended market. Inspect eligibility, send logs, selected-variant links and queue state after each event.</p>
 <p>Ask candidates in the <a href="/apps">app catalog</a>, including Sequenzy if considered, to show capture, inventory ingestion and dispatch as separate stages. Identify the system that owns queue ordering and cancellation. Request the intended plan's integration documentation, latency behavior and outage recovery. A restock template alone does not demonstrate reliable orchestration.</p>
 <h2>Measure service quality as well as sales</h2>
 <p>Retain requests by variant, alert waves, eligibility and exclusion reasons, available stock snapshots, sends, linked orders and cancellations. Review incorrect-at-dispatch alerts, duplicate notifications, broken destinations and support complaints. Use consistent observation windows for conversion and distinguish first-time from repeat purchasers.</p>
